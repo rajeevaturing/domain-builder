@@ -1,0 +1,50 @@
+{
+  "role_admin": {
+    "role_id": "role_admin",
+    "name": "System Administrator",
+    "permissions": [
+      "full_access"
+    ]
+  },
+  "role_procurement": {
+    "role_id": "role_procurement",
+    "name": "Procurement Manager",
+    "permissions": [
+      "create_po",
+      "modify_po",
+      "cancel_po",
+      "view_po",
+      "view_inventory",
+      "create_rma"
+    ]
+  },
+  "role_warehouse": {
+    "role_id": "role_warehouse",
+    "name": "Warehouse Manager",
+    "permissions": [
+      "view_inventory",
+      "report_discrepancy",
+      "track_shipment",
+      "view_so"
+    ]
+  },
+  "role_sales": {
+    "role_id": "role_sales",
+    "name": "Sales Representative",
+    "permissions": [
+      "create_so",
+      "modify_so",
+      "view_so",
+      "track_shipment"
+    ]
+  },
+  "role_logistics": {
+    "role_id": "role_logistics",
+    "name": "Logistics Coordinator",
+    "permissions": [
+      "track_shipment",
+      "view_shipment_docs",
+      "create_shipment"
+    ]
+  }
+}

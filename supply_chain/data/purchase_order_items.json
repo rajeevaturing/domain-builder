@@ -1,0 +1,296 @@
+{
+  "poi_0001": {
+    "po_item_id": "poi_0001",
+    "po_number": "PO-2025-0001",
+    "sku": "FIN-0005",
+    "quantity": 18,
+    "unit_price": 361.8
+  },
+  "poi_0002": {
+    "po_item_id": "poi_0002",
+    "po_number": "PO-2025-0001",
+    "sku": "RAW-0011",
+    "quantity": 148,
+    "unit_price": 631.36
+  },
+  "poi_0003": {
+    "po_item_id": "poi_0003",
+    "po_number": "PO-2025-0001",
+    "sku": "FIN-0033",
+    "quantity": 199,
+    "unit_price": 758.36
+  },
+  "poi_0004": {
+    "po_item_id": "poi_0004",
+    "po_number": "PO-2025-0004",
+    "sku": "SER-0020",
+    "quantity": 120,
+    "unit_price": 86.57
+  },
+  "poi_0005": {
+    "po_item_id": "poi_0005",
+    "po_number": "PO-2025-0005",
+    "sku": "COM-0032",
+    "quantity": 364,
+    "unit_price": 477.93
+  },
+  "poi_0006": {
+    "po_item_id": "poi_0006",
+    "po_number": "PO-2025-0005",
+    "sku": "RAW-0036",
+    "quantity": 109,
+    "unit_price": 836.02
+  },
+  "poi_0007": {
+    "po_item_id": "poi_0007",
+    "po_number": "PO-2025-0005",
+    "sku": "SER-0031",
+    "quantity": 494,
+    "unit_price": 593.9
+  },
+  "poi_0008": {
+    "po_item_id": "poi_0008",
+    "po_number": "PO-2025-0010",
+    "sku": "COM-0032",
+    "quantity": 294,
+    "unit_price": 441.68
+  },
+  "poi_0009": {
+    "po_item_id": "poi_0009",
+    "po_number": "PO-2025-0010",
+    "sku": "RAW-0037",
+    "quantity": 229,
+    "unit_price": 794.83
+  },
+  "poi_0010": {
+    "po_item_id": "poi_0010",
+    "po_number": "PO-2025-0010",
+    "sku": "FIN-0013",
+    "quantity": 328,
+    "unit_price": 91.65
+  },
+  "poi_0011": {
+    "po_item_id": "poi_0011",
+    "po_number": "PO-2025-0010",
+    "sku": "RAW-0025",
+    "quantity": 374,
+    "unit_price": 96.08
+  },
+  "poi_0012": {
+    "po_item_id": "poi_0012",
+    "po_number": "PO-2025-0012",
+    "sku": "SER-0007",
+    "quantity": 230,
+    "unit_price": 518.29
+  },
+  "poi_0013": {
+    "po_item_id": "poi_0013",
+    "po_number": "PO-2025-0012",
+    "sku": "RAW-0035",
+    "quantity": 212,
+    "unit_price": 873.69
+  },
+  "poi_0014": {
+    "po_item_id": "poi_0014",
+    "po_number": "PO-2025-0012",
+    "sku": "FIN-0024",
+    "quantity": 88,
+    "unit_price": 765.92
+  },
+  "poi_0015": {
+    "po_item_id": "poi_0015",
+    "po_number": "PO-2025-0012",
+    "sku": "FIN-0017",
+    "quantity": 47,
+    "unit_price": 232.51
+  },
+  "poi_0016": {
+    "po_item_id": "poi_0016",
+    "po_number": "PO-2025-0013",
+    "sku": "RAW-0026",
+    "quantity": 110,
+    "unit_price": 797.4
+  },
+  "poi_0017": {
+    "po_item_id": "poi_0017",
+    "po_number": "PO-2025-0013",
+    "sku": "FIN-0005",
+    "quantity": 142,
+    "unit_price": 404.94
+  },
+  "poi_0018": {
+    "po_item_id": "poi_0018",
+    "po_number": "PO-2025-0013",
+    "sku": "COM-0027",
+    "quantity": 396,
+    "unit_price": 828.78
+  },
+  "poi_0019": {
+    "po_item_id": "poi_0019",
+    "po_number": "PO-2025-0013",
+    "sku": "SER-0010",
+    "quantity": 306,
+    "unit_price": 476.57
+  },
+  "poi_0020": {
+    "po_item_id": "poi_0020",
+    "po_number": "PO-2025-0014",
+    "sku": "RAW-0026",
+    "quantity": 61,
+    "unit_price": 797.4
+  },
+  "poi_0021": {
+    "po_item_id": "poi_0021",
+    "po_number": "PO-2025-0014",
+    "sku": "RAW-0036",
+    "quantity": 384,
+    "unit_price": 737.06
+  },
+  "poi_0022": {
+    "po_item_id": "poi_0022",
+    "po_number": "PO-2025-0014",
+    "sku": "COM-0009",
+    "quantity": 280,
+    "unit_price": 638.58
+  },
+  "poi_0023": {
+    "po_item_id": "poi_0023",
+    "po_number": "PO-2025-0014",
+    "sku": "FIN-0024",
+    "quantity": 450,
+    "unit_price": 862.4
+  },
+  "poi_0024": {
+    "po_item_id": "poi_0024",
+    "po_number": "PO-2025-0014",
+    "sku": "SER-0040",
+    "quantity": 234,
+    "unit_price": 797.63
+  },
+  "poi_0025": {
+    "po_item_id": "poi_0025",
+    "po_number": "PO-2025-0015",
+    "sku": "COM-0038",
+    "quantity": 319,
+    "unit_price": 287.41
+  },
+  "poi_0026": {
+    "po_item_id": "poi_0026",
+    "po_number": "PO-2025-0015",
+    "sku": "FIN-0034",
+    "quantity": 282,
+    "unit_price": 614.12
+  },
+  "poi_0027": {
+    "po_item_id": "poi_0027",
+    "po_number": "PO-2025-0015",
+    "sku": "COM-0029",
+    "quantity": 108,
+    "unit_price": 177.03
+  },
+  "poi_0028": {
+    "po_item_id": "poi_0028",
+    "po_number": "PO-2025-0016",
+    "sku": "COM-0009",
+    "quantity": 415,
+    "unit_price": 561.57
+  },
+  "poi_0029": {
+    "po_item_id": "poi_0029",
+    "po_number": "PO-2025-0016",
+    "sku": "RAW-0002",
+    "quantity": 428,
+    "unit_price": 723.32
+  },
+  "poi_0030": {
+    "po_item_id": "poi_0030",
+    "po_number": "PO-2025-0016",
+    "sku": "RAW-0004",
+    "quantity": 237,
+    "unit_price": 547.15
+  },
+  "poi_0031": {
+    "po_item_id": "poi_0031",
+    "po_number": "PO-2025-0017",
+    "sku": "SER-0040",
+    "quantity": 245,
+    "unit_price": 1030.65
+  },
+  "poi_0032": {
+    "po_item_id": "poi_0032",
+    "po_number": "PO-2025-0020",
+    "sku": "FIN-0022",
+    "quantity": 327,
+    "unit_price": 1077.43
+  },
+  "poi_0033": {
+    "po_item_id": "poi_0033",
+    "po_number": "PO-2025-0020",
+    "sku": "COM-0023",
+    "quantity": 179,
+    "unit_price": 1080.78
+  },
+  "poi_0034": {
+    "po_item_id": "poi_0034",
+    "po_number": "PO-2025-0021",
+    "sku": "SER-0020",
+    "quantity": 458,
+    "unit_price": 72.44
+  },
+  "poi_0035": {
+    "po_item_id": "poi_0035",
+    "po_number": "PO-2025-0021",
+    "sku": "COM-0029",
+    "quantity": 226,
+    "unit_price": 177.03
+  },
+  "poi_0036": {
+    "po_item_id": "poi_0036",
+    "po_number": "PO-2025-0021",
+    "sku": "FIN-0017",
+    "quantity": 107,
+    "unit_price": 218.3
+  },
+  "poi_0037": {
+    "po_item_id": "poi_0037",
+    "po_number": "PO-2025-0022",
+    "sku": "FIN-0005",
+    "quantity": 250,
+    "unit_price": 361.8
+  },
+  "poi_0038": {
+    "po_item_id": "poi_0038",
+    "po_number": "PO-2025-0022",
+    "sku": "COM-0012",
+    "quantity": 112,
+    "unit_price": 890.38
+  },
+  "poi_0039": {
+    "po_item_id": "poi_0039",
+    "po_number": "PO-2025-0022",
+    "sku": "COM-0023",
+    "quantity": 17,
+    "unit_price": 1080.78
+  },
+  "poi_0040": {
+    "po_item_id": "poi_0040",
+    "po_number": "PO-2025-0023",
+    "sku": "RAW-0026",
+    "quantity": 299,
+    "unit_price": 797.4
+  },
+  "poi_0041": {
+    "po_item_id": "poi_0041",
+    "po_number": "PO-2025-0023",
+    "sku": "RAW-0036",
+    "quantity": 375,
+    "unit_price": 737.06
+  },
+  "poi_0042": {
+    "po_item_id": "poi_0042",
+    "po_number": "PO-2025-0025",
+    "sku": "RAW-0014",
+    "quantity": 396,
+    "unit_price": 346.25
+  }
+}

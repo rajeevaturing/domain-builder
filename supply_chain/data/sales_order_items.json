@@ -1,0 +1,303 @@
+{
+  "soi_0001": {
+    "so_item_id": "soi_0001",
+    "so_number": "SO-2025-0001",
+    "sku": "FIN-0034",
+    "quantity": 159,
+    "unit_price": 1017.38
+  },
+  "soi_0002": {
+    "so_item_id": "soi_0002",
+    "so_number": "SO-2025-0001",
+    "sku": "COM-0018",
+    "quantity": 169,
+    "unit_price": 191.9
+  },
+  "soi_0003": {
+    "so_item_id": "soi_0003",
+    "so_number": "SO-2025-0001",
+    "sku": "SER-0020",
+    "quantity": 79,
+    "unit_price": 154.37
+  },
+  "soi_0004": {
+    "so_item_id": "soi_0004",
+    "so_number": "SO-2025-0002",
+    "sku": "COM-0018",
+    "quantity": 115,
+    "unit_price": 164.95
+  },
+  "soi_0005": {
+    "so_item_id": "soi_0005",
+    "so_number": "SO-2025-0002",
+    "sku": "COM-0006",
+    "quantity": 21,
+    "unit_price": 600.18
+  },
+  "soi_0006": {
+    "so_item_id": "soi_0006",
+    "so_number": "SO-2025-0003",
+    "sku": "SER-0010",
+    "quantity": 184,
+    "unit_price": 803.28
+  },
+  "soi_0007": {
+    "so_item_id": "soi_0007",
+    "so_number": "SO-2025-0004",
+    "sku": "COM-0008",
+    "quantity": 123,
+    "unit_price": 1385.97
+  },
+  "soi_0008": {
+    "so_item_id": "soi_0008",
+    "so_number": "SO-2025-0004",
+    "sku": "COM-0029",
+    "quantity": 198,
+    "unit_price": 303.23
+  },
+  "soi_0009": {
+    "so_item_id": "soi_0009",
+    "so_number": "SO-2025-0004",
+    "sku": "FIN-0003",
+    "quantity": 79,
+    "unit_price": 1012.31
+  },
+  "soi_0010": {
+    "so_item_id": "soi_0010",
+    "so_number": "SO-2025-0005",
+    "sku": "COM-0038",
+    "quantity": 144,
+    "unit_price": 446.05
+  },
+  "soi_0011": {
+    "so_item_id": "soi_0011",
+    "so_number": "SO-2025-0006",
+    "sku": "COM-0028",
+    "quantity": 45,
+    "unit_price": 27.92
+  },
+  "soi_0012": {
+    "so_item_id": "soi_0012",
+    "so_number": "SO-2025-0006",
+    "sku": "RAW-0004",
+    "quantity": 178,
+    "unit_price": 604.32
+  },
+  "soi_0013": {
+    "so_item_id": "soi_0013",
+    "so_number": "SO-2025-0007",
+    "sku": "RAW-0021",
+    "quantity": 166,
+    "unit_price": 46.67
+  },
+  "soi_0014": {
+    "so_item_id": "soi_0014",
+    "so_number": "SO-2025-0007",
+    "sku": "FIN-0005",
+    "quantity": 144,
+    "unit_price": 810.79
+  },
+  "soi_0015": {
+    "so_item_id": "soi_0015",
+    "so_number": "SO-2025-0007",
+    "sku": "COM-0008",
+    "quantity": 32,
+    "unit_price": 1500.73
+  },
+  "soi_0016": {
+    "so_item_id": "soi_0016",
+    "so_number": "SO-2025-0008",
+    "sku": "SER-0031",
+    "quantity": 116,
+    "unit_price": 839.57
+  },
+  "soi_0017": {
+    "so_item_id": "soi_0017",
+    "so_number": "SO-2025-0008",
+    "sku": "FIN-0005",
+    "quantity": 163,
+    "unit_price": 587.02
+  },
+  "soi_0018": {
+    "so_item_id": "soi_0018",
+    "so_number": "SO-2025-0008",
+    "sku": "COM-0028",
+    "quantity": 162,
+    "unit_price": 17.33
+  },
+  "soi_0019": {
+    "so_item_id": "soi_0019",
+    "so_number": "SO-2025-0009",
+    "sku": "RAW-0014",
+    "quantity": 168,
+    "unit_price": 599.41
+  },
+  "soi_0020": {
+    "so_item_id": "soi_0020",
+    "so_number": "SO-2025-0009",
+    "sku": "SER-0015",
+    "quantity": 180,
+    "unit_price": 1542.71
+  },
+  "soi_0021": {
+    "so_item_id": "soi_0021",
+    "so_number": "SO-2025-0010",
+    "sku": "FIN-0024",
+    "quantity": 31,
+    "unit_price": 1428.4
+  },
+  "soi_0022": {
+    "so_item_id": "soi_0022",
+    "so_number": "SO-2025-0010",
+    "sku": "RAW-0036",
+    "quantity": 28,
+    "unit_price": 1000.61
+  },
+  "soi_0023": {
+    "so_item_id": "soi_0023",
+    "so_number": "SO-2025-0011",
+    "sku": "COM-0006",
+    "quantity": 127,
+    "unit_price": 406.92
+  },
+  "soi_0024": {
+    "so_item_id": "soi_0024",
+    "so_number": "SO-2025-0011",
+    "sku": "COM-0009",
+    "quantity": 123,
+    "unit_price": 928.58
+  },
+  "soi_0025": {
+    "so_item_id": "soi_0025",
+    "so_number": "SO-2025-0012",
+    "sku": "SER-0010",
+    "quantity": 133,
+    "unit_price": 872.71
+  },
+  "soi_0026": {
+    "so_item_id": "soi_0026",
+    "so_number": "SO-2025-0012",
+    "sku": "SER-0016",
+    "quantity": 43,
+    "unit_price": 1089.19
+  },
+  "soi_0027": {
+    "so_item_id": "soi_0027",
+    "so_number": "SO-2025-0012",
+    "sku": "COM-0030",
+    "quantity": 152,
+    "unit_price": 180.39
+  },
+  "soi_0028": {
+    "so_item_id": "soi_0028",
+    "so_number": "SO-2025-0013",
+    "sku": "FIN-0033",
+    "quantity": 95,
+    "unit_price": 1304.16
+  },
+  "soi_0029": {
+    "so_item_id": "soi_0029",
+    "so_number": "SO-2025-0013",
+    "sku": "COM-0023",
+    "quantity": 188,
+    "unit_price": 1745.02
+  },
+  "soi_0030": {
+    "so_item_id": "soi_0030",
+    "so_number": "SO-2025-0014",
+    "sku": "FIN-0019",
+    "quantity": 163,
+    "unit_price": 43.15
+  },
+  "soi_0031": {
+    "so_item_id": "soi_0031",
+    "so_number": "SO-2025-0014",
+    "sku": "SER-0031",
+    "quantity": 8,
+    "unit_price": 636.47
+  },
+  "soi_0032": {
+    "so_item_id": "soi_0032",
+    "so_number": "SO-2025-0015",
+    "sku": "RAW-0037",
+    "quantity": 188,
+    "unit_price": 1204.4
+  },
+  "soi_0033": {
+    "so_item_id": "soi_0033",
+    "so_number": "SO-2025-0015",
+    "sku": "FIN-0033",
+    "quantity": 5,
+    "unit_price": 1194.39
+  },
+  "soi_0034": {
+    "so_item_id": "soi_0034",
+    "so_number": "SO-2025-0015",
+    "sku": "COM-0023",
+    "quantity": 195,
+    "unit_price": 1692.03
+  },
+  "soi_0035": {
+    "so_item_id": "soi_0035",
+    "so_number": "SO-2025-0016",
+    "sku": "RAW-0025",
+    "quantity": 23,
+    "unit_price": 126.6
+  },
+  "soi_0036": {
+    "so_item_id": "soi_0036",
+    "so_number": "SO-2025-0017",
+    "sku": "RAW-0037",
+    "quantity": 188,
+    "unit_price": 823.34
+  },
+  "soi_0037": {
+    "so_item_id": "soi_0037",
+    "so_number": "SO-2025-0017",
+    "sku": "COM-0027",
+    "quantity": 103,
+    "unit_price": 1300.5
+  },
+  "soi_0038": {
+    "so_item_id": "soi_0038",
+    "so_number": "SO-2025-0017",
+    "sku": "COM-0008",
+    "quantity": 139,
+    "unit_price": 1611.2
+  },
+  "soi_0039": {
+    "so_item_id": "soi_0039",
+    "so_number": "SO-2025-0018",
+    "sku": "SER-0040",
+    "quantity": 41,
+    "unit_price": 1512.12
+  },
+  "soi_0040": {
+    "so_item_id": "soi_0040",
+    "so_number": "SO-2025-0019",
+    "sku": "RAW-0036",
+    "quantity": 172,
+    "unit_price": 1202.61
+  },
+  "soi_0041": {
+    "so_item_id": "soi_0041",
+    "so_number": "SO-2025-0019",
+    "sku": "COM-0032",
+    "quantity": 8,
+    "unit_price": 492.18
+  },
+  "soi_0042": {
+    "so_item_id": "soi_0042",
+    "so_number": "SO-2025-0020",
+    "sku": "COM-0027",
+    "quantity": 163,
+    "unit_price": 1493.23
+  },
+  "soi_0043": {
+    "so_item_id": "soi_0043",
+    "so_number": "SO-2025-0020",
+    "sku": "FIN-0024",
+    "quantity": 83,
+    "unit_price": 1371.41
+  }
+}

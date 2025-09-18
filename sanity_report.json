@@ -1,0 +1,3020 @@
+{
+  "timestamp": "2025-09-18T17:03:53.618537",
+  "tables": {
+    "approved_supplier_list": {
+      "row_count": 147,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "asl_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "cancellation_reasons": {
+      "row_count": 5,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "cancellation_reason_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "customer_details": {
+      "row_count": 10,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "partner_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "discrepancy_tickets": {
+      "row_count": 5,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "ticket_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "evidences": {
+      "row_count": 8,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "evidence_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "inventory": {
+      "row_count": 78,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "inventory_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "logistics_provider_details": {
+      "row_count": 3,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "partner_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "partners": {
+      "row_count": 30,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "partner_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "partner_non_compliance": {
+      "row_count": 8,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "record_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "products": {
+      "row_count": 40,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "product_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "product_suppliers": {
+      "row_count": 95,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "product_supplier_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "purchase_orders": {
+      "row_count": 25,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "purchase_order_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "purchase_order_items": {
+      "row_count": 42,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "po_item_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "reorder_points": {
+      "row_count": 188,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "rp_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "rmas": {
+      "row_count": 10,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "rma_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "rma_items": {
+      "row_count": 15,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "rma_item_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "sales_orders": {
+      "row_count": 20,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "sales_order_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "sales_order_items": {
+      "row_count": 43,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "so_item_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "settings": {
+      "row_count": 1,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "settings_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "shipments": {
+      "row_count": 15,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "shipment_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "shipment_items": {
+      "row_count": 34,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "shipment_item_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "supplier_details": {
+      "row_count": 5,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "partner_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "supplier_terms": {
+      "row_count": 5,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "terms_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "users": {
+      "row_count": 50,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "user_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "user_roles": {
+      "row_count": 5,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "role_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "warehouses": {
+      "row_count": 8,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "location_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    },
+    "warehouse_partner_details": {
+      "row_count": 12,
+      "checks": [
+        {
+          "check": "Keys are strings",
+          "result": true
+        },
+        {
+          "check": "partner_id matches key",
+          "result": true
+        },
+        {
+          "check": "Primary keys non-null",
+          "result": true
+        },
+        {
+          "check": "Primary keys unique",
+          "result": true
+        }
+      ]
+    }
+  },
+  "enum_tables": {
+    "approved_supplier_list": [],
+    "cancellation_reasons": [],
+    "customer_details": [
+      {
+        "check": "credit_status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "kyc_status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "discrepancy_tickets": [
+      {
+        "check": "discrepancy_nature in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "evidences": [],
+    "inventory": [],
+    "logistics_provider_details": [
+      {
+        "check": "supported_modes in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "partners": [
+      {
+        "check": "partner_type in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "partner_non_compliance": [
+      {
+        "check": "category in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "products": [
+      {
+        "check": "product_category in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "product_suppliers": [],
+    "purchase_orders": [
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "purchase_order_items": [],
+    "reorder_points": [],
+    "rmas": [
+      {
+        "check": "return_reason in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "rma_items": [
+      {
+        "check": "condition in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "sales_orders": [
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "sales_order_items": [],
+    "settings": [],
+    "shipments": [
+      {
+        "check": "transport_mode in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      },
+      {
+        "check": "status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "shipment_items": [],
+    "supplier_details": [
+      {
+        "check": "compliance_status in enum",
+        "result": true,
+        "details": {
+          "invalid_values": [],
+          "sample_keys": []
+        }
+      }
+    ],
+    "supplier_terms": [],
+    "users": [],
+    "user_roles": [],
+    "warehouses": [],
+    "warehouse_partner_details": []
+  },
+  "relationships": [
+    {
+      "relationship": "partners.partner_id \u2192 supplier_details.partner_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_details.partner_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "supplier_details",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_details.partner_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "null_count": 0,
+        "non_null_count": 5
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_details.partner_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_details.partner_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_details.partner_id",
+      "check": "Child column unique (1:1)",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_child_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 customer_details.partner_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 customer_details.partner_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "customer_details",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 customer_details.partner_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "null_count": 0,
+        "non_null_count": 10
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 customer_details.partner_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 customer_details.partner_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 customer_details.partner_id",
+      "check": "Child column unique (1:1)",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_child_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 logistics_provider_details.partner_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 logistics_provider_details.partner_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "logistics_provider_details",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 logistics_provider_details.partner_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "null_count": 0,
+        "non_null_count": 3
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 logistics_provider_details.partner_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 logistics_provider_details.partner_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 logistics_provider_details.partner_id",
+      "check": "Child column unique (1:1)",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_child_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouse_partner_details.partner_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouse_partner_details.partner_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "warehouse_partner_details",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouse_partner_details.partner_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "null_count": 0,
+        "non_null_count": 12
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouse_partner_details.partner_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouse_partner_details.partner_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouse_partner_details.partner_id",
+      "check": "Child column unique (1:1)",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_child_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 product_suppliers.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 product_suppliers.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "product_suppliers",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 product_suppliers.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 95
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 product_suppliers.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 product_suppliers.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 product_suppliers.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.38,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "SER-0040": 3,
+          "RAW-0037": 3,
+          "RAW-0026": 3,
+          "FIN-0003": 3,
+          "COM-0039": 3
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 product_suppliers.supplier_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 product_suppliers.supplier_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "product_suppliers",
+        "column": "supplier_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 product_suppliers.supplier_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "null_count": 0,
+        "non_null_count": 95
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 product_suppliers.supplier_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 product_suppliers.supplier_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 product_suppliers.supplier_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 31.67,
+        "min": 28,
+        "max": 36,
+        "top5_parents_by_children": {
+          "partner_0015": 36,
+          "partner_0013": 31,
+          "partner_0019": 28
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouses.partner_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouses.partner_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "warehouses",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouses.partner_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "null_count": 3,
+        "non_null_count": 5
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouses.partner_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouses.partner_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 warehouses.partner_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "partner_0001": 1,
+          "partner_0002": 1,
+          "partner_0004": 1,
+          "partner_0005": 1,
+          "partner_0006": 1
+        }
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 inventory.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 inventory.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "inventory",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 inventory.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 78
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 inventory.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 inventory.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 inventory.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.95,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "COM-0028": 3,
+          "COM-0032": 3,
+          "FIN-0003": 3,
+          "COM-0027": 3,
+          "COM-0038": 3
+        }
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 inventory.location_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "warehouses",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 inventory.location_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "inventory",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 inventory.location_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "null_count": 0,
+        "non_null_count": 78
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 inventory.location_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 inventory.location_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 inventory.location_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 9.75,
+        "min": 4,
+        "max": 15,
+        "top5_parents_by_children": {
+          "loc_0006": 15,
+          "loc_0004": 12,
+          "loc_0008": 11,
+          "loc_0003": 10,
+          "loc_0005": 10
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 purchase_orders.supplier_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 purchase_orders.supplier_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "purchase_orders",
+        "column": "supplier_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 purchase_orders.supplier_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "null_count": 0,
+        "non_null_count": 25
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 purchase_orders.supplier_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 purchase_orders.supplier_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 purchase_orders.supplier_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 5.0,
+        "min": 4,
+        "max": 6,
+        "top5_parents_by_children": {
+          "partner_0013": 6,
+          "partner_0021": 5,
+          "partner_0030": 5,
+          "partner_0015": 5,
+          "partner_0019": 4
+        }
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 purchase_orders.location_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "warehouses",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 purchase_orders.location_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "purchase_orders",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 purchase_orders.location_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "null_count": 0,
+        "non_null_count": 25
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 purchase_orders.location_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 purchase_orders.location_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 purchase_orders.location_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 3.12,
+        "min": 1,
+        "max": 6,
+        "top5_parents_by_children": {
+          "loc_0003": 6,
+          "loc_0008": 5,
+          "loc_0005": 4,
+          "loc_0004": 3,
+          "loc_0006": 2
+        }
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "purchase_orders",
+        "column": "po_number"
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "purchase_order_items",
+        "column": "po_number"
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "po_number",
+        "null_count": 0,
+        "non_null_count": 42
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "po_number",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "po_number",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.8,
+        "min": 1,
+        "max": 5,
+        "top5_parents_by_children": {
+          "PO-2025-0014": 5,
+          "PO-2025-0010": 4,
+          "PO-2025-0012": 4,
+          "PO-2025-0013": 4,
+          "PO-2025-0001": 3
+        }
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 purchase_order_items.po_number",
+      "check": "Min children per parent \u2265 1",
+      "result": true,
+      "details": {
+        "violating_parent_ids_sample": [],
+        "violations": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 purchase_order_items.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 purchase_order_items.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "purchase_order_items",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 purchase_order_items.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 42
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 purchase_order_items.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 purchase_order_items.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 purchase_order_items.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.5,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "FIN-0005": 3,
+          "RAW-0026": 3,
+          "RAW-0036": 3,
+          "FIN-0024": 2,
+          "SER-0040": 2
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 sales_orders.customer_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 sales_orders.customer_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "sales_orders",
+        "column": "customer_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 sales_orders.customer_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "customer_id",
+        "null_count": 0,
+        "non_null_count": 20
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 sales_orders.customer_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "customer_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 sales_orders.customer_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 sales_orders.customer_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.5,
+        "min": 1,
+        "max": 4,
+        "top5_parents_by_children": {
+          "partner_0029": 4,
+          "partner_0027": 3,
+          "partner_0023": 3,
+          "partner_0010": 3,
+          "partner_0003": 2
+        }
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 sales_orders.location_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "warehouses",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 sales_orders.location_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "sales_orders",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 sales_orders.location_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "null_count": 0,
+        "non_null_count": 20
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 sales_orders.location_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 sales_orders.location_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 sales_orders.location_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.86,
+        "min": 2,
+        "max": 4,
+        "top5_parents_by_children": {
+          "loc_0008": 4,
+          "loc_0002": 3,
+          "loc_0004": 3,
+          "loc_0005": 3,
+          "loc_0001": 3
+        }
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "sales_orders",
+        "column": "so_number"
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "sales_order_items",
+        "column": "so_number"
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "so_number",
+        "null_count": 0,
+        "non_null_count": 43
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "so_number",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "so_number",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.15,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "SO-2025-0001": 3,
+          "SO-2025-0004": 3,
+          "SO-2025-0017": 3,
+          "SO-2025-0015": 3,
+          "SO-2025-0007": 3
+        }
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 sales_order_items.so_number",
+      "check": "Min children per parent \u2265 1",
+      "result": true,
+      "details": {
+        "violating_parent_ids_sample": [],
+        "violations": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 sales_order_items.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 sales_order_items.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "sales_order_items",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 sales_order_items.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 43
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 sales_order_items.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 sales_order_items.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 sales_order_items.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.48,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "COM-0008": 3,
+          "FIN-0024": 2,
+          "COM-0028": 2,
+          "FIN-0005": 2,
+          "COM-0023": 2
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 shipments.logistics_provider_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 shipments.logistics_provider_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "shipments",
+        "column": "logistics_provider_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 shipments.logistics_provider_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "logistics_provider_id",
+        "null_count": 0,
+        "non_null_count": 15
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 shipments.logistics_provider_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "logistics_provider_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 shipments.logistics_provider_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 shipments.logistics_provider_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 5.0,
+        "min": 2,
+        "max": 7,
+        "top5_parents_by_children": {
+          "partner_0022": 7,
+          "partner_0016": 6,
+          "partner_0025": 2
+        }
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 shipment_items.shipment_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "shipments",
+        "column": "shipment_id"
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 shipment_items.shipment_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "shipment_items",
+        "column": "shipment_id"
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 shipment_items.shipment_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "shipment_id",
+        "null_count": 0,
+        "non_null_count": 34
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 shipment_items.shipment_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "shipment_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 shipment_items.shipment_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "shipment_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 shipment_items.shipment_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 2.27,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "ship_0003": 3,
+          "ship_0005": 3,
+          "ship_0008": 3,
+          "ship_0011": 3,
+          "ship_0013": 3
+        }
+      }
+    },
+    {
+      "relationship": "sales_order_items.so_item_id \u2192 shipment_items.so_item_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "sales_order_items",
+        "column": "so_item_id"
+      }
+    },
+    {
+      "relationship": "sales_order_items.so_item_id \u2192 shipment_items.so_item_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "shipment_items",
+        "column": "so_item_id"
+      }
+    },
+    {
+      "relationship": "sales_order_items.so_item_id \u2192 shipment_items.so_item_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "so_item_id",
+        "null_count": 0,
+        "non_null_count": 34
+      }
+    },
+    {
+      "relationship": "sales_order_items.so_item_id \u2192 shipment_items.so_item_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "so_item_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "sales_order_items.so_item_id \u2192 shipment_items.so_item_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "so_item_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "sales_order_items.so_item_id \u2192 shipment_items.so_item_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.36,
+        "min": 1,
+        "max": 3,
+        "top5_parents_by_children": {
+          "soi_0025": 3,
+          "soi_0036": 2,
+          "soi_0020": 2,
+          "soi_0002": 2,
+          "soi_0033": 2
+        }
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 rmas.so_number",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "sales_orders",
+        "column": "so_number"
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 rmas.so_number",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "rmas",
+        "column": "so_number"
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 rmas.so_number",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "so_number",
+        "null_count": 0,
+        "non_null_count": 10
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 rmas.so_number",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "so_number",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 rmas.so_number",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "so_number",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "sales_orders.so_number \u2192 rmas.so_number",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.67,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "SO-2025-0007": 2,
+          "SO-2025-0011": 2,
+          "SO-2025-0004": 2,
+          "SO-2025-0019": 2,
+          "SO-2025-0005": 1
+        }
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 rma_items.rma_number",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "rmas",
+        "column": "rma_number"
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 rma_items.rma_number",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "rma_items",
+        "column": "rma_number"
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 rma_items.rma_number",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "rma_number",
+        "null_count": 0,
+        "non_null_count": 15
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 rma_items.rma_number",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "rma_number",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 rma_items.rma_number",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "rma_number",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 rma_items.rma_number",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.5,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "RMA-2025-0002": 2,
+          "RMA-2025-0003": 2,
+          "RMA-2025-0006": 2,
+          "RMA-2025-0008": 2,
+          "RMA-2025-0010": 2
+        }
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 rma_items.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 rma_items.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "rma_items",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 rma_items.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 15
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 rma_items.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 rma_items.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 rma_items.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.5,
+        "min": 1,
+        "max": 2,
+        "top5_parents_by_children": {
+          "RAW-0021": 2,
+          "COM-0006": 2,
+          "COM-0009": 2,
+          "COM-0032": 2,
+          "RAW-0036": 2
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 partner_non_compliance.partner_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 partner_non_compliance.partner_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "partner_non_compliance",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 partner_non_compliance.partner_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "null_count": 0,
+        "non_null_count": 8
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 partner_non_compliance.partner_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 partner_non_compliance.partner_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 partner_non_compliance.partner_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "partner_0001": 1,
+          "partner_0008": 1,
+          "partner_0012": 1,
+          "partner_0014": 1,
+          "partner_0016": 1
+        }
+      }
+    },
+    {
+      "relationship": "partner_non_compliance.record_id \u2192 evidences.record_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partner_non_compliance",
+        "column": "record_id"
+      }
+    },
+    {
+      "relationship": "partner_non_compliance.record_id \u2192 evidences.record_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "evidences",
+        "column": "record_id"
+      }
+    },
+    {
+      "relationship": "partner_non_compliance.record_id \u2192 evidences.record_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "record_id",
+        "null_count": 0,
+        "non_null_count": 8
+      }
+    },
+    {
+      "relationship": "partner_non_compliance.record_id \u2192 evidences.record_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "record_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partner_non_compliance.record_id \u2192 evidences.record_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "record_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partner_non_compliance.record_id \u2192 evidences.record_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "nc_0001": 1,
+          "nc_0002": 1,
+          "nc_0003": 1,
+          "nc_0004": 1,
+          "nc_0005": 1
+        }
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 approved_supplier_list.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 approved_supplier_list.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "approved_supplier_list",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 approved_supplier_list.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 147
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 approved_supplier_list.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 approved_supplier_list.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 approved_supplier_list.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 3.67,
+        "min": 1,
+        "max": 5,
+        "top5_parents_by_children": {
+          "COM-0001": 5,
+          "FIN-0033": 5,
+          "COM-0028": 5,
+          "FIN-0017": 5,
+          "COM-0009": 5
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 approved_supplier_list.supplier_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 approved_supplier_list.supplier_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "approved_supplier_list",
+        "column": "supplier_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 approved_supplier_list.supplier_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "null_count": 0,
+        "non_null_count": 147
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 approved_supplier_list.supplier_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 approved_supplier_list.supplier_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 approved_supplier_list.supplier_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 29.4,
+        "min": 20,
+        "max": 33,
+        "top5_parents_by_children": {
+          "partner_0015": 33,
+          "partner_0013": 32,
+          "partner_0019": 31,
+          "partner_0021": 31,
+          "partner_0030": 20
+        }
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 reorder_points.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 reorder_points.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "reorder_points",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 reorder_points.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 188
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 reorder_points.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 reorder_points.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 reorder_points.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 4.7,
+        "min": 2,
+        "max": 7,
+        "top5_parents_by_children": {
+          "RAW-0002": 7,
+          "RAW-0011": 7,
+          "COM-0038": 7,
+          "FIN-0024": 7,
+          "COM-0009": 7
+        }
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 reorder_points.location_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "warehouses",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 reorder_points.location_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "reorder_points",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 reorder_points.location_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "null_count": 0,
+        "non_null_count": 188
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 reorder_points.location_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 reorder_points.location_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 reorder_points.location_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 23.5,
+        "min": 20,
+        "max": 27,
+        "top5_parents_by_children": {
+          "loc_0006": 27,
+          "loc_0003": 26,
+          "loc_0007": 25,
+          "loc_0002": 24,
+          "loc_0001": 23
+        }
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_terms.supplier_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "partners",
+        "column": "partner_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_terms.supplier_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "supplier_terms",
+        "column": "supplier_id"
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_terms.supplier_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "null_count": 0,
+        "non_null_count": 5
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_terms.supplier_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "supplier_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_terms.supplier_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "partner_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "partners.partner_id \u2192 supplier_terms.supplier_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "partner_0013": 1,
+          "partner_0015": 1,
+          "partner_0019": 1,
+          "partner_0021": 1,
+          "partner_0030": 1
+        }
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 discrepancy_tickets.sku",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "products",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 discrepancy_tickets.sku",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "discrepancy_tickets",
+        "column": "sku"
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 discrepancy_tickets.sku",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "null_count": 0,
+        "non_null_count": 5
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 discrepancy_tickets.sku",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 discrepancy_tickets.sku",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "sku",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "products.sku \u2192 discrepancy_tickets.sku",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "SER-0031": 1,
+          "FIN-0017": 1,
+          "COM-0028": 1,
+          "COM-0032": 1,
+          "FIN-0024": 1
+        }
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 users.default_location_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "warehouses",
+        "column": "location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 users.default_location_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "users",
+        "column": "default_location_id"
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 users.default_location_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "default_location_id",
+        "null_count": 0,
+        "non_null_count": 50
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 users.default_location_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "default_location_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 users.default_location_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "location_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "warehouses.location_id \u2192 users.default_location_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 6.25,
+        "min": 3,
+        "max": 9,
+        "top5_parents_by_children": {
+          "loc_0007": 9,
+          "loc_0003": 8,
+          "loc_0002": 7,
+          "loc_0001": 7,
+          "loc_0008": 7
+        }
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 evidences.shipment_id",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "shipments",
+        "column": "shipment_id"
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 evidences.shipment_id",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "evidences",
+        "column": "shipment_id"
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 evidences.shipment_id",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "shipment_id",
+        "null_count": 4,
+        "non_null_count": 4
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 evidences.shipment_id",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "shipment_id",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 evidences.shipment_id",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "shipment_id",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "shipments.shipment_id \u2192 evidences.shipment_id",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "ship_0006": 1,
+          "ship_0004": 1,
+          "ship_0008": 1,
+          "ship_0013": 1
+        }
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 evidences.rma_number",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "rmas",
+        "column": "rma_number"
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 evidences.rma_number",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "evidences",
+        "column": "rma_number"
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 evidences.rma_number",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "rma_number",
+        "null_count": 5,
+        "non_null_count": 3
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 evidences.rma_number",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "rma_number",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 evidences.rma_number",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "rma_number",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "rmas.rma_number \u2192 evidences.rma_number",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "RMA-2025-0004": 1,
+          "RMA-2025-0001": 1,
+          "RMA-2025-0005": 1
+        }
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 evidences.po_number",
+      "check": "Parent column exists",
+      "result": true,
+      "details": {
+        "table": "purchase_orders",
+        "column": "po_number"
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 evidences.po_number",
+      "check": "Child column exists",
+      "result": true,
+      "details": {
+        "table": "evidences",
+        "column": "po_number"
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 evidences.po_number",
+      "check": "Child column nulls",
+      "result": true,
+      "details": {
+        "column": "po_number",
+        "null_count": 7,
+        "non_null_count": 1
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 evidences.po_number",
+      "check": "All children have parents",
+      "result": true,
+      "details": {
+        "column": "po_number",
+        "missing_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 evidences.po_number",
+      "check": "Parent column unique",
+      "result": true,
+      "details": {
+        "column": "po_number",
+        "duplicate_parent_ids_sample": [],
+        "count": 0
+      }
+    },
+    {
+      "relationship": "purchase_orders.po_number \u2192 evidences.po_number",
+      "check": "Children per parent (distribution)",
+      "result": true,
+      "details": {
+        "avg": 1.0,
+        "min": 1,
+        "max": 1,
+        "top5_parents_by_children": {
+          "PO-2025-0013": 1
+        }
+      }
+    }
+  ],
+  "generic_relationships": [],
+  "generic_fk_summary": {
+    "total_checks": 0,
+    "passes": 0,
+    "fails": 0,
+    "info_metrics_count": 0
+  }
+}

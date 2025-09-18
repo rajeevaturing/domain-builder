@@ -1,0 +1,82 @@
+{
+  "rma_0001": {
+    "rma_id": "rma_0001",
+    "rma_number": "RMA-2025-0001",
+    "so_number": "SO-2025-0005",
+    "return_reason": "INCORRECT_PRODUCT",
+    "status": "CLOSED",
+    "creation_date": "2025-06-29"
+  },
+  "rma_0002": {
+    "rma_id": "rma_0002",
+    "rma_number": "RMA-2025-0002",
+    "so_number": "SO-2025-0007",
+    "return_reason": "INCORRECT_PRODUCT",
+    "status": "APPROVED",
+    "creation_date": "2025-08-20"
+  },
+  "rma_0003": {
+    "rma_id": "rma_0003",
+    "rma_number": "RMA-2025-0003",
+    "so_number": "SO-2025-0011",
+    "return_reason": "INCORRECT_PRODUCT",
+    "status": "REQUESTED",
+    "creation_date": "2025-09-06"
+  },
+  "rma_0004": {
+    "rma_id": "rma_0004",
+    "rma_number": "RMA-2025-0004",
+    "so_number": "SO-2025-0007",
+    "return_reason": "DAMAGED_GOODS",
+    "status": "PROCESSED",
+    "creation_date": "2025-08-09"
+  },
+  "rma_0005": {
+    "rma_id": "rma_0005",
+    "rma_number": "RMA-2025-0005",
+    "so_number": "SO-2025-0004",
+    "return_reason": "QUALITY_ISSUE",
+    "status": "APPROVED",
+    "creation_date": "2025-08-13"
+  },
+  "rma_0006": {
+    "rma_id": "rma_0006",
+    "rma_number": "RMA-2025-0006",
+    "so_number": "SO-2025-0011",
+    "return_reason": "CUSTOMER_DISSATISFACTION",
+    "status": "APPROVED",
+    "creation_date": "2025-09-08"
+  },
+  "rma_0007": {
+    "rma_id": "rma_0007",
+    "rma_number": "RMA-2025-0007",
+    "so_number": "SO-2025-0003",
+    "return_reason": "INCORRECT_PRODUCT",
+    "status": "APPROVED",
+    "creation_date": "2025-07-17"
+  },
+  "rma_0008": {
+    "rma_id": "rma_0008",
+    "rma_number": "RMA-2025-0008",
+    "so_number": "SO-2025-0019",
+    "return_reason": "CUSTOMER_DISSATISFACTION",
+    "status": "PROCESSED",
+    "creation_date": "2025-08-26"
+  },
+  "rma_0009": {
+    "rma_id": "rma_0009",
+    "rma_number": "RMA-2025-0009",
+    "so_number": "SO-2025-0004",
+    "return_reason": "DAMAGED_GOODS",
+    "status": "APPROVED",
+    "creation_date": "2025-08-12"
+  },
+  "rma_0010": {
+    "rma_id": "rma_0010",
+    "rma_number": "RMA-2025-0010",
+    "so_number": "SO-2025-0019",
+    "return_reason": "CUSTOMER_DISSATISFACTION",
+    "status": "APPROVED",
+    "creation_date": "2025-09-14"
+  }
+}

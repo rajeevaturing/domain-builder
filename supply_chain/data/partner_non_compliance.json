@@ -1,0 +1,58 @@
+{
+  "nc_0001": {
+    "record_id": "nc_0001",
+    "partner_id": "partner_0001",
+    "category": "COMMUNICATION_FAILURE",
+    "status": "OPEN",
+    "incident_date": "2025-05-08"
+  },
+  "nc_0002": {
+    "record_id": "nc_0002",
+    "partner_id": "partner_0008",
+    "category": "COMMUNICATION_FAILURE",
+    "status": "OPEN",
+    "incident_date": "2025-06-30"
+  },
+  "nc_0003": {
+    "record_id": "nc_0003",
+    "partner_id": "partner_0012",
+    "category": "QUALITY_ISSUE",
+    "status": "RESOLVED",
+    "incident_date": "2025-04-13"
+  },
+  "nc_0004": {
+    "record_id": "nc_0004",
+    "partner_id": "partner_0014",
+    "category": "DOCUMENTATION_ERROR",
+    "status": "OPEN",
+    "incident_date": "2025-07-29"
+  },
+  "nc_0005": {
+    "record_id": "nc_0005",
+    "partner_id": "partner_0016",
+    "category": "COMMUNICATION_FAILURE",
+    "status": "OPEN",
+    "incident_date": "2025-08-21"
+  },
+  "nc_0006": {
+    "record_id": "nc_0006",
+    "partner_id": "partner_0017",
+    "category": "COMMUNICATION_FAILURE",
+    "status": "OPEN",
+    "incident_date": "2025-04-03"
+  },
+  "nc_0007": {
+    "record_id": "nc_0007",
+    "partner_id": "partner_0019",
+    "category": "QUALITY_ISSUE",
+    "status": "RESOLVED",
+    "incident_date": "2025-08-05"
+  },
+  "nc_0008": {
+    "record_id": "nc_0008",
+    "partner_id": "partner_0020",
+    "category": "DOCUMENTATION_ERROR",
+    "status": "RESOLVED",
+    "incident_date": "2025-04-13"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "ship_0001": {
+    "shipment_id": "ship_0001",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK119298789",
+    "bol_number": "BOL-2000-15504",
+    "transport_mode": "SEA",
+    "status": "DELIVERED",
+    "scheduled_pickup_date": "2025-04-20",
+    "delivered_date": "2025-04-29"
+  },
+  "ship_0002": {
+    "shipment_id": "ship_0002",
+    "logistics_provider_id": "partner_0016",
+    "tracking_number": "TRK158921942",
+    "bol_number": "BOL-2014-80792",
+    "transport_mode": "SEA",
+    "status": "SCHEDULED",
+    "scheduled_pickup_date": "2025-04-15",
+    "delivered_date": null
+  },
+  "ship_0003": {
+    "shipment_id": "ship_0003",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK847200863",
+    "bol_number": "BOL-1987-46201",
+    "transport_mode": "MULTIMODAL",
+    "status": "CUSTOMS_HOLD",
+    "scheduled_pickup_date": "2025-07-04",
+    "delivered_date": null
+  },
+  "ship_0004": {
+    "shipment_id": "ship_0004",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK936862043",
+    "bol_number": "BOL-2006-46059",
+    "transport_mode": "LAND",
+    "status": "IN_TRANSIT",
+    "scheduled_pickup_date": "2025-06-03",
+    "delivered_date": null
+  },
+  "ship_0005": {
+    "shipment_id": "ship_0005",
+    "logistics_provider_id": "partner_0016",
+    "tracking_number": "TRK751777161",
+    "bol_number": "BOL-1978-23048",
+    "transport_mode": "SEA",
+    "status": "CUSTOMS_HOLD",
+    "scheduled_pickup_date": "2025-08-29",
+    "delivered_date": null
+  },
+  "ship_0006": {
+    "shipment_id": "ship_0006",
+    "logistics_provider_id": "partner_0025",
+    "tracking_number": "TRK299749792",
+    "bol_number": "BOL-1999-57766",
+    "transport_mode": "MULTIMODAL",
+    "status": "SCHEDULED",
+    "scheduled_pickup_date": "2025-07-25",
+    "delivered_date": null
+  },
+  "ship_0007": {
+    "shipment_id": "ship_0007",
+    "logistics_provider_id": "partner_0025",
+    "tracking_number": "TRK611303344",
+    "bol_number": "BOL-2013-81989",
+    "transport_mode": "AIR",
+    "status": "IN_TRANSIT",
+    "scheduled_pickup_date": "2025-04-15",
+    "delivered_date": null
+  },
+  "ship_0008": {
+    "shipment_id": "ship_0008",
+    "logistics_provider_id": "partner_0016",
+    "tracking_number": "TRK819714503",
+    "bol_number": "BOL-2012-69527",
+    "transport_mode": "MULTIMODAL",
+    "status": "DELIVERED",
+    "scheduled_pickup_date": "2025-07-15",
+    "delivered_date": "2025-07-20"
+  },
+  "ship_0009": {
+    "shipment_id": "ship_0009",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK995021863",
+    "bol_number": "BOL-2008-10389",
+    "transport_mode": "LAND",
+    "status": "CUSTOMS_HOLD",
+    "scheduled_pickup_date": "2025-04-06",
+    "delivered_date": null
+  },
+  "ship_0010": {
+    "shipment_id": "ship_0010",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK130061920",
+    "bol_number": "BOL-2015-97994",
+    "transport_mode": "LAND",
+    "status": "DELIVERED",
+    "scheduled_pickup_date": "2025-07-21",
+    "delivered_date": "2025-07-25"
+  },
+  "ship_0011": {
+    "shipment_id": "ship_0011",
+    "logistics_provider_id": "partner_0016",
+    "tracking_number": "TRK759405069",
+    "bol_number": "BOL-1996-47313",
+    "transport_mode": "AIR",
+    "status": "DELAYED",
+    "scheduled_pickup_date": "2025-06-17",
+    "delivered_date": null
+  },
+  "ship_0012": {
+    "shipment_id": "ship_0012",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK365498072",
+    "bol_number": "BOL-2007-86996",
+    "transport_mode": "AIR",
+    "status": "CUSTOMS_HOLD",
+    "scheduled_pickup_date": "2025-05-22",
+    "delivered_date": null
+  },
+  "ship_0013": {
+    "shipment_id": "ship_0013",
+    "logistics_provider_id": "partner_0016",
+    "tracking_number": "TRK202423698",
+    "bol_number": "BOL-2010-20343",
+    "transport_mode": "LAND",
+    "status": "DELIVERED",
+    "scheduled_pickup_date": "2025-08-09",
+    "delivered_date": "2025-08-19"
+  },
+  "ship_0014": {
+    "shipment_id": "ship_0014",
+    "logistics_provider_id": "partner_0022",
+    "tracking_number": "TRK398760994",
+    "bol_number": "BOL-1972-94557",
+    "transport_mode": "MULTIMODAL",
+    "status": "IN_TRANSIT",
+    "scheduled_pickup_date": "2025-04-16",
+    "delivered_date": null
+  },
+  "ship_0015": {
+    "shipment_id": "ship_0015",
+    "logistics_provider_id": "partner_0016",
+    "tracking_number": "TRK800641371",
+    "bol_number": "BOL-1979-78307",
+    "transport_mode": "SEA",
+    "status": "DELIVERED",
+    "scheduled_pickup_date": "2025-08-30",
+    "delivered_date": "2025-09-01"
+  }
+}

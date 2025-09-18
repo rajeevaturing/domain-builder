@@ -1,0 +1,66 @@
+{
+  "loc_0001": {
+    "location_id": "loc_0001",
+    "partner_id": null,
+    "name": "East Codyfort Distribution Center",
+    "address": "46319 Andrew Roads Suite 572",
+    "city": "Annhaven",
+    "country": "USA"
+  },
+  "loc_0002": {
+    "location_id": "loc_0002",
+    "partner_id": null,
+    "name": "West Christopher Distribution Center",
+    "address": "38156 Bowen Corners Apt. 814",
+    "city": "Dianahaven",
+    "country": "USA"
+  },
+  "loc_0003": {
+    "location_id": "loc_0003",
+    "partner_id": null,
+    "name": "East Amystad Distribution Center",
+    "address": "77763 Ryan Haven Apt. 458",
+    "city": "Mcbrideton",
+    "country": "USA"
+  },
+  "loc_0004": {
+    "location_id": "loc_0004",
+    "partner_id": "partner_0001",
+    "name": "Callahan-Smith Facility",
+    "address": "9482 Jacqueline Points",
+    "city": "South Jefferyland",
+    "country": "Mexico"
+  },
+  "loc_0005": {
+    "location_id": "loc_0005",
+    "partner_id": "partner_0002",
+    "name": "Webb-Wallace Facility",
+    "address": "689 Paul Cliffs Apt. 528",
+    "city": "Laceymouth",
+    "country": "Canada"
+  },
+  "loc_0006": {
+    "location_id": "loc_0006",
+    "partner_id": "partner_0004",
+    "name": "Taylor-Davies Facility",
+    "address": "35351 Daniel Mountains",
+    "city": "Fisherview",
+    "country": "Canada"
+  },
+  "loc_0007": {
+    "location_id": "loc_0007",
+    "partner_id": "partner_0005",
+    "name": "Anderson LLC Facility",
+    "address": "377 Aguilar Lodge",
+    "city": "Jonesmouth",
+    "country": "Mexico"
+  },
+  "loc_0008": {
+    "location_id": "loc_0008",
+    "partner_id": "partner_0006",
+    "name": "Hutchinson, Fuentes and Frye Facility",
+    "address": "93235 Hayden Drive Apt. 791",
+    "city": "Lake Alanbury",
+    "country": "Mexico"
+  }
+}

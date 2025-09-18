@@ -1,0 +1,27 @@
+{
+  "partner_0013": {
+    "partner_id": "partner_0013",
+    "compliance_status": "NON_COMPLIANT",
+    "default_lead_time_days": 19
+  },
+  "partner_0015": {
+    "partner_id": "partner_0015",
+    "compliance_status": "NON_COMPLIANT",
+    "default_lead_time_days": 14
+  },
+  "partner_0019": {
+    "partner_id": "partner_0019",
+    "compliance_status": "NON_COMPLIANT",
+    "default_lead_time_days": 9
+  },
+  "partner_0021": {
+    "partner_id": "partner_0021",
+    "compliance_status": "COMPLIANT",
+    "default_lead_time_days": 9
+  },
+  "partner_0030": {
+    "partner_id": "partner_0030",
+    "compliance_status": "COMPLIANT",
+    "default_lead_time_days": 27
+  }
+}

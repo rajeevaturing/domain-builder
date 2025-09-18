@@ -1,0 +1,13 @@
+{
+  "global_settings": {
+    "default_currency": "USD",
+    "po_approval_required": true,
+    "automatic_reorder": false,
+    "low_stock_threshold_pct": 0.15,
+    "max_cancellation_days": 7,
+    "rma_return_window_days": 30,
+    "compliance_review_frequency_days": 90,
+    "performance_rating_threshold": 4.0,
+    "settings_id": "global_settings"
+  }
+}

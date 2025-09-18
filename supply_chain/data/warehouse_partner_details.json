@@ -1,0 +1,62 @@
+{
+  "partner_0001": {
+    "partner_id": "partner_0001",
+    "storage_capacity_m3": 36448.05,
+    "handles_hazardous_materials": true
+  },
+  "partner_0002": {
+    "partner_id": "partner_0002",
+    "storage_capacity_m3": 68647.81,
+    "handles_hazardous_materials": true
+  },
+  "partner_0004": {
+    "partner_id": "partner_0004",
+    "storage_capacity_m3": 77735.91,
+    "handles_hazardous_materials": false
+  },
+  "partner_0005": {
+    "partner_id": "partner_0005",
+    "storage_capacity_m3": 33016.84,
+    "handles_hazardous_materials": false
+  },
+  "partner_0006": {
+    "partner_id": "partner_0006",
+    "storage_capacity_m3": 40350.06,
+    "handles_hazardous_materials": false
+  },
+  "partner_0007": {
+    "partner_id": "partner_0007",
+    "storage_capacity_m3": 7486.84,
+    "handles_hazardous_materials": false
+  },
+  "partner_0008": {
+    "partner_id": "partner_0008",
+    "storage_capacity_m3": 27276.99,
+    "handles_hazardous_materials": false
+  },
+  "partner_0009": {
+    "partner_id": "partner_0009",
+    "storage_capacity_m3": 52035.26,
+    "handles_hazardous_materials": false
+  },
+  "partner_0012": {
+    "partner_id": "partner_0012",
+    "storage_capacity_m3": 51704.96,
+    "handles_hazardous_materials": true
+  },
+  "partner_0018": {
+    "partner_id": "partner_0018",
+    "storage_capacity_m3": 89033.45,
+    "handles_hazardous_materials": false
+  },
+  "partner_0020": {
+    "partner_id": "partner_0020",
+    "storage_capacity_m3": 40410.13,
+    "handles_hazardous_materials": false
+  },
+  "partner_0024": {
+    "partner_id": "partner_0024",
+    "storage_capacity_m3": 59195.01,
+    "handles_hazardous_materials": false
+  }
+}

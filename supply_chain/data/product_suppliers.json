@@ -1,0 +1,762 @@
+{
+  "ps_0001": {
+    "product_supplier_id": "ps_0001",
+    "sku": "COM-0001",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-WIDE-453",
+    "cost": 685.62,
+    "lead_time_days": 39
+  },
+  "ps_0002": {
+    "product_supplier_id": "ps_0002",
+    "sku": "RAW-0002",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-LEADER-581",
+    "cost": 928.67,
+    "lead_time_days": 8
+  },
+  "ps_0003": {
+    "product_supplier_id": "ps_0003",
+    "sku": "RAW-0002",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-LAWYER-847",
+    "cost": 723.32,
+    "lead_time_days": 42
+  },
+  "ps_0004": {
+    "product_supplier_id": "ps_0004",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-ENVIRONMENT-227",
+    "cost": 505.15,
+    "lead_time_days": 8
+  },
+  "ps_0005": {
+    "product_supplier_id": "ps_0005",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-SERVICE-559",
+    "cost": 615.91,
+    "lead_time_days": 28
+  },
+  "ps_0006": {
+    "product_supplier_id": "ps_0006",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-OVER-912",
+    "cost": 495.48,
+    "lead_time_days": 17
+  },
+  "ps_0007": {
+    "product_supplier_id": "ps_0007",
+    "sku": "RAW-0004",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-STOP-355",
+    "cost": 547.15,
+    "lead_time_days": 8
+  },
+  "ps_0008": {
+    "product_supplier_id": "ps_0008",
+    "sku": "RAW-0004",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-APPROACH-561",
+    "cost": 444.73,
+    "lead_time_days": 8
+  },
+  "ps_0009": {
+    "product_supplier_id": "ps_0009",
+    "sku": "FIN-0005",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-VIEW-452",
+    "cost": 334.58,
+    "lead_time_days": 33
+  },
+  "ps_0010": {
+    "product_supplier_id": "ps_0010",
+    "sku": "FIN-0005",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-WEEK-520",
+    "cost": 361.8,
+    "lead_time_days": 27
+  },
+  "ps_0011": {
+    "product_supplier_id": "ps_0011",
+    "sku": "FIN-0005",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-SERIES-654",
+    "cost": 404.94,
+    "lead_time_days": 17
+  },
+  "ps_0012": {
+    "product_supplier_id": "ps_0012",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-ACT-223",
+    "cost": 263.62,
+    "lead_time_days": 31
+  },
+  "ps_0013": {
+    "product_supplier_id": "ps_0013",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-SING-898",
+    "cost": 340.1,
+    "lead_time_days": 9
+  },
+  "ps_0014": {
+    "product_supplier_id": "ps_0014",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-PREVENT-119",
+    "cost": 318.25,
+    "lead_time_days": 20
+  },
+  "ps_0015": {
+    "product_supplier_id": "ps_0015",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-DEGREE-914",
+    "cost": 446.31,
+    "lead_time_days": 11
+  },
+  "ps_0016": {
+    "product_supplier_id": "ps_0016",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-THESE-706",
+    "cost": 518.29,
+    "lead_time_days": 21
+  },
+  "ps_0017": {
+    "product_supplier_id": "ps_0017",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-MUST-524",
+    "cost": 556.88,
+    "lead_time_days": 10
+  },
+  "ps_0018": {
+    "product_supplier_id": "ps_0018",
+    "sku": "COM-0008",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-SEE-116",
+    "cost": 757.09,
+    "lead_time_days": 40
+  },
+  "ps_0019": {
+    "product_supplier_id": "ps_0019",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-REST-824",
+    "cost": 638.58,
+    "lead_time_days": 21
+  },
+  "ps_0020": {
+    "product_supplier_id": "ps_0020",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-HOLD-689",
+    "cost": 559.7,
+    "lead_time_days": 25
+  },
+  "ps_0021": {
+    "product_supplier_id": "ps_0021",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-SPORT-629",
+    "cost": 561.57,
+    "lead_time_days": 7
+  },
+  "ps_0022": {
+    "product_supplier_id": "ps_0022",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-AND-897",
+    "cost": 602.02,
+    "lead_time_days": 21
+  },
+  "ps_0023": {
+    "product_supplier_id": "ps_0023",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-LIST-274",
+    "cost": 416.98,
+    "lead_time_days": 24
+  },
+  "ps_0024": {
+    "product_supplier_id": "ps_0024",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-NOTHING-634",
+    "cost": 476.57,
+    "lead_time_days": 38
+  },
+  "ps_0025": {
+    "product_supplier_id": "ps_0025",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-NORTH-696",
+    "cost": 631.36,
+    "lead_time_days": 39
+  },
+  "ps_0026": {
+    "product_supplier_id": "ps_0026",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-INTERVIEW-741",
+    "cost": 492.81,
+    "lead_time_days": 31
+  },
+  "ps_0027": {
+    "product_supplier_id": "ps_0027",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-REAL-469",
+    "cost": 643.8,
+    "lead_time_days": 27
+  },
+  "ps_0028": {
+    "product_supplier_id": "ps_0028",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-WAY-921",
+    "cost": 731.93,
+    "lead_time_days": 22
+  },
+  "ps_0029": {
+    "product_supplier_id": "ps_0029",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-FEELING-712",
+    "cost": 890.38,
+    "lead_time_days": 13
+  },
+  "ps_0030": {
+    "product_supplier_id": "ps_0030",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-EVERYONE-893",
+    "cost": 658.82,
+    "lead_time_days": 44
+  },
+  "ps_0031": {
+    "product_supplier_id": "ps_0031",
+    "sku": "FIN-0013",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-PASS-731",
+    "cost": 76.49,
+    "lead_time_days": 45
+  },
+  "ps_0032": {
+    "product_supplier_id": "ps_0032",
+    "sku": "FIN-0013",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-SOME-322",
+    "cost": 91.65,
+    "lead_time_days": 40
+  },
+  "ps_0033": {
+    "product_supplier_id": "ps_0033",
+    "sku": "RAW-0014",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-ANY-598",
+    "cost": 346.25,
+    "lead_time_days": 19
+  },
+  "ps_0034": {
+    "product_supplier_id": "ps_0034",
+    "sku": "SER-0015",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-DISCUSS-911",
+    "cost": 799.86,
+    "lead_time_days": 18
+  },
+  "ps_0035": {
+    "product_supplier_id": "ps_0035",
+    "sku": "SER-0016",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-FINE-782",
+    "cost": 891.81,
+    "lead_time_days": 27
+  },
+  "ps_0036": {
+    "product_supplier_id": "ps_0036",
+    "sku": "SER-0016",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-FEELING-443",
+    "cost": 1010.61,
+    "lead_time_days": 44
+  },
+  "ps_0037": {
+    "product_supplier_id": "ps_0037",
+    "sku": "SER-0016",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-COLOR-910",
+    "cost": 1078.76,
+    "lead_time_days": 21
+  },
+  "ps_0038": {
+    "product_supplier_id": "ps_0038",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-VALUE-827",
+    "cost": 251.57,
+    "lead_time_days": 11
+  },
+  "ps_0039": {
+    "product_supplier_id": "ps_0039",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-TELEVISION-631",
+    "cost": 232.51,
+    "lead_time_days": 35
+  },
+  "ps_0040": {
+    "product_supplier_id": "ps_0040",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-ACCEPT-469",
+    "cost": 218.3,
+    "lead_time_days": 33
+  },
+  "ps_0041": {
+    "product_supplier_id": "ps_0041",
+    "sku": "COM-0018",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-GIVE-383",
+    "cost": 106.82,
+    "lead_time_days": 36
+  },
+  "ps_0042": {
+    "product_supplier_id": "ps_0042",
+    "sku": "COM-0018",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-SMILE-599",
+    "cost": 104.98,
+    "lead_time_days": 20
+  },
+  "ps_0043": {
+    "product_supplier_id": "ps_0043",
+    "sku": "COM-0018",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-WATER-636",
+    "cost": 112.95,
+    "lead_time_days": 13
+  },
+  "ps_0044": {
+    "product_supplier_id": "ps_0044",
+    "sku": "FIN-0019",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-HEART-176",
+    "cost": 19.04,
+    "lead_time_days": 25
+  },
+  "ps_0045": {
+    "product_supplier_id": "ps_0045",
+    "sku": "FIN-0019",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-SIGNIFICANT-318",
+    "cost": 26.94,
+    "lead_time_days": 38
+  },
+  "ps_0046": {
+    "product_supplier_id": "ps_0046",
+    "sku": "FIN-0019",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-YOUNG-627",
+    "cost": 20.35,
+    "lead_time_days": 30
+  },
+  "ps_0047": {
+    "product_supplier_id": "ps_0047",
+    "sku": "SER-0020",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-MUCH-763",
+    "cost": 72.44,
+    "lead_time_days": 22
+  },
+  "ps_0048": {
+    "product_supplier_id": "ps_0048",
+    "sku": "SER-0020",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-GAME-621",
+    "cost": 86.57,
+    "lead_time_days": 30
+  },
+  "ps_0049": {
+    "product_supplier_id": "ps_0049",
+    "sku": "SER-0020",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-HEAVY-857",
+    "cost": 65.56,
+    "lead_time_days": 26
+  },
+  "ps_0050": {
+    "product_supplier_id": "ps_0050",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-NATURE-449",
+    "cost": 28.2,
+    "lead_time_days": 9
+  },
+  "ps_0051": {
+    "product_supplier_id": "ps_0051",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-MANY-795",
+    "cost": 31.63,
+    "lead_time_days": 10
+  },
+  "ps_0052": {
+    "product_supplier_id": "ps_0052",
+    "sku": "FIN-0022",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-AGENT-257",
+    "cost": 887.62,
+    "lead_time_days": 29
+  },
+  "ps_0053": {
+    "product_supplier_id": "ps_0053",
+    "sku": "FIN-0022",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-NEAR-619",
+    "cost": 1077.43,
+    "lead_time_days": 18
+  },
+  "ps_0054": {
+    "product_supplier_id": "ps_0054",
+    "sku": "FIN-0022",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-INSIDE-761",
+    "cost": 1057.89,
+    "lead_time_days": 36
+  },
+  "ps_0055": {
+    "product_supplier_id": "ps_0055",
+    "sku": "COM-0023",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-MOUTH-996",
+    "cost": 1080.78,
+    "lead_time_days": 28
+  },
+  "ps_0056": {
+    "product_supplier_id": "ps_0056",
+    "sku": "FIN-0024",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-EVERYTHING-148",
+    "cost": 1010.66,
+    "lead_time_days": 34
+  },
+  "ps_0057": {
+    "product_supplier_id": "ps_0057",
+    "sku": "FIN-0024",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-OK-913",
+    "cost": 862.4,
+    "lead_time_days": 31
+  },
+  "ps_0058": {
+    "product_supplier_id": "ps_0058",
+    "sku": "FIN-0024",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-THOSE-764",
+    "cost": 765.92,
+    "lead_time_days": 13
+  },
+  "ps_0059": {
+    "product_supplier_id": "ps_0059",
+    "sku": "RAW-0025",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-GOOD-607",
+    "cost": 96.08,
+    "lead_time_days": 37
+  },
+  "ps_0060": {
+    "product_supplier_id": "ps_0060",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-ME-912",
+    "cost": 797.4,
+    "lead_time_days": 11
+  },
+  "ps_0061": {
+    "product_supplier_id": "ps_0061",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-SECOND-442",
+    "cost": 629.74,
+    "lead_time_days": 29
+  },
+  "ps_0062": {
+    "product_supplier_id": "ps_0062",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-SKIN-360",
+    "cost": 856.57,
+    "lead_time_days": 30
+  },
+  "ps_0063": {
+    "product_supplier_id": "ps_0063",
+    "sku": "COM-0027",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-BABY-644",
+    "cost": 898.89,
+    "lead_time_days": 20
+  },
+  "ps_0064": {
+    "product_supplier_id": "ps_0064",
+    "sku": "COM-0027",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-STATION-736",
+    "cost": 828.78,
+    "lead_time_days": 29
+  },
+  "ps_0065": {
+    "product_supplier_id": "ps_0065",
+    "sku": "COM-0028",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-SCENE-954",
+    "cost": 13.95,
+    "lead_time_days": 45
+  },
+  "ps_0066": {
+    "product_supplier_id": "ps_0066",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-CATCH-956",
+    "cost": 207.92,
+    "lead_time_days": 42
+  },
+  "ps_0067": {
+    "product_supplier_id": "ps_0067",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-PERFORMANCE-633",
+    "cost": 177.03,
+    "lead_time_days": 8
+  },
+  "ps_0068": {
+    "product_supplier_id": "ps_0068",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-AIR-129",
+    "cost": 179.36,
+    "lead_time_days": 38
+  },
+  "ps_0069": {
+    "product_supplier_id": "ps_0069",
+    "sku": "COM-0030",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-TWO-594",
+    "cost": 107.42,
+    "lead_time_days": 18
+  },
+  "ps_0070": {
+    "product_supplier_id": "ps_0070",
+    "sku": "SER-0031",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-GLASS-436",
+    "cost": 539.1,
+    "lead_time_days": 21
+  },
+  "ps_0071": {
+    "product_supplier_id": "ps_0071",
+    "sku": "SER-0031",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-GOOD-571",
+    "cost": 593.9,
+    "lead_time_days": 29
+  },
+  "ps_0072": {
+    "product_supplier_id": "ps_0072",
+    "sku": "SER-0031",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-INFORMATION-231",
+    "cost": 410.65,
+    "lead_time_days": 45
+  },
+  "ps_0073": {
+    "product_supplier_id": "ps_0073",
+    "sku": "COM-0032",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-WINDOW-584",
+    "cost": 477.93,
+    "lead_time_days": 8
+  },
+  "ps_0074": {
+    "product_supplier_id": "ps_0074",
+    "sku": "COM-0032",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-DECADE-297",
+    "cost": 441.68,
+    "lead_time_days": 15
+  },
+  "ps_0075": {
+    "product_supplier_id": "ps_0075",
+    "sku": "FIN-0033",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-COUPLE-320",
+    "cost": 758.36,
+    "lead_time_days": 43
+  },
+  "ps_0076": {
+    "product_supplier_id": "ps_0076",
+    "sku": "FIN-0034",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-PARENT-170",
+    "cost": 492.74,
+    "lead_time_days": 12
+  },
+  "ps_0077": {
+    "product_supplier_id": "ps_0077",
+    "sku": "FIN-0034",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-IMPROVE-713",
+    "cost": 646.36,
+    "lead_time_days": 28
+  },
+  "ps_0078": {
+    "product_supplier_id": "ps_0078",
+    "sku": "FIN-0034",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-CANDIDATE-377",
+    "cost": 614.12,
+    "lead_time_days": 22
+  },
+  "ps_0079": {
+    "product_supplier_id": "ps_0079",
+    "sku": "RAW-0035",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-SIX-357",
+    "cost": 662.84,
+    "lead_time_days": 26
+  },
+  "ps_0080": {
+    "product_supplier_id": "ps_0080",
+    "sku": "RAW-0035",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-AVOID-676",
+    "cost": 903.97,
+    "lead_time_days": 26
+  },
+  "ps_0081": {
+    "product_supplier_id": "ps_0081",
+    "sku": "RAW-0035",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-ANY-123",
+    "cost": 873.69,
+    "lead_time_days": 31
+  },
+  "ps_0082": {
+    "product_supplier_id": "ps_0082",
+    "sku": "RAW-0036",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-PAGE-318",
+    "cost": 737.06,
+    "lead_time_days": 15
+  },
+  "ps_0083": {
+    "product_supplier_id": "ps_0083",
+    "sku": "RAW-0036",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-TIME-214",
+    "cost": 691.23,
+    "lead_time_days": 11
+  },
+  "ps_0084": {
+    "product_supplier_id": "ps_0084",
+    "sku": "RAW-0036",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-PAINTING-320",
+    "cost": 836.02,
+    "lead_time_days": 18
+  },
+  "ps_0085": {
+    "product_supplier_id": "ps_0085",
+    "sku": "RAW-0037",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-TRAVEL-542",
+    "cost": 794.83,
+    "lead_time_days": 12
+  },
+  "ps_0086": {
+    "product_supplier_id": "ps_0086",
+    "sku": "RAW-0037",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-INTEREST-866",
+    "cost": 621.95,
+    "lead_time_days": 42
+  },
+  "ps_0087": {
+    "product_supplier_id": "ps_0087",
+    "sku": "RAW-0037",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-MISS-544",
+    "cost": 596.89,
+    "lead_time_days": 29
+  },
+  "ps_0088": {
+    "product_supplier_id": "ps_0088",
+    "sku": "COM-0038",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-HUMAN-714",
+    "cost": 314.2,
+    "lead_time_days": 12
+  },
+  "ps_0089": {
+    "product_supplier_id": "ps_0089",
+    "sku": "COM-0038",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-STORY-159",
+    "cost": 287.41,
+    "lead_time_days": 18
+  },
+  "ps_0090": {
+    "product_supplier_id": "ps_0090",
+    "sku": "COM-0039",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-NO-964",
+    "cost": 18.94,
+    "lead_time_days": 27
+  },
+  "ps_0091": {
+    "product_supplier_id": "ps_0091",
+    "sku": "COM-0039",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-LITTLE-355",
+    "cost": 16.67,
+    "lead_time_days": 20
+  },
+  "ps_0092": {
+    "product_supplier_id": "ps_0092",
+    "sku": "COM-0039",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-SET-237",
+    "cost": 18.4,
+    "lead_time_days": 22
+  },
+  "ps_0093": {
+    "product_supplier_id": "ps_0093",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0015",
+    "supplier_sku": "SUP-ALONG-761",
+    "cost": 1030.65,
+    "lead_time_days": 22
+  },
+  "ps_0094": {
+    "product_supplier_id": "ps_0094",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0013",
+    "supplier_sku": "SUP-MODEL-391",
+    "cost": 785.66,
+    "lead_time_days": 13
+  },
+  "ps_0095": {
+    "product_supplier_id": "ps_0095",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0019",
+    "supplier_sku": "SUP-SUBJECT-575",
+    "cost": 797.63,
+    "lead_time_days": 34
+  }
+}

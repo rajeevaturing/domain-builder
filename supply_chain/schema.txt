@@ -1,0 +1,170 @@
+Table Partners {
+  partner_id uuid [pk]
+  partner_type ENUM('SUPPLIER', 'CUSTOMER', 'LOGISTICS_PROVIDER', 'WAREHOUSE_PARTNER') [not null]
+  legal_name varchar(255) [not null]
+  tax_identifier varchar(100) [unique, not null, note: 'e.g., EIN in the US']
+  status ENUM('ACTIVE', 'INACTIVE', 'PENDING_REVIEW') [not null]
+  primary_contact_email varchar(255) [not null]
+}
+
+Table SupplierDetails {
+  partner_id uuid [pk, ref: > Partners.partner_id]
+  compliance_status ENUM('COMPLIANT', 'NON_COMPLIANT') [not null]
+  default_lead_time_days int
+}
+
+Table CustomerDetails {
+  partner_id uuid [pk, ref: > Partners.partner_id]
+  credit_status ENUM('APPROVED', 'ON_HOLD', 'REJECTED') [not null]
+  kyc_status ENUM('VERIFIED', 'PENDING', 'FAILED') [not null]
+}
+
+Table LogisticsProviderDetails {
+  partner_id uuid [pk, ref: > Partners.partner_id]
+  supported_modes ENUM('AIR', 'SEA', 'LAND', 'MULTIMODAL') [not null]
+  performance_rating decimal(3,2)
+}
+
+Table WarehousePartnerDetails {
+  partner_id uuid [pk, ref: > Partners.partner_id]
+  storage_capacity_m3 decimal(10,2)
+  handles_hazardous_materials boolean [not null]
+}
+
+//// --------------------------------------
+////  Core Business Entity Tables
+//// --------------------------------------
+
+Table Products {
+  sku varchar(100) [pk]
+  name varchar(255) [not null]
+  product_category ENUM('RAW_MATERIAL', 'FINISHED_GOOD', 'COMPONENT', 'SERVICE') [not null]
+  standard_cost decimal(10, 2) [not null, note: 'Represents average or standard cost']
+}
+
+Table ProductSuppliers {
+  product_supplier_id uuid [pk]
+  sku varchar(100) [ref: > Products.sku, not null]
+  supplier_id uuid [ref: > Partners.partner_id, not null]
+  supplier_sku varchar(100) [note: 'The part number the supplier uses']
+  cost decimal(10, 2) [not null, note: 'The cost from this specific supplier']
+  lead_time_days int [not null, note: 'The lead time from this specific supplier']
+
+  Indexes {
+    (sku, supplier_id) [unique]
+  }
+}
+
+Table Warehouses {
+  location_id uuid [pk]
+  partner_id uuid [ref: > Partners.partner_id, note: 'Null if company-owned']
+  name varchar(255) [not null]
+  address varchar(255) [not null]
+  city varchar(100) [not null]
+  country varchar(100) [not null]
+}
+
+Table Inventory {
+  inventory_id uuid [pk]
+  sku varchar(100) [ref: > Products.sku, not null]
+  location_id uuid [ref: > Warehouses.location_id, not null]
+  on_hand_qty int [not null]
+  available_qty int [not null]
+  on_order_qty int [not null]
+}
+
+//// --------------------------------------
+////  Order & Transaction Tables
+//// --------------------------------------
+
+Table PurchaseOrders {
+  po_number varchar(50) [pk]
+  supplier_id uuid [ref: > Partners.partner_id, not null]
+  location_id uuid [ref: > Warehouses.location_id, not null]
+  status ENUM('DRAFT', 'PENDING_APPROVAL', 'APPROVED', 'SENT', 'ACKNOWLEDGED', 'IN_TRANSIT', 'PARTIALLY_RECEIVED', 'RECEIVED', 'CLOSED', 'CANCELLED') [not null]
+  creation_date date [not null]
+  requested_delivery_date date
+}
+
+Table PurchaseOrderItems {
+  po_item_id uuid [pk]
+  po_number varchar(50) [ref: > PurchaseOrders.po_number, not null]
+  sku varchar(100) [ref: > Products.sku, not null]
+  quantity int [not null]
+  unit_price decimal(10, 2) [not null, note: 'Price from ProductSuppliers at time of order']
+}
+
+Table SalesOrders {
+  so_number varchar(50) [pk]
+  customer_id uuid [ref: > Partners.partner_id, not null]
+  location_id uuid [ref: > Warehouses.location_id, not null]
+  status ENUM('DRAFT', 'PENDING_APPROVAL', 'APPROVED', 'IN_TRANSIT', 'DELIVERED', 'CANCELLED') [not null]
+  creation_date date [not null]
+  requested_ship_date date
+}
+
+Table SalesOrderItems {
+  so_item_id uuid [pk]
+  so_number varchar(50) [ref: > SalesOrders.so_number, not null]
+  sku varchar(100) [ref: > Products.sku, not null]
+  quantity int [not null]
+  unit_price decimal(10, 2) [not null]
+}
+
+//// --------------------------------------
+////  Logistics & Returns Tables
+//// --------------------------------------
+
+Table Shipments {
+  shipment_id uuid [pk]
+  logistics_provider_id uuid [ref: > Partners.partner_id, not null]
+  tracking_number varchar(100) [unique]
+  bol_number varchar(100) [unique]
+  transport_mode ENUM('AIR', 'SEA', 'LAND', 'MULTIMODAL') [not null]
+  status ENUM('SCHEDULED', 'IN_TRANSIT', 'DELAYED', 'CUSTOMS_HOLD', 'DELIVERED') [not null]
+  scheduled_pickup_date date
+  delivered_date date
+}
+
+Table ShipmentItems {
+  shipment_item_id uuid [pk]
+  shipment_id uuid [ref: > Shipments.shipment_id, not null]
+  so_item_id uuid [ref: > SalesOrderItems.so_item_id, not null, note: 'Links a shipment to a specific line item on a sales order']
+  quantity_shipped int [not null]
+}
+
+Table RMAs {
+  rma_number varchar(50) [pk]
+  so_number varchar(50) [ref: > SalesOrders.so_number]
+  return_reason ENUM('DAMAGED_GOODS', 'INCORRECT_PRODUCT', 'QUALITY_ISSUE', 'CUSTOMER_DISSATISFACTION') [not null]
+  status ENUM('REQUESTED', 'APPROVED', 'PROCESSED', 'CLOSED') [not null]
+  creation_date date [not null]
+}
+
+Table RMAItems {
+  rma_item_id uuid [pk]
+  rma_number varchar(50) [ref: > RMAs.rma_number, not null]
+  sku varchar(100) [ref: > Products.sku, not null]
+  quantity int [not null]
+  condition ENUM('GOOD', 'DAMAGED') [not null]
+}
+
+//// --------------------------------------
+////  Compliance & Tracking Tables
+//// --------------------------------------
+
+Table PartnerNonCompliance {
+  record_id uuid [pk]
+  partner_id uuid [ref: > Partners.partner_id, not null]
+  category ENUM('LATE_DELIVERY', 'QUALITY_ISSUE', 'DOCUMENTATION_ERROR', 'COMMUNICATION_FAILURE') [not null]
+  status ENUM('OPEN', 'UNDER_REVIEW', 'RESOLVED') [not null]
+  incident_date date [not null]
+}
+
+Table Evidences {
+  evidence_id uuid [pk]
+  record_id uuid [ref: > PartnerNonCompliance.record_id, not null, note: 'Links to the non-compliance event']
+  shipment_id uuid [ref: > Shipments.shipment_id, note: 'Link to a shipment']
+  rma_number varchar(50) [ref: > RMAs.rma_number, note: 'Link to an RMA']
+  po_number varchar(50) [ref: > PurchaseOrders.po_number, note: 'Link to a PO']
+}

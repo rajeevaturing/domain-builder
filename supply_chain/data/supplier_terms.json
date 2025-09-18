@@ -1,0 +1,42 @@
+{
+  "st_0001": {
+    "terms_id": "st_0001",
+    "supplier_id": "partner_0013",
+    "payment_terms": "Net 60",
+    "cancellation_fee_pct": 0.018,
+    "return_window_days": 60,
+    "quality_guarantee": true
+  },
+  "st_0002": {
+    "terms_id": "st_0002",
+    "supplier_id": "partner_0015",
+    "payment_terms": "Prepay",
+    "cancellation_fee_pct": 0.041,
+    "return_window_days": 90,
+    "quality_guarantee": true
+  },
+  "st_0003": {
+    "terms_id": "st_0003",
+    "supplier_id": "partner_0019",
+    "payment_terms": "Net 30",
+    "cancellation_fee_pct": 0.025,
+    "return_window_days": 90,
+    "quality_guarantee": false
+  },
+  "st_0004": {
+    "terms_id": "st_0004",
+    "supplier_id": "partner_0021",
+    "payment_terms": "Net 60",
+    "cancellation_fee_pct": 0.022,
+    "return_window_days": 90,
+    "quality_guarantee": true
+  },
+  "st_0005": {
+    "terms_id": "st_0005",
+    "supplier_id": "partner_0030",
+    "payment_terms": "Prepay",
+    "cancellation_fee_pct": 0.095,
+    "return_window_days": 90,
+    "quality_guarantee": true
+  }
+}

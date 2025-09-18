@@ -1,0 +1,27 @@
+{
+  "cr_0001": {
+    "cancellation_reason_id": "cr_0001",
+    "reason_code": "CHANGE_BUSINESS_REQ",
+    "description": "Change in Business Requirements"
+  },
+  "cr_0002": {
+    "cancellation_reason_id": "cr_0002",
+    "reason_code": "SUPPLIER_NONCOMPLIANCE",
+    "description": "Supplier Non-Compliance"
+  },
+  "cr_0003": {
+    "cancellation_reason_id": "cr_0003",
+    "reason_code": "DATA_ENTRY_ERROR",
+    "description": "Data Entry Error"
+  },
+  "cr_0004": {
+    "cancellation_reason_id": "cr_0004",
+    "reason_code": "DUPLICATE_ORDER",
+    "description": "Duplicate Order"
+  },
+  "cr_0005": {
+    "cancellation_reason_id": "cr_0005",
+    "reason_code": "MUTUAL_AGREEMENT",
+    "description": "Mutual Agreement"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "po_0001": {
+    "purchase_order_id": "po_0001",
+    "po_number": "PO-2025-0001",
+    "supplier_id": "partner_0013",
+    "location_id": "loc_0001",
+    "status": "CLOSED",
+    "creation_date": "2025-04-01",
+    "requested_delivery_date": "2025-05-09"
+  },
+  "po_0002": {
+    "purchase_order_id": "po_0002",
+    "po_number": "PO-2025-0002",
+    "supplier_id": "partner_0021",
+    "location_id": "loc_0006",
+    "status": "IN_TRANSIT",
+    "creation_date": "2025-03-22",
+    "requested_delivery_date": "2025-04-17"
+  },
+  "po_0003": {
+    "purchase_order_id": "po_0003",
+    "po_number": "PO-2025-0003",
+    "supplier_id": "partner_0021",
+    "location_id": "loc_0005",
+    "status": "IN_TRANSIT",
+    "creation_date": "2025-04-01",
+    "requested_delivery_date": "2025-05-15"
+  },
+  "po_0004": {
+    "purchase_order_id": "po_0004",
+    "po_number": "PO-2025-0004",
+    "supplier_id": "partner_0019",
+    "location_id": "loc_0004",
+    "status": "DRAFT",
+    "creation_date": "2025-07-15",
+    "requested_delivery_date": "2025-07-30"
+  },
+  "po_0005": {
+    "purchase_order_id": "po_0005",
+    "po_number": "PO-2025-0005",
+    "supplier_id": "partner_0013",
+    "location_id": "loc_0008",
+    "status": "DRAFT",
+    "creation_date": "2025-06-09",
+    "requested_delivery_date": "2025-06-23"
+  },
+  "po_0006": {
+    "purchase_order_id": "po_0006",
+    "po_number": "PO-2025-0006",
+    "supplier_id": "partner_0021",
+    "location_id": "loc_0003",
+    "status": "APPROVED",
+    "creation_date": "2025-08-13",
+    "requested_delivery_date": "2025-09-14"
+  },
+  "po_0007": {
+    "purchase_order_id": "po_0007",
+    "po_number": "PO-2025-0007",
+    "supplier_id": "partner_0030",
+    "location_id": "loc_0003",
+    "status": "DRAFT",
+    "creation_date": "2025-08-22",
+    "requested_delivery_date": "2025-09-07"
+  },
+  "po_0008": {
+    "purchase_order_id": "po_0008",
+    "po_number": "PO-2025-0008",
+    "supplier_id": "partner_0021",
+    "location_id": "loc_0004",
+    "status": "CLOSED",
+    "creation_date": "2025-05-01",
+    "requested_delivery_date": "2025-05-20"
+  },
+  "po_0009": {
+    "purchase_order_id": "po_0009",
+    "po_number": "PO-2025-0009",
+    "supplier_id": "partner_0030",
+    "location_id": "loc_0008",
+    "status": "APPROVED",
+    "creation_date": "2025-07-04",
+    "requested_delivery_date": "2025-07-15"
+  },
+  "po_0010": {
+    "purchase_order_id": "po_0010",
+    "po_number": "PO-2025-0010",
+    "supplier_id": "partner_0015",
+    "location_id": "loc_0007",
+    "status": "RECEIVED",
+    "creation_date": "2025-07-26",
+    "requested_delivery_date": "2025-08-10"
+  },
+  "po_0011": {
+    "purchase_order_id": "po_0011",
+    "po_number": "PO-2025-0011",
+    "supplier_id": "partner_0021",
+    "location_id": "loc_0003",
+    "status": "CANCELLED",
+    "creation_date": "2025-06-13",
+    "requested_delivery_date": "2025-08-05"
+  },
+  "po_0012": {
+    "purchase_order_id": "po_0012",
+    "po_number": "PO-2025-0012",
+    "supplier_id": "partner_0015",
+    "location_id": "loc_0002",
+    "status": "IN_TRANSIT",
+    "creation_date": "2025-03-31",
+    "requested_delivery_date": "2025-04-25"
+  },
+  "po_0013": {
+    "purchase_order_id": "po_0013",
+    "po_number": "PO-2025-0013",
+    "supplier_id": "partner_0019",
+    "location_id": "loc_0008",
+    "status": "SENT",
+    "creation_date": "2025-08-30",
+    "requested_delivery_date": "2025-09-24"
+  },
+  "po_0014": {
+    "purchase_order_id": "po_0014",
+    "po_number": "PO-2025-0014",
+    "supplier_id": "partner_0019",
+    "location_id": "loc_0006",
+    "status": "APPROVED",
+    "creation_date": "2025-08-21",
+    "requested_delivery_date": "2025-10-10"
+  },
+  "po_0015": {
+    "purchase_order_id": "po_0015",
+    "po_number": "PO-2025-0015",
+    "supplier_id": "partner_0013",
+    "location_id": "loc_0008",
+    "status": "APPROVED",
+    "creation_date": "2025-07-21",
+    "requested_delivery_date": "2025-08-16"
+  },
+  "po_0016": {
+    "purchase_order_id": "po_0016",
+    "po_number": "PO-2025-0016",
+    "supplier_id": "partner_0015",
+    "location_id": "loc_0005",
+    "status": "PENDING_APPROVAL",
+    "creation_date": "2025-06-01",
+    "requested_delivery_date": "2025-07-10"
+  },
+  "po_0017": {
+    "purchase_order_id": "po_0017",
+    "po_number": "PO-2025-0017",
+    "supplier_id": "partner_0015",
+    "location_id": "loc_0004",
+    "status": "PENDING_APPROVAL",
+    "creation_date": "2025-07-07",
+    "requested_delivery_date": "2025-08-21"
+  },
+  "po_0018": {
+    "purchase_order_id": "po_0018",
+    "po_number": "PO-2025-0018",
+    "supplier_id": "partner_0030",
+    "location_id": "loc_0007",
+    "status": "PARTIALLY_RECEIVED",
+    "creation_date": "2025-08-05",
+    "requested_delivery_date": "2025-08-28"
+  },
+  "po_0019": {
+    "purchase_order_id": "po_0019",
+    "po_number": "PO-2025-0019",
+    "supplier_id": "partner_0030",
+    "location_id": "loc_0003",
+    "status": "ACKNOWLEDGED",
+    "creation_date": "2025-07-02",
+    "requested_delivery_date": "2025-07-11"
+  },
+  "po_0020": {
+    "purchase_order_id": "po_0020",
+    "po_number": "PO-2025-0020",
+    "supplier_id": "partner_0013",
+    "location_id": "loc_0002",
+    "status": "CLOSED",
+    "creation_date": "2025-06-13",
+    "requested_delivery_date": "2025-07-04"
+  },
+  "po_0021": {
+    "purchase_order_id": "po_0021",
+    "po_number": "PO-2025-0021",
+    "supplier_id": "partner_0013",
+    "location_id": "loc_0003",
+    "status": "IN_TRANSIT",
+    "creation_date": "2025-06-11",
+    "requested_delivery_date": "2025-07-19"
+  },
+  "po_0022": {
+    "purchase_order_id": "po_0022",
+    "po_number": "PO-2025-0022",
+    "supplier_id": "partner_0013",
+    "location_id": "loc_0005",
+    "status": "DRAFT",
+    "creation_date": "2025-04-04",
+    "requested_delivery_date": "2025-05-29"
+  },
+  "po_0023": {
+    "purchase_order_id": "po_0023",
+    "po_number": "PO-2025-0023",
+    "supplier_id": "partner_0019",
+    "location_id": "loc_0005",
+    "status": "SENT",
+    "creation_date": "2025-04-05",
+    "requested_delivery_date": "2025-05-09"
+  },
+  "po_0024": {
+    "purchase_order_id": "po_0024",
+    "po_number": "PO-2025-0024",
+    "supplier_id": "partner_0030",
+    "location_id": "loc_0008",
+    "status": "CANCELLED",
+    "creation_date": "2025-08-15",
+    "requested_delivery_date": "2025-09-26"
+  },
+  "po_0025": {
+    "purchase_order_id": "po_0025",
+    "po_number": "PO-2025-0025",
+    "supplier_id": "partner_0015",
+    "location_id": "loc_0003",
+    "status": "CLOSED",
+    "creation_date": "2025-04-11",
+    "requested_delivery_date": "2025-05-22"
+  }
+}

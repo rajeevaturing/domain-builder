@@ -1,0 +1,1318 @@
+{
+  "rp_0001": {
+    "rp_id": "rp_0001",
+    "sku": "RAW-0002",
+    "location_id": "loc_0001",
+    "reorder_point": 88,
+    "reorder_quantity": 531
+  },
+  "rp_0002": {
+    "rp_id": "rp_0002",
+    "sku": "FIN-0003",
+    "location_id": "loc_0001",
+    "reorder_point": 70,
+    "reorder_quantity": 156
+  },
+  "rp_0003": {
+    "rp_id": "rp_0003",
+    "sku": "RAW-0004",
+    "location_id": "loc_0001",
+    "reorder_point": 199,
+    "reorder_quantity": 117
+  },
+  "rp_0004": {
+    "rp_id": "rp_0004",
+    "sku": "SER-0007",
+    "location_id": "loc_0001",
+    "reorder_point": 108,
+    "reorder_quantity": 599
+  },
+  "rp_0005": {
+    "rp_id": "rp_0005",
+    "sku": "COM-0009",
+    "location_id": "loc_0001",
+    "reorder_point": 26,
+    "reorder_quantity": 246
+  },
+  "rp_0006": {
+    "rp_id": "rp_0006",
+    "sku": "RAW-0011",
+    "location_id": "loc_0001",
+    "reorder_point": 25,
+    "reorder_quantity": 380
+  },
+  "rp_0007": {
+    "rp_id": "rp_0007",
+    "sku": "COM-0012",
+    "location_id": "loc_0001",
+    "reorder_point": 162,
+    "reorder_quantity": 458
+  },
+  "rp_0008": {
+    "rp_id": "rp_0008",
+    "sku": "FIN-0013",
+    "location_id": "loc_0001",
+    "reorder_point": 148,
+    "reorder_quantity": 487
+  },
+  "rp_0009": {
+    "rp_id": "rp_0009",
+    "sku": "SER-0016",
+    "location_id": "loc_0001",
+    "reorder_point": 142,
+    "reorder_quantity": 791
+  },
+  "rp_0010": {
+    "rp_id": "rp_0010",
+    "sku": "FIN-0017",
+    "location_id": "loc_0001",
+    "reorder_point": 30,
+    "reorder_quantity": 255
+  },
+  "rp_0011": {
+    "rp_id": "rp_0011",
+    "sku": "FIN-0019",
+    "location_id": "loc_0001",
+    "reorder_point": 133,
+    "reorder_quantity": 213
+  },
+  "rp_0012": {
+    "rp_id": "rp_0012",
+    "sku": "SER-0020",
+    "location_id": "loc_0001",
+    "reorder_point": 64,
+    "reorder_quantity": 132
+  },
+  "rp_0013": {
+    "rp_id": "rp_0013",
+    "sku": "FIN-0022",
+    "location_id": "loc_0001",
+    "reorder_point": 180,
+    "reorder_quantity": 344
+  },
+  "rp_0014": {
+    "rp_id": "rp_0014",
+    "sku": "FIN-0024",
+    "location_id": "loc_0001",
+    "reorder_point": 114,
+    "reorder_quantity": 324
+  },
+  "rp_0015": {
+    "rp_id": "rp_0015",
+    "sku": "COM-0027",
+    "location_id": "loc_0001",
+    "reorder_point": 50,
+    "reorder_quantity": 651
+  },
+  "rp_0016": {
+    "rp_id": "rp_0016",
+    "sku": "COM-0028",
+    "location_id": "loc_0001",
+    "reorder_point": 170,
+    "reorder_quantity": 308
+  },
+  "rp_0017": {
+    "rp_id": "rp_0017",
+    "sku": "COM-0029",
+    "location_id": "loc_0001",
+    "reorder_point": 198,
+    "reorder_quantity": 159
+  },
+  "rp_0018": {
+    "rp_id": "rp_0018",
+    "sku": "SER-0031",
+    "location_id": "loc_0001",
+    "reorder_point": 189,
+    "reorder_quantity": 159
+  },
+  "rp_0019": {
+    "rp_id": "rp_0019",
+    "sku": "FIN-0034",
+    "location_id": "loc_0001",
+    "reorder_point": 94,
+    "reorder_quantity": 542
+  },
+  "rp_0020": {
+    "rp_id": "rp_0020",
+    "sku": "RAW-0035",
+    "location_id": "loc_0001",
+    "reorder_point": 147,
+    "reorder_quantity": 745
+  },
+  "rp_0021": {
+    "rp_id": "rp_0021",
+    "sku": "RAW-0036",
+    "location_id": "loc_0001",
+    "reorder_point": 95,
+    "reorder_quantity": 417
+  },
+  "rp_0022": {
+    "rp_id": "rp_0022",
+    "sku": "COM-0038",
+    "location_id": "loc_0001",
+    "reorder_point": 81,
+    "reorder_quantity": 415
+  },
+  "rp_0023": {
+    "rp_id": "rp_0023",
+    "sku": "SER-0040",
+    "location_id": "loc_0001",
+    "reorder_point": 40,
+    "reorder_quantity": 148
+  },
+  "rp_0024": {
+    "rp_id": "rp_0024",
+    "sku": "RAW-0002",
+    "location_id": "loc_0002",
+    "reorder_point": 36,
+    "reorder_quantity": 642
+  },
+  "rp_0025": {
+    "rp_id": "rp_0025",
+    "sku": "FIN-0003",
+    "location_id": "loc_0002",
+    "reorder_point": 133,
+    "reorder_quantity": 431
+  },
+  "rp_0026": {
+    "rp_id": "rp_0026",
+    "sku": "RAW-0004",
+    "location_id": "loc_0002",
+    "reorder_point": 28,
+    "reorder_quantity": 622
+  },
+  "rp_0027": {
+    "rp_id": "rp_0027",
+    "sku": "COM-0006",
+    "location_id": "loc_0002",
+    "reorder_point": 68,
+    "reorder_quantity": 287
+  },
+  "rp_0028": {
+    "rp_id": "rp_0028",
+    "sku": "SER-0007",
+    "location_id": "loc_0002",
+    "reorder_point": 79,
+    "reorder_quantity": 747
+  },
+  "rp_0029": {
+    "rp_id": "rp_0029",
+    "sku": "COM-0008",
+    "location_id": "loc_0002",
+    "reorder_point": 97,
+    "reorder_quantity": 890
+  },
+  "rp_0030": {
+    "rp_id": "rp_0030",
+    "sku": "COM-0009",
+    "location_id": "loc_0002",
+    "reorder_point": 79,
+    "reorder_quantity": 762
+  },
+  "rp_0031": {
+    "rp_id": "rp_0031",
+    "sku": "RAW-0011",
+    "location_id": "loc_0002",
+    "reorder_point": 120,
+    "reorder_quantity": 183
+  },
+  "rp_0032": {
+    "rp_id": "rp_0032",
+    "sku": "FIN-0013",
+    "location_id": "loc_0002",
+    "reorder_point": 49,
+    "reorder_quantity": 582
+  },
+  "rp_0033": {
+    "rp_id": "rp_0033",
+    "sku": "RAW-0014",
+    "location_id": "loc_0002",
+    "reorder_point": 124,
+    "reorder_quantity": 395
+  },
+  "rp_0034": {
+    "rp_id": "rp_0034",
+    "sku": "FIN-0017",
+    "location_id": "loc_0002",
+    "reorder_point": 186,
+    "reorder_quantity": 779
+  },
+  "rp_0035": {
+    "rp_id": "rp_0035",
+    "sku": "COM-0018",
+    "location_id": "loc_0002",
+    "reorder_point": 165,
+    "reorder_quantity": 594
+  },
+  "rp_0036": {
+    "rp_id": "rp_0036",
+    "sku": "FIN-0022",
+    "location_id": "loc_0002",
+    "reorder_point": 123,
+    "reorder_quantity": 703
+  },
+  "rp_0037": {
+    "rp_id": "rp_0037",
+    "sku": "COM-0023",
+    "location_id": "loc_0002",
+    "reorder_point": 33,
+    "reorder_quantity": 872
+  },
+  "rp_0038": {
+    "rp_id": "rp_0038",
+    "sku": "FIN-0024",
+    "location_id": "loc_0002",
+    "reorder_point": 132,
+    "reorder_quantity": 865
+  },
+  "rp_0039": {
+    "rp_id": "rp_0039",
+    "sku": "RAW-0025",
+    "location_id": "loc_0002",
+    "reorder_point": 75,
+    "reorder_quantity": 843
+  },
+  "rp_0040": {
+    "rp_id": "rp_0040",
+    "sku": "RAW-0026",
+    "location_id": "loc_0002",
+    "reorder_point": 140,
+    "reorder_quantity": 393
+  },
+  "rp_0041": {
+    "rp_id": "rp_0041",
+    "sku": "COM-0027",
+    "location_id": "loc_0002",
+    "reorder_point": 112,
+    "reorder_quantity": 254
+  },
+  "rp_0042": {
+    "rp_id": "rp_0042",
+    "sku": "COM-0029",
+    "location_id": "loc_0002",
+    "reorder_point": 43,
+    "reorder_quantity": 721
+  },
+  "rp_0043": {
+    "rp_id": "rp_0043",
+    "sku": "COM-0030",
+    "location_id": "loc_0002",
+    "reorder_point": 139,
+    "reorder_quantity": 792
+  },
+  "rp_0044": {
+    "rp_id": "rp_0044",
+    "sku": "RAW-0036",
+    "location_id": "loc_0002",
+    "reorder_point": 186,
+    "reorder_quantity": 289
+  },
+  "rp_0045": {
+    "rp_id": "rp_0045",
+    "sku": "COM-0038",
+    "location_id": "loc_0002",
+    "reorder_point": 57,
+    "reorder_quantity": 106
+  },
+  "rp_0046": {
+    "rp_id": "rp_0046",
+    "sku": "COM-0039",
+    "location_id": "loc_0002",
+    "reorder_point": 173,
+    "reorder_quantity": 526
+  },
+  "rp_0047": {
+    "rp_id": "rp_0047",
+    "sku": "SER-0040",
+    "location_id": "loc_0002",
+    "reorder_point": 153,
+    "reorder_quantity": 175
+  },
+  "rp_0048": {
+    "rp_id": "rp_0048",
+    "sku": "COM-0001",
+    "location_id": "loc_0003",
+    "reorder_point": 92,
+    "reorder_quantity": 793
+  },
+  "rp_0049": {
+    "rp_id": "rp_0049",
+    "sku": "RAW-0002",
+    "location_id": "loc_0003",
+    "reorder_point": 34,
+    "reorder_quantity": 519
+  },
+  "rp_0050": {
+    "rp_id": "rp_0050",
+    "sku": "FIN-0003",
+    "location_id": "loc_0003",
+    "reorder_point": 49,
+    "reorder_quantity": 846
+  },
+  "rp_0051": {
+    "rp_id": "rp_0051",
+    "sku": "RAW-0004",
+    "location_id": "loc_0003",
+    "reorder_point": 62,
+    "reorder_quantity": 989
+  },
+  "rp_0052": {
+    "rp_id": "rp_0052",
+    "sku": "COM-0006",
+    "location_id": "loc_0003",
+    "reorder_point": 60,
+    "reorder_quantity": 937
+  },
+  "rp_0053": {
+    "rp_id": "rp_0053",
+    "sku": "SER-0007",
+    "location_id": "loc_0003",
+    "reorder_point": 185,
+    "reorder_quantity": 392
+  },
+  "rp_0054": {
+    "rp_id": "rp_0054",
+    "sku": "COM-0008",
+    "location_id": "loc_0003",
+    "reorder_point": 21,
+    "reorder_quantity": 264
+  },
+  "rp_0055": {
+    "rp_id": "rp_0055",
+    "sku": "COM-0009",
+    "location_id": "loc_0003",
+    "reorder_point": 87,
+    "reorder_quantity": 233
+  },
+  "rp_0056": {
+    "rp_id": "rp_0056",
+    "sku": "SER-0010",
+    "location_id": "loc_0003",
+    "reorder_point": 196,
+    "reorder_quantity": 369
+  },
+  "rp_0057": {
+    "rp_id": "rp_0057",
+    "sku": "RAW-0011",
+    "location_id": "loc_0003",
+    "reorder_point": 20,
+    "reorder_quantity": 230
+  },
+  "rp_0058": {
+    "rp_id": "rp_0058",
+    "sku": "FIN-0013",
+    "location_id": "loc_0003",
+    "reorder_point": 133,
+    "reorder_quantity": 276
+  },
+  "rp_0059": {
+    "rp_id": "rp_0059",
+    "sku": "COM-0018",
+    "location_id": "loc_0003",
+    "reorder_point": 58,
+    "reorder_quantity": 371
+  },
+  "rp_0060": {
+    "rp_id": "rp_0060",
+    "sku": "SER-0020",
+    "location_id": "loc_0003",
+    "reorder_point": 119,
+    "reorder_quantity": 605
+  },
+  "rp_0061": {
+    "rp_id": "rp_0061",
+    "sku": "RAW-0021",
+    "location_id": "loc_0003",
+    "reorder_point": 101,
+    "reorder_quantity": 332
+  },
+  "rp_0062": {
+    "rp_id": "rp_0062",
+    "sku": "FIN-0022",
+    "location_id": "loc_0003",
+    "reorder_point": 30,
+    "reorder_quantity": 697
+  },
+  "rp_0063": {
+    "rp_id": "rp_0063",
+    "sku": "COM-0023",
+    "location_id": "loc_0003",
+    "reorder_point": 156,
+    "reorder_quantity": 368
+  },
+  "rp_0064": {
+    "rp_id": "rp_0064",
+    "sku": "FIN-0024",
+    "location_id": "loc_0003",
+    "reorder_point": 165,
+    "reorder_quantity": 887
+  },
+  "rp_0065": {
+    "rp_id": "rp_0065",
+    "sku": "RAW-0026",
+    "location_id": "loc_0003",
+    "reorder_point": 152,
+    "reorder_quantity": 540
+  },
+  "rp_0066": {
+    "rp_id": "rp_0066",
+    "sku": "COM-0029",
+    "location_id": "loc_0003",
+    "reorder_point": 182,
+    "reorder_quantity": 774
+  },
+  "rp_0067": {
+    "rp_id": "rp_0067",
+    "sku": "SER-0031",
+    "location_id": "loc_0003",
+    "reorder_point": 86,
+    "reorder_quantity": 461
+  },
+  "rp_0068": {
+    "rp_id": "rp_0068",
+    "sku": "COM-0032",
+    "location_id": "loc_0003",
+    "reorder_point": 130,
+    "reorder_quantity": 643
+  },
+  "rp_0069": {
+    "rp_id": "rp_0069",
+    "sku": "FIN-0033",
+    "location_id": "loc_0003",
+    "reorder_point": 98,
+    "reorder_quantity": 982
+  },
+  "rp_0070": {
+    "rp_id": "rp_0070",
+    "sku": "RAW-0035",
+    "location_id": "loc_0003",
+    "reorder_point": 174,
+    "reorder_quantity": 795
+  },
+  "rp_0071": {
+    "rp_id": "rp_0071",
+    "sku": "RAW-0036",
+    "location_id": "loc_0003",
+    "reorder_point": 152,
+    "reorder_quantity": 761
+  },
+  "rp_0072": {
+    "rp_id": "rp_0072",
+    "sku": "COM-0038",
+    "location_id": "loc_0003",
+    "reorder_point": 116,
+    "reorder_quantity": 545
+  },
+  "rp_0073": {
+    "rp_id": "rp_0073",
+    "sku": "COM-0039",
+    "location_id": "loc_0003",
+    "reorder_point": 171,
+    "reorder_quantity": 656
+  },
+  "rp_0074": {
+    "rp_id": "rp_0074",
+    "sku": "COM-0001",
+    "location_id": "loc_0004",
+    "reorder_point": 23,
+    "reorder_quantity": 555
+  },
+  "rp_0075": {
+    "rp_id": "rp_0075",
+    "sku": "RAW-0002",
+    "location_id": "loc_0004",
+    "reorder_point": 181,
+    "reorder_quantity": 953
+  },
+  "rp_0076": {
+    "rp_id": "rp_0076",
+    "sku": "FIN-0005",
+    "location_id": "loc_0004",
+    "reorder_point": 181,
+    "reorder_quantity": 692
+  },
+  "rp_0077": {
+    "rp_id": "rp_0077",
+    "sku": "COM-0006",
+    "location_id": "loc_0004",
+    "reorder_point": 56,
+    "reorder_quantity": 665
+  },
+  "rp_0078": {
+    "rp_id": "rp_0078",
+    "sku": "COM-0008",
+    "location_id": "loc_0004",
+    "reorder_point": 119,
+    "reorder_quantity": 134
+  },
+  "rp_0079": {
+    "rp_id": "rp_0079",
+    "sku": "RAW-0011",
+    "location_id": "loc_0004",
+    "reorder_point": 40,
+    "reorder_quantity": 631
+  },
+  "rp_0080": {
+    "rp_id": "rp_0080",
+    "sku": "COM-0012",
+    "location_id": "loc_0004",
+    "reorder_point": 121,
+    "reorder_quantity": 632
+  },
+  "rp_0081": {
+    "rp_id": "rp_0081",
+    "sku": "SER-0015",
+    "location_id": "loc_0004",
+    "reorder_point": 51,
+    "reorder_quantity": 518
+  },
+  "rp_0082": {
+    "rp_id": "rp_0082",
+    "sku": "COM-0018",
+    "location_id": "loc_0004",
+    "reorder_point": 53,
+    "reorder_quantity": 567
+  },
+  "rp_0083": {
+    "rp_id": "rp_0083",
+    "sku": "FIN-0019",
+    "location_id": "loc_0004",
+    "reorder_point": 47,
+    "reorder_quantity": 513
+  },
+  "rp_0084": {
+    "rp_id": "rp_0084",
+    "sku": "RAW-0021",
+    "location_id": "loc_0004",
+    "reorder_point": 38,
+    "reorder_quantity": 521
+  },
+  "rp_0085": {
+    "rp_id": "rp_0085",
+    "sku": "COM-0023",
+    "location_id": "loc_0004",
+    "reorder_point": 132,
+    "reorder_quantity": 227
+  },
+  "rp_0086": {
+    "rp_id": "rp_0086",
+    "sku": "FIN-0024",
+    "location_id": "loc_0004",
+    "reorder_point": 75,
+    "reorder_quantity": 299
+  },
+  "rp_0087": {
+    "rp_id": "rp_0087",
+    "sku": "RAW-0025",
+    "location_id": "loc_0004",
+    "reorder_point": 67,
+    "reorder_quantity": 367
+  },
+  "rp_0088": {
+    "rp_id": "rp_0088",
+    "sku": "RAW-0026",
+    "location_id": "loc_0004",
+    "reorder_point": 43,
+    "reorder_quantity": 426
+  },
+  "rp_0089": {
+    "rp_id": "rp_0089",
+    "sku": "FIN-0033",
+    "location_id": "loc_0004",
+    "reorder_point": 164,
+    "reorder_quantity": 794
+  },
+  "rp_0090": {
+    "rp_id": "rp_0090",
+    "sku": "FIN-0034",
+    "location_id": "loc_0004",
+    "reorder_point": 44,
+    "reorder_quantity": 472
+  },
+  "rp_0091": {
+    "rp_id": "rp_0091",
+    "sku": "RAW-0036",
+    "location_id": "loc_0004",
+    "reorder_point": 129,
+    "reorder_quantity": 597
+  },
+  "rp_0092": {
+    "rp_id": "rp_0092",
+    "sku": "RAW-0037",
+    "location_id": "loc_0004",
+    "reorder_point": 47,
+    "reorder_quantity": 937
+  },
+  "rp_0093": {
+    "rp_id": "rp_0093",
+    "sku": "COM-0038",
+    "location_id": "loc_0004",
+    "reorder_point": 165,
+    "reorder_quantity": 404
+  },
+  "rp_0094": {
+    "rp_id": "rp_0094",
+    "sku": "RAW-0002",
+    "location_id": "loc_0005",
+    "reorder_point": 135,
+    "reorder_quantity": 770
+  },
+  "rp_0095": {
+    "rp_id": "rp_0095",
+    "sku": "RAW-0004",
+    "location_id": "loc_0005",
+    "reorder_point": 74,
+    "reorder_quantity": 931
+  },
+  "rp_0096": {
+    "rp_id": "rp_0096",
+    "sku": "FIN-0005",
+    "location_id": "loc_0005",
+    "reorder_point": 158,
+    "reorder_quantity": 230
+  },
+  "rp_0097": {
+    "rp_id": "rp_0097",
+    "sku": "COM-0006",
+    "location_id": "loc_0005",
+    "reorder_point": 82,
+    "reorder_quantity": 537
+  },
+  "rp_0098": {
+    "rp_id": "rp_0098",
+    "sku": "SER-0007",
+    "location_id": "loc_0005",
+    "reorder_point": 120,
+    "reorder_quantity": 536
+  },
+  "rp_0099": {
+    "rp_id": "rp_0099",
+    "sku": "COM-0008",
+    "location_id": "loc_0005",
+    "reorder_point": 26,
+    "reorder_quantity": 949
+  },
+  "rp_0100": {
+    "rp_id": "rp_0100",
+    "sku": "COM-0009",
+    "location_id": "loc_0005",
+    "reorder_point": 181,
+    "reorder_quantity": 113
+  },
+  "rp_0101": {
+    "rp_id": "rp_0101",
+    "sku": "SER-0010",
+    "location_id": "loc_0005",
+    "reorder_point": 193,
+    "reorder_quantity": 873
+  },
+  "rp_0102": {
+    "rp_id": "rp_0102",
+    "sku": "RAW-0011",
+    "location_id": "loc_0005",
+    "reorder_point": 144,
+    "reorder_quantity": 755
+  },
+  "rp_0103": {
+    "rp_id": "rp_0103",
+    "sku": "COM-0012",
+    "location_id": "loc_0005",
+    "reorder_point": 198,
+    "reorder_quantity": 324
+  },
+  "rp_0104": {
+    "rp_id": "rp_0104",
+    "sku": "RAW-0014",
+    "location_id": "loc_0005",
+    "reorder_point": 131,
+    "reorder_quantity": 289
+  },
+  "rp_0105": {
+    "rp_id": "rp_0105",
+    "sku": "COM-0018",
+    "location_id": "loc_0005",
+    "reorder_point": 21,
+    "reorder_quantity": 513
+  },
+  "rp_0106": {
+    "rp_id": "rp_0106",
+    "sku": "SER-0020",
+    "location_id": "loc_0005",
+    "reorder_point": 82,
+    "reorder_quantity": 754
+  },
+  "rp_0107": {
+    "rp_id": "rp_0107",
+    "sku": "FIN-0022",
+    "location_id": "loc_0005",
+    "reorder_point": 36,
+    "reorder_quantity": 230
+  },
+  "rp_0108": {
+    "rp_id": "rp_0108",
+    "sku": "FIN-0024",
+    "location_id": "loc_0005",
+    "reorder_point": 133,
+    "reorder_quantity": 450
+  },
+  "rp_0109": {
+    "rp_id": "rp_0109",
+    "sku": "RAW-0025",
+    "location_id": "loc_0005",
+    "reorder_point": 172,
+    "reorder_quantity": 728
+  },
+  "rp_0110": {
+    "rp_id": "rp_0110",
+    "sku": "RAW-0026",
+    "location_id": "loc_0005",
+    "reorder_point": 199,
+    "reorder_quantity": 151
+  },
+  "rp_0111": {
+    "rp_id": "rp_0111",
+    "sku": "COM-0027",
+    "location_id": "loc_0005",
+    "reorder_point": 105,
+    "reorder_quantity": 273
+  },
+  "rp_0112": {
+    "rp_id": "rp_0112",
+    "sku": "COM-0030",
+    "location_id": "loc_0005",
+    "reorder_point": 149,
+    "reorder_quantity": 957
+  },
+  "rp_0113": {
+    "rp_id": "rp_0113",
+    "sku": "SER-0031",
+    "location_id": "loc_0005",
+    "reorder_point": 119,
+    "reorder_quantity": 457
+  },
+  "rp_0114": {
+    "rp_id": "rp_0114",
+    "sku": "FIN-0033",
+    "location_id": "loc_0005",
+    "reorder_point": 193,
+    "reorder_quantity": 808
+  },
+  "rp_0115": {
+    "rp_id": "rp_0115",
+    "sku": "RAW-0036",
+    "location_id": "loc_0005",
+    "reorder_point": 137,
+    "reorder_quantity": 289
+  },
+  "rp_0116": {
+    "rp_id": "rp_0116",
+    "sku": "SER-0040",
+    "location_id": "loc_0005",
+    "reorder_point": 62,
+    "reorder_quantity": 967
+  },
+  "rp_0117": {
+    "rp_id": "rp_0117",
+    "sku": "RAW-0002",
+    "location_id": "loc_0006",
+    "reorder_point": 167,
+    "reorder_quantity": 415
+  },
+  "rp_0118": {
+    "rp_id": "rp_0118",
+    "sku": "FIN-0003",
+    "location_id": "loc_0006",
+    "reorder_point": 199,
+    "reorder_quantity": 165
+  },
+  "rp_0119": {
+    "rp_id": "rp_0119",
+    "sku": "RAW-0004",
+    "location_id": "loc_0006",
+    "reorder_point": 50,
+    "reorder_quantity": 708
+  },
+  "rp_0120": {
+    "rp_id": "rp_0120",
+    "sku": "COM-0006",
+    "location_id": "loc_0006",
+    "reorder_point": 121,
+    "reorder_quantity": 840
+  },
+  "rp_0121": {
+    "rp_id": "rp_0121",
+    "sku": "COM-0008",
+    "location_id": "loc_0006",
+    "reorder_point": 25,
+    "reorder_quantity": 471
+  },
+  "rp_0122": {
+    "rp_id": "rp_0122",
+    "sku": "COM-0009",
+    "location_id": "loc_0006",
+    "reorder_point": 59,
+    "reorder_quantity": 331
+  },
+  "rp_0123": {
+    "rp_id": "rp_0123",
+    "sku": "SER-0010",
+    "location_id": "loc_0006",
+    "reorder_point": 50,
+    "reorder_quantity": 868
+  },
+  "rp_0124": {
+    "rp_id": "rp_0124",
+    "sku": "RAW-0011",
+    "location_id": "loc_0006",
+    "reorder_point": 185,
+    "reorder_quantity": 800
+  },
+  "rp_0125": {
+    "rp_id": "rp_0125",
+    "sku": "FIN-0013",
+    "location_id": "loc_0006",
+    "reorder_point": 157,
+    "reorder_quantity": 596
+  },
+  "rp_0126": {
+    "rp_id": "rp_0126",
+    "sku": "RAW-0014",
+    "location_id": "loc_0006",
+    "reorder_point": 183,
+    "reorder_quantity": 342
+  },
+  "rp_0127": {
+    "rp_id": "rp_0127",
+    "sku": "SER-0016",
+    "location_id": "loc_0006",
+    "reorder_point": 132,
+    "reorder_quantity": 251
+  },
+  "rp_0128": {
+    "rp_id": "rp_0128",
+    "sku": "FIN-0017",
+    "location_id": "loc_0006",
+    "reorder_point": 137,
+    "reorder_quantity": 157
+  },
+  "rp_0129": {
+    "rp_id": "rp_0129",
+    "sku": "FIN-0019",
+    "location_id": "loc_0006",
+    "reorder_point": 177,
+    "reorder_quantity": 386
+  },
+  "rp_0130": {
+    "rp_id": "rp_0130",
+    "sku": "SER-0020",
+    "location_id": "loc_0006",
+    "reorder_point": 175,
+    "reorder_quantity": 504
+  },
+  "rp_0131": {
+    "rp_id": "rp_0131",
+    "sku": "FIN-0024",
+    "location_id": "loc_0006",
+    "reorder_point": 175,
+    "reorder_quantity": 164
+  },
+  "rp_0132": {
+    "rp_id": "rp_0132",
+    "sku": "COM-0027",
+    "location_id": "loc_0006",
+    "reorder_point": 122,
+    "reorder_quantity": 567
+  },
+  "rp_0133": {
+    "rp_id": "rp_0133",
+    "sku": "COM-0028",
+    "location_id": "loc_0006",
+    "reorder_point": 100,
+    "reorder_quantity": 812
+  },
+  "rp_0134": {
+    "rp_id": "rp_0134",
+    "sku": "COM-0029",
+    "location_id": "loc_0006",
+    "reorder_point": 76,
+    "reorder_quantity": 135
+  },
+  "rp_0135": {
+    "rp_id": "rp_0135",
+    "sku": "COM-0030",
+    "location_id": "loc_0006",
+    "reorder_point": 119,
+    "reorder_quantity": 816
+  },
+  "rp_0136": {
+    "rp_id": "rp_0136",
+    "sku": "SER-0031",
+    "location_id": "loc_0006",
+    "reorder_point": 22,
+    "reorder_quantity": 265
+  },
+  "rp_0137": {
+    "rp_id": "rp_0137",
+    "sku": "COM-0032",
+    "location_id": "loc_0006",
+    "reorder_point": 177,
+    "reorder_quantity": 561
+  },
+  "rp_0138": {
+    "rp_id": "rp_0138",
+    "sku": "FIN-0034",
+    "location_id": "loc_0006",
+    "reorder_point": 31,
+    "reorder_quantity": 104
+  },
+  "rp_0139": {
+    "rp_id": "rp_0139",
+    "sku": "RAW-0035",
+    "location_id": "loc_0006",
+    "reorder_point": 91,
+    "reorder_quantity": 807
+  },
+  "rp_0140": {
+    "rp_id": "rp_0140",
+    "sku": "RAW-0036",
+    "location_id": "loc_0006",
+    "reorder_point": 51,
+    "reorder_quantity": 306
+  },
+  "rp_0141": {
+    "rp_id": "rp_0141",
+    "sku": "RAW-0037",
+    "location_id": "loc_0006",
+    "reorder_point": 129,
+    "reorder_quantity": 763
+  },
+  "rp_0142": {
+    "rp_id": "rp_0142",
+    "sku": "COM-0038",
+    "location_id": "loc_0006",
+    "reorder_point": 106,
+    "reorder_quantity": 564
+  },
+  "rp_0143": {
+    "rp_id": "rp_0143",
+    "sku": "SER-0040",
+    "location_id": "loc_0006",
+    "reorder_point": 176,
+    "reorder_quantity": 780
+  },
+  "rp_0144": {
+    "rp_id": "rp_0144",
+    "sku": "FIN-0003",
+    "location_id": "loc_0007",
+    "reorder_point": 140,
+    "reorder_quantity": 716
+  },
+  "rp_0145": {
+    "rp_id": "rp_0145",
+    "sku": "FIN-0005",
+    "location_id": "loc_0007",
+    "reorder_point": 143,
+    "reorder_quantity": 184
+  },
+  "rp_0146": {
+    "rp_id": "rp_0146",
+    "sku": "COM-0006",
+    "location_id": "loc_0007",
+    "reorder_point": 191,
+    "reorder_quantity": 931
+  },
+  "rp_0147": {
+    "rp_id": "rp_0147",
+    "sku": "SER-0007",
+    "location_id": "loc_0007",
+    "reorder_point": 188,
+    "reorder_quantity": 864
+  },
+  "rp_0148": {
+    "rp_id": "rp_0148",
+    "sku": "COM-0008",
+    "location_id": "loc_0007",
+    "reorder_point": 154,
+    "reorder_quantity": 588
+  },
+  "rp_0149": {
+    "rp_id": "rp_0149",
+    "sku": "COM-0009",
+    "location_id": "loc_0007",
+    "reorder_point": 146,
+    "reorder_quantity": 238
+  },
+  "rp_0150": {
+    "rp_id": "rp_0150",
+    "sku": "RAW-0011",
+    "location_id": "loc_0007",
+    "reorder_point": 167,
+    "reorder_quantity": 562
+  },
+  "rp_0151": {
+    "rp_id": "rp_0151",
+    "sku": "COM-0012",
+    "location_id": "loc_0007",
+    "reorder_point": 47,
+    "reorder_quantity": 189
+  },
+  "rp_0152": {
+    "rp_id": "rp_0152",
+    "sku": "FIN-0013",
+    "location_id": "loc_0007",
+    "reorder_point": 134,
+    "reorder_quantity": 569
+  },
+  "rp_0153": {
+    "rp_id": "rp_0153",
+    "sku": "SER-0015",
+    "location_id": "loc_0007",
+    "reorder_point": 196,
+    "reorder_quantity": 235
+  },
+  "rp_0154": {
+    "rp_id": "rp_0154",
+    "sku": "SER-0016",
+    "location_id": "loc_0007",
+    "reorder_point": 175,
+    "reorder_quantity": 569
+  },
+  "rp_0155": {
+    "rp_id": "rp_0155",
+    "sku": "FIN-0017",
+    "location_id": "loc_0007",
+    "reorder_point": 158,
+    "reorder_quantity": 265
+  },
+  "rp_0156": {
+    "rp_id": "rp_0156",
+    "sku": "COM-0018",
+    "location_id": "loc_0007",
+    "reorder_point": 118,
+    "reorder_quantity": 484
+  },
+  "rp_0157": {
+    "rp_id": "rp_0157",
+    "sku": "SER-0020",
+    "location_id": "loc_0007",
+    "reorder_point": 83,
+    "reorder_quantity": 328
+  },
+  "rp_0158": {
+    "rp_id": "rp_0158",
+    "sku": "FIN-0022",
+    "location_id": "loc_0007",
+    "reorder_point": 62,
+    "reorder_quantity": 361
+  },
+  "rp_0159": {
+    "rp_id": "rp_0159",
+    "sku": "COM-0023",
+    "location_id": "loc_0007",
+    "reorder_point": 51,
+    "reorder_quantity": 708
+  },
+  "rp_0160": {
+    "rp_id": "rp_0160",
+    "sku": "RAW-0026",
+    "location_id": "loc_0007",
+    "reorder_point": 114,
+    "reorder_quantity": 497
+  },
+  "rp_0161": {
+    "rp_id": "rp_0161",
+    "sku": "COM-0027",
+    "location_id": "loc_0007",
+    "reorder_point": 125,
+    "reorder_quantity": 757
+  },
+  "rp_0162": {
+    "rp_id": "rp_0162",
+    "sku": "COM-0028",
+    "location_id": "loc_0007",
+    "reorder_point": 104,
+    "reorder_quantity": 876
+  },
+  "rp_0163": {
+    "rp_id": "rp_0163",
+    "sku": "COM-0029",
+    "location_id": "loc_0007",
+    "reorder_point": 23,
+    "reorder_quantity": 915
+  },
+  "rp_0164": {
+    "rp_id": "rp_0164",
+    "sku": "COM-0032",
+    "location_id": "loc_0007",
+    "reorder_point": 168,
+    "reorder_quantity": 393
+  },
+  "rp_0165": {
+    "rp_id": "rp_0165",
+    "sku": "FIN-0033",
+    "location_id": "loc_0007",
+    "reorder_point": 148,
+    "reorder_quantity": 717
+  },
+  "rp_0166": {
+    "rp_id": "rp_0166",
+    "sku": "RAW-0035",
+    "location_id": "loc_0007",
+    "reorder_point": 34,
+    "reorder_quantity": 159
+  },
+  "rp_0167": {
+    "rp_id": "rp_0167",
+    "sku": "COM-0038",
+    "location_id": "loc_0007",
+    "reorder_point": 47,
+    "reorder_quantity": 290
+  },
+  "rp_0168": {
+    "rp_id": "rp_0168",
+    "sku": "COM-0039",
+    "location_id": "loc_0007",
+    "reorder_point": 26,
+    "reorder_quantity": 427
+  },
+  "rp_0169": {
+    "rp_id": "rp_0169",
+    "sku": "COM-0001",
+    "location_id": "loc_0008",
+    "reorder_point": 45,
+    "reorder_quantity": 610
+  },
+  "rp_0170": {
+    "rp_id": "rp_0170",
+    "sku": "RAW-0002",
+    "location_id": "loc_0008",
+    "reorder_point": 30,
+    "reorder_quantity": 377
+  },
+  "rp_0171": {
+    "rp_id": "rp_0171",
+    "sku": "FIN-0003",
+    "location_id": "loc_0008",
+    "reorder_point": 158,
+    "reorder_quantity": 355
+  },
+  "rp_0172": {
+    "rp_id": "rp_0172",
+    "sku": "RAW-0004",
+    "location_id": "loc_0008",
+    "reorder_point": 80,
+    "reorder_quantity": 198
+  },
+  "rp_0173": {
+    "rp_id": "rp_0173",
+    "sku": "SER-0007",
+    "location_id": "loc_0008",
+    "reorder_point": 198,
+    "reorder_quantity": 821
+  },
+  "rp_0174": {
+    "rp_id": "rp_0174",
+    "sku": "COM-0009",
+    "location_id": "loc_0008",
+    "reorder_point": 189,
+    "reorder_quantity": 482
+  },
+  "rp_0175": {
+    "rp_id": "rp_0175",
+    "sku": "COM-0012",
+    "location_id": "loc_0008",
+    "reorder_point": 178,
+    "reorder_quantity": 712
+  },
+  "rp_0176": {
+    "rp_id": "rp_0176",
+    "sku": "RAW-0014",
+    "location_id": "loc_0008",
+    "reorder_point": 131,
+    "reorder_quantity": 397
+  },
+  "rp_0177": {
+    "rp_id": "rp_0177",
+    "sku": "SER-0015",
+    "location_id": "loc_0008",
+    "reorder_point": 194,
+    "reorder_quantity": 137
+  },
+  "rp_0178": {
+    "rp_id": "rp_0178",
+    "sku": "SER-0016",
+    "location_id": "loc_0008",
+    "reorder_point": 21,
+    "reorder_quantity": 937
+  },
+  "rp_0179": {
+    "rp_id": "rp_0179",
+    "sku": "FIN-0017",
+    "location_id": "loc_0008",
+    "reorder_point": 139,
+    "reorder_quantity": 499
+  },
+  "rp_0180": {
+    "rp_id": "rp_0180",
+    "sku": "COM-0018",
+    "location_id": "loc_0008",
+    "reorder_point": 129,
+    "reorder_quantity": 643
+  },
+  "rp_0181": {
+    "rp_id": "rp_0181",
+    "sku": "SER-0020",
+    "location_id": "loc_0008",
+    "reorder_point": 56,
+    "reorder_quantity": 509
+  },
+  "rp_0182": {
+    "rp_id": "rp_0182",
+    "sku": "RAW-0021",
+    "location_id": "loc_0008",
+    "reorder_point": 174,
+    "reorder_quantity": 874
+  },
+  "rp_0183": {
+    "rp_id": "rp_0183",
+    "sku": "FIN-0024",
+    "location_id": "loc_0008",
+    "reorder_point": 175,
+    "reorder_quantity": 858
+  },
+  "rp_0184": {
+    "rp_id": "rp_0184",
+    "sku": "RAW-0025",
+    "location_id": "loc_0008",
+    "reorder_point": 20,
+    "reorder_quantity": 674
+  },
+  "rp_0185": {
+    "rp_id": "rp_0185",
+    "sku": "RAW-0026",
+    "location_id": "loc_0008",
+    "reorder_point": 99,
+    "reorder_quantity": 835
+  },
+  "rp_0186": {
+    "rp_id": "rp_0186",
+    "sku": "SER-0031",
+    "location_id": "loc_0008",
+    "reorder_point": 40,
+    "reorder_quantity": 310
+  },
+  "rp_0187": {
+    "rp_id": "rp_0187",
+    "sku": "COM-0038",
+    "location_id": "loc_0008",
+    "reorder_point": 117,
+    "reorder_quantity": 973
+  },
+  "rp_0188": {
+    "rp_id": "rp_0188",
+    "sku": "COM-0039",
+    "location_id": "loc_0008",
+    "reorder_point": 152,
+    "reorder_quantity": 902
+  }
+}

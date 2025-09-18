@@ -1,0 +1,261 @@
+foreign_keys:
+  # Partner detail relationships (1:1)
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "supplier_details"
+    child_column: "partner_id"
+    type: "1:1"
+    mandatory: false
+
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "customer_details"
+    child_column: "partner_id"
+    type: "1:1"
+    mandatory: false
+
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "logistics_provider_details"
+    child_column: "partner_id"
+    type: "1:1"
+    mandatory: false
+
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "warehouse_partner_details"
+    child_column: "partner_id"
+    type: "1:1"
+    mandatory: false
+
+  # Product relationships
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "product_suppliers"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "product_suppliers"
+    child_column: "supplier_id"
+    type: "1:N"
+    mandatory: false
+
+  # Warehouse relationships
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "warehouses"
+    child_column: "partner_id"
+    type: "1:N"
+    mandatory: false
+
+  # Inventory relationships
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "inventory"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "warehouses"
+    parent_column: "location_id"
+    child_table: "inventory"
+    child_column: "location_id"
+    type: "1:N"
+    mandatory: false
+
+  # Purchase Order relationships
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "purchase_orders"
+    child_column: "supplier_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "warehouses"
+    parent_column: "location_id"
+    child_table: "purchase_orders"
+    child_column: "location_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "purchase_orders"
+    parent_column: "po_number"
+    child_table: "purchase_order_items"
+    child_column: "po_number"
+    type: "1:N"
+    mandatory: false
+    min_children: 1
+
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "purchase_order_items"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  # Sales Order relationships
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "sales_orders"
+    child_column: "customer_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "warehouses"
+    parent_column: "location_id"
+    child_table: "sales_orders"
+    child_column: "location_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "sales_orders"
+    parent_column: "so_number"
+    child_table: "sales_order_items"
+    child_column: "so_number"
+    type: "1:N"
+    mandatory: false
+    min_children: 1
+
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "sales_order_items"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  # Shipment relationships
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "shipments"
+    child_column: "logistics_provider_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "shipments"
+    parent_column: "shipment_id"
+    child_table: "shipment_items"
+    child_column: "shipment_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "sales_order_items"
+    parent_column: "so_item_id"
+    child_table: "shipment_items"
+    child_column: "so_item_id"
+    type: "1:N"
+    mandatory: false
+
+  # RMA relationships
+  - parent_table: "sales_orders"
+    parent_column: "so_number"
+    child_table: "rmas"
+    child_column: "so_number"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "rmas"
+    parent_column: "rma_number"
+    child_table: "rma_items"
+    child_column: "rma_number"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "rma_items"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  # Compliance relationships
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "partner_non_compliance"
+    child_column: "partner_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "partner_non_compliance"
+    parent_column: "record_id"
+    child_table: "evidences"
+    child_column: "record_id"
+    type: "1:N"
+    mandatory: false
+
+  # Supporting data relationships
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "approved_supplier_list"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "approved_supplier_list"
+    child_column: "supplier_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "reorder_points"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "warehouses"
+    parent_column: "location_id"
+    child_table: "reorder_points"
+    child_column: "location_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "partners"
+    parent_column: "partner_id"
+    child_table: "supplier_terms"
+    child_column: "supplier_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "products"
+    parent_column: "sku"
+    child_table: "discrepancy_tickets"
+    child_column: "sku"
+    type: "1:N"
+    mandatory: false
+
+  # User relationships
+  - parent_table: "warehouses"
+    parent_column: "location_id"
+    child_table: "users"
+    child_column: "default_location_id"
+    type: "1:N"
+    mandatory: false
+
+  # Evidence relationships (optional FKs)
+  - parent_table: "shipments"
+    parent_column: "shipment_id"
+    child_table: "evidences"
+    child_column: "shipment_id"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "rmas"
+    parent_column: "rma_number"
+    child_table: "evidences"
+    child_column: "rma_number"
+    type: "1:N"
+    mandatory: false
+
+  - parent_table: "purchase_orders"
+    parent_column: "po_number"
+    child_table: "evidences"
+    child_column: "po_number"
+    type: "1:N"
+    mandatory: false
+
+# Remove generic_foreign_keys section since evidences doesn't use polymorphic pattern

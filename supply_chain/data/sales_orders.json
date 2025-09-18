@@ -1,0 +1,182 @@
+{
+  "so_0001": {
+    "sales_order_id": "so_0001",
+    "so_number": "SO-2025-0001",
+    "customer_id": "partner_0027",
+    "location_id": "loc_0002",
+    "status": "IN_TRANSIT",
+    "creation_date": "2025-06-08",
+    "requested_ship_date": "2025-06-26"
+  },
+  "so_0002": {
+    "sales_order_id": "so_0002",
+    "so_number": "SO-2025-0002",
+    "customer_id": "partner_0023",
+    "location_id": "loc_0004",
+    "status": "APPROVED",
+    "creation_date": "2025-04-26",
+    "requested_ship_date": "2025-05-17"
+  },
+  "so_0003": {
+    "sales_order_id": "so_0003",
+    "so_number": "SO-2025-0003",
+    "customer_id": "partner_0003",
+    "location_id": "loc_0008",
+    "status": "PENDING_APPROVAL",
+    "creation_date": "2025-06-19",
+    "requested_ship_date": "2025-07-13"
+  },
+  "so_0004": {
+    "sales_order_id": "so_0004",
+    "so_number": "SO-2025-0004",
+    "customer_id": "partner_0010",
+    "location_id": "loc_0002",
+    "status": "CANCELLED",
+    "creation_date": "2025-07-19",
+    "requested_ship_date": "2025-08-15"
+  },
+  "so_0005": {
+    "sales_order_id": "so_0005",
+    "so_number": "SO-2025-0005",
+    "customer_id": "partner_0027",
+    "location_id": "loc_0005",
+    "status": "PENDING_APPROVAL",
+    "creation_date": "2025-04-01",
+    "requested_ship_date": "2025-04-26"
+  },
+  "so_0006": {
+    "sales_order_id": "so_0006",
+    "so_number": "SO-2025-0006",
+    "customer_id": "partner_0029",
+    "location_id": "loc_0005",
+    "status": "IN_TRANSIT",
+    "creation_date": "2025-05-19",
+    "requested_ship_date": "2025-06-10"
+  },
+  "so_0007": {
+    "sales_order_id": "so_0007",
+    "so_number": "SO-2025-0007",
+    "customer_id": "partner_0011",
+    "location_id": "loc_0007",
+    "status": "CANCELLED",
+    "creation_date": "2025-06-15",
+    "requested_ship_date": "2025-06-29"
+  },
+  "so_0008": {
+    "sales_order_id": "so_0008",
+    "so_number": "SO-2025-0008",
+    "customer_id": "partner_0010",
+    "location_id": "loc_0005",
+    "status": "CANCELLED",
+    "creation_date": "2025-05-27",
+    "requested_ship_date": "2025-06-19"
+  },
+  "so_0009": {
+    "sales_order_id": "so_0009",
+    "so_number": "SO-2025-0009",
+    "customer_id": "partner_0014",
+    "location_id": "loc_0006",
+    "status": "DRAFT",
+    "creation_date": "2025-06-07",
+    "requested_ship_date": "2025-06-14"
+  },
+  "so_0010": {
+    "sales_order_id": "so_0010",
+    "so_number": "SO-2025-0010",
+    "customer_id": "partner_0029",
+    "location_id": "loc_0004",
+    "status": "DELIVERED",
+    "creation_date": "2025-07-08",
+    "requested_ship_date": "2025-07-24"
+  },
+  "so_0011": {
+    "sales_order_id": "so_0011",
+    "so_number": "SO-2025-0011",
+    "customer_id": "partner_0023",
+    "location_id": "loc_0001",
+    "status": "DRAFT",
+    "creation_date": "2025-08-12",
+    "requested_ship_date": "2025-08-31"
+  },
+  "so_0012": {
+    "sales_order_id": "so_0012",
+    "so_number": "SO-2025-0012",
+    "customer_id": "partner_0023",
+    "location_id": "loc_0007",
+    "status": "PENDING_APPROVAL",
+    "creation_date": "2025-04-04",
+    "requested_ship_date": "2025-04-26"
+  },
+  "so_0013": {
+    "sales_order_id": "so_0013",
+    "so_number": "SO-2025-0013",
+    "customer_id": "partner_0029",
+    "location_id": "loc_0006",
+    "status": "DRAFT",
+    "creation_date": "2025-04-02",
+    "requested_ship_date": "2025-04-17"
+  },
+  "so_0014": {
+    "sales_order_id": "so_0014",
+    "so_number": "SO-2025-0014",
+    "customer_id": "partner_0027",
+    "location_id": "loc_0008",
+    "status": "DELIVERED",
+    "creation_date": "2025-08-24",
+    "requested_ship_date": "2025-09-15"
+  },
+  "so_0015": {
+    "sales_order_id": "so_0015",
+    "so_number": "SO-2025-0015",
+    "customer_id": "partner_0028",
+    "location_id": "loc_0004",
+    "status": "CANCELLED",
+    "creation_date": "2025-05-11",
+    "requested_ship_date": "2025-05-26"
+  },
+  "so_0016": {
+    "sales_order_id": "so_0016",
+    "so_number": "SO-2025-0016",
+    "customer_id": "partner_0028",
+    "location_id": "loc_0001",
+    "status": "DRAFT",
+    "creation_date": "2025-04-10",
+    "requested_ship_date": "2025-05-04"
+  },
+  "so_0017": {
+    "sales_order_id": "so_0017",
+    "so_number": "SO-2025-0017",
+    "customer_id": "partner_0003",
+    "location_id": "loc_0008",
+    "status": "CANCELLED",
+    "creation_date": "2025-08-11",
+    "requested_ship_date": "2025-08-20"
+  },
+  "so_0018": {
+    "sales_order_id": "so_0018",
+    "so_number": "SO-2025-0018",
+    "customer_id": "partner_0010",
+    "location_id": "loc_0001",
+    "status": "APPROVED",
+    "creation_date": "2025-05-06",
+    "requested_ship_date": "2025-06-02"
+  },
+  "so_0019": {
+    "sales_order_id": "so_0019",
+    "so_number": "SO-2025-0019",
+    "customer_id": "partner_0011",
+    "location_id": "loc_0008",
+    "status": "CANCELLED",
+    "creation_date": "2025-07-07",
+    "requested_ship_date": "2025-07-14"
+  },
+  "so_0020": {
+    "sales_order_id": "so_0020",
+    "so_number": "SO-2025-0020",
+    "customer_id": "partner_0029",
+    "location_id": "loc_0002",
+    "status": "PENDING_APPROVAL",
+    "creation_date": "2025-08-25",
+    "requested_ship_date": "2025-09-05"
+  }
+}

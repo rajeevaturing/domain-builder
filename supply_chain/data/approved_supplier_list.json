@@ -1,0 +1,1178 @@
+{
+  "asl_0001": {
+    "asl_id": "asl_0001",
+    "sku": "COM-0001",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-31T16:36:32Z"
+  },
+  "asl_0002": {
+    "asl_id": "asl_0002",
+    "sku": "COM-0001",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-17T17:59:12Z"
+  },
+  "asl_0003": {
+    "asl_id": "asl_0003",
+    "sku": "COM-0001",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-13T14:45:31Z"
+  },
+  "asl_0004": {
+    "asl_id": "asl_0004",
+    "sku": "COM-0001",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-08T13:21:41Z"
+  },
+  "asl_0005": {
+    "asl_id": "asl_0005",
+    "sku": "COM-0001",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-26T12:38:06Z"
+  },
+  "asl_0006": {
+    "asl_id": "asl_0006",
+    "sku": "RAW-0002",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-04T10:18:56Z"
+  },
+  "asl_0007": {
+    "asl_id": "asl_0007",
+    "sku": "RAW-0002",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-16T17:12:14Z"
+  },
+  "asl_0008": {
+    "asl_id": "asl_0008",
+    "sku": "RAW-0002",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-16T15:20:21Z"
+  },
+  "asl_0009": {
+    "asl_id": "asl_0009",
+    "sku": "RAW-0002",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-07T18:51:03Z"
+  },
+  "asl_0010": {
+    "asl_id": "asl_0010",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-12T21:09:53Z"
+  },
+  "asl_0011": {
+    "asl_id": "asl_0011",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-16T11:46:51Z"
+  },
+  "asl_0012": {
+    "asl_id": "asl_0012",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-14T07:36:12Z"
+  },
+  "asl_0013": {
+    "asl_id": "asl_0013",
+    "sku": "FIN-0003",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-24T12:28:20Z"
+  },
+  "asl_0014": {
+    "asl_id": "asl_0014",
+    "sku": "RAW-0004",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-17T12:37:05Z"
+  },
+  "asl_0015": {
+    "asl_id": "asl_0015",
+    "sku": "RAW-0004",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-11T14:15:08Z"
+  },
+  "asl_0016": {
+    "asl_id": "asl_0016",
+    "sku": "RAW-0004",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-28T23:31:53Z"
+  },
+  "asl_0017": {
+    "asl_id": "asl_0017",
+    "sku": "RAW-0004",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-12T21:50:42Z"
+  },
+  "asl_0018": {
+    "asl_id": "asl_0018",
+    "sku": "FIN-0005",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-27T19:58:36Z"
+  },
+  "asl_0019": {
+    "asl_id": "asl_0019",
+    "sku": "FIN-0005",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-06T05:16:53Z"
+  },
+  "asl_0020": {
+    "asl_id": "asl_0020",
+    "sku": "FIN-0005",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-08T18:51:12Z"
+  },
+  "asl_0021": {
+    "asl_id": "asl_0021",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-18T23:30:37Z"
+  },
+  "asl_0022": {
+    "asl_id": "asl_0022",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-27T04:57:20Z"
+  },
+  "asl_0023": {
+    "asl_id": "asl_0023",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-10T03:23:22Z"
+  },
+  "asl_0024": {
+    "asl_id": "asl_0024",
+    "sku": "COM-0006",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-19T11:26:46Z"
+  },
+  "asl_0025": {
+    "asl_id": "asl_0025",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-12T20:45:49Z"
+  },
+  "asl_0026": {
+    "asl_id": "asl_0026",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-23T18:08:05Z"
+  },
+  "asl_0027": {
+    "asl_id": "asl_0027",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-02T10:38:47Z"
+  },
+  "asl_0028": {
+    "asl_id": "asl_0028",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-29T18:38:47Z"
+  },
+  "asl_0029": {
+    "asl_id": "asl_0029",
+    "sku": "SER-0007",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-24T08:30:03Z"
+  },
+  "asl_0030": {
+    "asl_id": "asl_0030",
+    "sku": "COM-0008",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-29T20:12:22Z"
+  },
+  "asl_0031": {
+    "asl_id": "asl_0031",
+    "sku": "COM-0008",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-10T09:55:07Z"
+  },
+  "asl_0032": {
+    "asl_id": "asl_0032",
+    "sku": "COM-0008",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-30T08:51:10Z"
+  },
+  "asl_0033": {
+    "asl_id": "asl_0033",
+    "sku": "COM-0008",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-03T18:20:37Z"
+  },
+  "asl_0034": {
+    "asl_id": "asl_0034",
+    "sku": "COM-0008",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-31T01:39:07Z"
+  },
+  "asl_0035": {
+    "asl_id": "asl_0035",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-26T13:05:31Z"
+  },
+  "asl_0036": {
+    "asl_id": "asl_0036",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-10T15:16:13Z"
+  },
+  "asl_0037": {
+    "asl_id": "asl_0037",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-25T19:37:37Z"
+  },
+  "asl_0038": {
+    "asl_id": "asl_0038",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-14T00:44:28Z"
+  },
+  "asl_0039": {
+    "asl_id": "asl_0039",
+    "sku": "COM-0009",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-30T19:56:52Z"
+  },
+  "asl_0040": {
+    "asl_id": "asl_0040",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-18T23:48:12Z"
+  },
+  "asl_0041": {
+    "asl_id": "asl_0041",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-04T15:43:34Z"
+  },
+  "asl_0042": {
+    "asl_id": "asl_0042",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-01T20:38:09Z"
+  },
+  "asl_0043": {
+    "asl_id": "asl_0043",
+    "sku": "SER-0010",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-29T19:20:02Z"
+  },
+  "asl_0044": {
+    "asl_id": "asl_0044",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-02T15:41:09Z"
+  },
+  "asl_0045": {
+    "asl_id": "asl_0045",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-10T12:04:46Z"
+  },
+  "asl_0046": {
+    "asl_id": "asl_0046",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-23T02:10:48Z"
+  },
+  "asl_0047": {
+    "asl_id": "asl_0047",
+    "sku": "RAW-0011",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-20T03:08:40Z"
+  },
+  "asl_0048": {
+    "asl_id": "asl_0048",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-11T17:51:22Z"
+  },
+  "asl_0049": {
+    "asl_id": "asl_0049",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-14T19:27:17Z"
+  },
+  "asl_0050": {
+    "asl_id": "asl_0050",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-15T12:21:25Z"
+  },
+  "asl_0051": {
+    "asl_id": "asl_0051",
+    "sku": "COM-0012",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-21T00:03:44Z"
+  },
+  "asl_0052": {
+    "asl_id": "asl_0052",
+    "sku": "FIN-0013",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-19T03:07:09Z"
+  },
+  "asl_0053": {
+    "asl_id": "asl_0053",
+    "sku": "FIN-0013",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-17T21:57:02Z"
+  },
+  "asl_0054": {
+    "asl_id": "asl_0054",
+    "sku": "RAW-0014",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-13T04:22:02Z"
+  },
+  "asl_0055": {
+    "asl_id": "asl_0055",
+    "sku": "RAW-0014",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-08T11:01:40Z"
+  },
+  "asl_0056": {
+    "asl_id": "asl_0056",
+    "sku": "RAW-0014",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-28T11:07:30Z"
+  },
+  "asl_0057": {
+    "asl_id": "asl_0057",
+    "sku": "RAW-0014",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-29T04:53:28Z"
+  },
+  "asl_0058": {
+    "asl_id": "asl_0058",
+    "sku": "SER-0015",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-15T06:45:37Z"
+  },
+  "asl_0059": {
+    "asl_id": "asl_0059",
+    "sku": "SER-0015",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-27T02:35:15Z"
+  },
+  "asl_0060": {
+    "asl_id": "asl_0060",
+    "sku": "SER-0015",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-11T07:44:07Z"
+  },
+  "asl_0061": {
+    "asl_id": "asl_0061",
+    "sku": "SER-0015",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-30T14:16:38Z"
+  },
+  "asl_0062": {
+    "asl_id": "asl_0062",
+    "sku": "SER-0016",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-13T08:46:26Z"
+  },
+  "asl_0063": {
+    "asl_id": "asl_0063",
+    "sku": "SER-0016",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-16T05:26:06Z"
+  },
+  "asl_0064": {
+    "asl_id": "asl_0064",
+    "sku": "SER-0016",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-04T08:50:11Z"
+  },
+  "asl_0065": {
+    "asl_id": "asl_0065",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-28T12:16:43Z"
+  },
+  "asl_0066": {
+    "asl_id": "asl_0066",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-11T17:45:43Z"
+  },
+  "asl_0067": {
+    "asl_id": "asl_0067",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-07T07:07:00Z"
+  },
+  "asl_0068": {
+    "asl_id": "asl_0068",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-02T03:14:53Z"
+  },
+  "asl_0069": {
+    "asl_id": "asl_0069",
+    "sku": "FIN-0017",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-24T16:54:54Z"
+  },
+  "asl_0070": {
+    "asl_id": "asl_0070",
+    "sku": "COM-0018",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-26T22:55:45Z"
+  },
+  "asl_0071": {
+    "asl_id": "asl_0071",
+    "sku": "COM-0018",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-23T04:15:29Z"
+  },
+  "asl_0072": {
+    "asl_id": "asl_0072",
+    "sku": "FIN-0019",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-06T09:35:44Z"
+  },
+  "asl_0073": {
+    "asl_id": "asl_0073",
+    "sku": "FIN-0019",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-05T17:33:03Z"
+  },
+  "asl_0074": {
+    "asl_id": "asl_0074",
+    "sku": "SER-0020",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-09T19:53:45Z"
+  },
+  "asl_0075": {
+    "asl_id": "asl_0075",
+    "sku": "SER-0020",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-01T00:26:14Z"
+  },
+  "asl_0076": {
+    "asl_id": "asl_0076",
+    "sku": "SER-0020",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-17T03:19:46Z"
+  },
+  "asl_0077": {
+    "asl_id": "asl_0077",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-17T13:09:44Z"
+  },
+  "asl_0078": {
+    "asl_id": "asl_0078",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-01T17:05:51Z"
+  },
+  "asl_0079": {
+    "asl_id": "asl_0079",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-10T03:28:50Z"
+  },
+  "asl_0080": {
+    "asl_id": "asl_0080",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-02T09:13:32Z"
+  },
+  "asl_0081": {
+    "asl_id": "asl_0081",
+    "sku": "RAW-0021",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-19T10:58:39Z"
+  },
+  "asl_0082": {
+    "asl_id": "asl_0082",
+    "sku": "FIN-0022",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-15T22:30:11Z"
+  },
+  "asl_0083": {
+    "asl_id": "asl_0083",
+    "sku": "FIN-0022",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-27T18:33:46Z"
+  },
+  "asl_0084": {
+    "asl_id": "asl_0084",
+    "sku": "FIN-0022",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-14T00:45:29Z"
+  },
+  "asl_0085": {
+    "asl_id": "asl_0085",
+    "sku": "COM-0023",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-01T06:13:41Z"
+  },
+  "asl_0086": {
+    "asl_id": "asl_0086",
+    "sku": "COM-0023",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-31T07:53:36Z"
+  },
+  "asl_0087": {
+    "asl_id": "asl_0087",
+    "sku": "COM-0023",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-28T10:13:14Z"
+  },
+  "asl_0088": {
+    "asl_id": "asl_0088",
+    "sku": "FIN-0024",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-30T12:03:18Z"
+  },
+  "asl_0089": {
+    "asl_id": "asl_0089",
+    "sku": "FIN-0024",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-24T22:52:25Z"
+  },
+  "asl_0090": {
+    "asl_id": "asl_0090",
+    "sku": "FIN-0024",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-31T11:34:27Z"
+  },
+  "asl_0091": {
+    "asl_id": "asl_0091",
+    "sku": "RAW-0025",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-03T15:46:45Z"
+  },
+  "asl_0092": {
+    "asl_id": "asl_0092",
+    "sku": "RAW-0025",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-20T22:28:27Z"
+  },
+  "asl_0093": {
+    "asl_id": "asl_0093",
+    "sku": "RAW-0025",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-13T15:06:23Z"
+  },
+  "asl_0094": {
+    "asl_id": "asl_0094",
+    "sku": "RAW-0025",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-16T22:35:32Z"
+  },
+  "asl_0095": {
+    "asl_id": "asl_0095",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-30T18:31:14Z"
+  },
+  "asl_0096": {
+    "asl_id": "asl_0096",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-30T02:20:54Z"
+  },
+  "asl_0097": {
+    "asl_id": "asl_0097",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-16T02:52:43Z"
+  },
+  "asl_0098": {
+    "asl_id": "asl_0098",
+    "sku": "RAW-0026",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-23T15:51:41Z"
+  },
+  "asl_0099": {
+    "asl_id": "asl_0099",
+    "sku": "COM-0027",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-12T10:32:19Z"
+  },
+  "asl_0100": {
+    "asl_id": "asl_0100",
+    "sku": "COM-0027",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-16T22:30:56Z"
+  },
+  "asl_0101": {
+    "asl_id": "asl_0101",
+    "sku": "COM-0027",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-08T07:58:09Z"
+  },
+  "asl_0102": {
+    "asl_id": "asl_0102",
+    "sku": "COM-0027",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-16T02:37:26Z"
+  },
+  "asl_0103": {
+    "asl_id": "asl_0103",
+    "sku": "COM-0028",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-14T13:14:07Z"
+  },
+  "asl_0104": {
+    "asl_id": "asl_0104",
+    "sku": "COM-0028",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-29T13:11:12Z"
+  },
+  "asl_0105": {
+    "asl_id": "asl_0105",
+    "sku": "COM-0028",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-01T08:03:18Z"
+  },
+  "asl_0106": {
+    "asl_id": "asl_0106",
+    "sku": "COM-0028",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-20T19:25:23Z"
+  },
+  "asl_0107": {
+    "asl_id": "asl_0107",
+    "sku": "COM-0028",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-25T03:11:16Z"
+  },
+  "asl_0108": {
+    "asl_id": "asl_0108",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-25T13:21:59Z"
+  },
+  "asl_0109": {
+    "asl_id": "asl_0109",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-14T03:41:51Z"
+  },
+  "asl_0110": {
+    "asl_id": "asl_0110",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-30T20:34:11Z"
+  },
+  "asl_0111": {
+    "asl_id": "asl_0111",
+    "sku": "COM-0029",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-14T02:48:49Z"
+  },
+  "asl_0112": {
+    "asl_id": "asl_0112",
+    "sku": "COM-0030",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-05T00:03:08Z"
+  },
+  "asl_0113": {
+    "asl_id": "asl_0113",
+    "sku": "COM-0030",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-10T21:56:29Z"
+  },
+  "asl_0114": {
+    "asl_id": "asl_0114",
+    "sku": "COM-0030",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-12T03:57:54Z"
+  },
+  "asl_0115": {
+    "asl_id": "asl_0115",
+    "sku": "SER-0031",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-23T00:30:25Z"
+  },
+  "asl_0116": {
+    "asl_id": "asl_0116",
+    "sku": "COM-0032",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-26T03:29:50Z"
+  },
+  "asl_0117": {
+    "asl_id": "asl_0117",
+    "sku": "COM-0032",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-28T17:48:51Z"
+  },
+  "asl_0118": {
+    "asl_id": "asl_0118",
+    "sku": "COM-0032",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-25T00:10:45Z"
+  },
+  "asl_0119": {
+    "asl_id": "asl_0119",
+    "sku": "COM-0032",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-17T14:45:14Z"
+  },
+  "asl_0120": {
+    "asl_id": "asl_0120",
+    "sku": "FIN-0033",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-08T08:28:32Z"
+  },
+  "asl_0121": {
+    "asl_id": "asl_0121",
+    "sku": "FIN-0033",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-18T03:20:28Z"
+  },
+  "asl_0122": {
+    "asl_id": "asl_0122",
+    "sku": "FIN-0033",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-25T03:16:35Z"
+  },
+  "asl_0123": {
+    "asl_id": "asl_0123",
+    "sku": "FIN-0033",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-24T17:15:57Z"
+  },
+  "asl_0124": {
+    "asl_id": "asl_0124",
+    "sku": "FIN-0033",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-17T16:25:30Z"
+  },
+  "asl_0125": {
+    "asl_id": "asl_0125",
+    "sku": "FIN-0034",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-04-18T22:01:49Z"
+  },
+  "asl_0126": {
+    "asl_id": "asl_0126",
+    "sku": "FIN-0034",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-03T23:12:06Z"
+  },
+  "asl_0127": {
+    "asl_id": "asl_0127",
+    "sku": "FIN-0034",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-27T10:06:49Z"
+  },
+  "asl_0128": {
+    "asl_id": "asl_0128",
+    "sku": "RAW-0035",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-09-01T03:55:10Z"
+  },
+  "asl_0129": {
+    "asl_id": "asl_0129",
+    "sku": "RAW-0035",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-03T20:44:22Z"
+  },
+  "asl_0130": {
+    "asl_id": "asl_0130",
+    "sku": "RAW-0035",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-29T18:23:19Z"
+  },
+  "asl_0131": {
+    "asl_id": "asl_0131",
+    "sku": "RAW-0036",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-28T23:49:53Z"
+  },
+  "asl_0132": {
+    "asl_id": "asl_0132",
+    "sku": "RAW-0036",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-12T04:00:48Z"
+  },
+  "asl_0133": {
+    "asl_id": "asl_0133",
+    "sku": "RAW-0036",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-16T07:37:07Z"
+  },
+  "asl_0134": {
+    "asl_id": "asl_0134",
+    "sku": "RAW-0037",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-29T10:04:52Z"
+  },
+  "asl_0135": {
+    "asl_id": "asl_0135",
+    "sku": "RAW-0037",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-31T15:49:04Z"
+  },
+  "asl_0136": {
+    "asl_id": "asl_0136",
+    "sku": "RAW-0037",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-22T12:31:52Z"
+  },
+  "asl_0137": {
+    "asl_id": "asl_0137",
+    "sku": "COM-0038",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-09T21:44:53Z"
+  },
+  "asl_0138": {
+    "asl_id": "asl_0138",
+    "sku": "COM-0038",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-20T18:28:38Z"
+  },
+  "asl_0139": {
+    "asl_id": "asl_0139",
+    "sku": "COM-0038",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-31T05:36:33Z"
+  },
+  "asl_0140": {
+    "asl_id": "asl_0140",
+    "sku": "COM-0038",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-22T22:50:36Z"
+  },
+  "asl_0141": {
+    "asl_id": "asl_0141",
+    "sku": "COM-0039",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-05-13T21:24:46Z"
+  },
+  "asl_0142": {
+    "asl_id": "asl_0142",
+    "sku": "COM-0039",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-25T00:10:31Z"
+  },
+  "asl_0143": {
+    "asl_id": "asl_0143",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0013",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-08-07T13:22:54Z"
+  },
+  "asl_0144": {
+    "asl_id": "asl_0144",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0015",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-29T08:54:37Z"
+  },
+  "asl_0145": {
+    "asl_id": "asl_0145",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0019",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-06-02T06:43:56Z"
+  },
+  "asl_0146": {
+    "asl_id": "asl_0146",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0021",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-07-31T18:44:01Z"
+  },
+  "asl_0147": {
+    "asl_id": "asl_0147",
+    "sku": "SER-0040",
+    "supplier_id": "partner_0030",
+    "approved": true,
+    "approved_by": "user_0001",
+    "approved_at": "2025-03-26T21:32:00Z"
+  }
+}

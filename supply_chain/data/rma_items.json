@@ -1,0 +1,107 @@
+{
+  "rmai_0001": {
+    "rma_item_id": "rmai_0001",
+    "rma_number": "RMA-2025-0001",
+    "sku": "COM-0038",
+    "quantity": 104,
+    "condition": "DAMAGED"
+  },
+  "rmai_0002": {
+    "rma_item_id": "rmai_0002",
+    "rma_number": "RMA-2025-0002",
+    "sku": "FIN-0005",
+    "quantity": 69,
+    "condition": "DAMAGED"
+  },
+  "rmai_0003": {
+    "rma_item_id": "rmai_0003",
+    "rma_number": "RMA-2025-0002",
+    "sku": "RAW-0021",
+    "quantity": 154,
+    "condition": "DAMAGED"
+  },
+  "rmai_0004": {
+    "rma_item_id": "rmai_0004",
+    "rma_number": "RMA-2025-0003",
+    "sku": "COM-0006",
+    "quantity": 3,
+    "condition": "DAMAGED"
+  },
+  "rmai_0005": {
+    "rma_item_id": "rmai_0005",
+    "rma_number": "RMA-2025-0003",
+    "sku": "COM-0009",
+    "quantity": 68,
+    "condition": "GOOD"
+  },
+  "rmai_0006": {
+    "rma_item_id": "rmai_0006",
+    "rma_number": "RMA-2025-0004",
+    "sku": "RAW-0021",
+    "quantity": 40,
+    "condition": "GOOD"
+  },
+  "rmai_0007": {
+    "rma_item_id": "rmai_0007",
+    "rma_number": "RMA-2025-0005",
+    "sku": "FIN-0003",
+    "quantity": 37,
+    "condition": "GOOD"
+  },
+  "rmai_0008": {
+    "rma_item_id": "rmai_0008",
+    "rma_number": "RMA-2025-0006",
+    "sku": "COM-0006",
+    "quantity": 42,
+    "condition": "DAMAGED"
+  },
+  "rmai_0009": {
+    "rma_item_id": "rmai_0009",
+    "rma_number": "RMA-2025-0006",
+    "sku": "COM-0009",
+    "quantity": 22,
+    "condition": "DAMAGED"
+  },
+  "rmai_0010": {
+    "rma_item_id": "rmai_0010",
+    "rma_number": "RMA-2025-0007",
+    "sku": "SER-0010",
+    "quantity": 46,
+    "condition": "GOOD"
+  },
+  "rmai_0011": {
+    "rma_item_id": "rmai_0011",
+    "rma_number": "RMA-2025-0008",
+    "sku": "COM-0032",
+    "quantity": 6,
+    "condition": "GOOD"
+  },
+  "rmai_0012": {
+    "rma_item_id": "rmai_0012",
+    "rma_number": "RMA-2025-0008",
+    "sku": "RAW-0036",
+    "quantity": 140,
+    "condition": "GOOD"
+  },
+  "rmai_0013": {
+    "rma_item_id": "rmai_0013",
+    "rma_number": "RMA-2025-0009",
+    "sku": "COM-0029",
+    "quantity": 138,
+    "condition": "GOOD"
+  },
+  "rmai_0014": {
+    "rma_item_id": "rmai_0014",
+    "rma_number": "RMA-2025-0010",
+    "sku": "RAW-0036",
+    "quantity": 152,
+    "condition": "DAMAGED"
+  },
+  "rmai_0015": {
+    "rma_item_id": "rmai_0015",
+    "rma_number": "RMA-2025-0010",
+    "sku": "COM-0032",
+    "quantity": 6,
+    "condition": "GOOD"
+  }
+}

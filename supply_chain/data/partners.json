@@ -1,0 +1,242 @@
+{
+  "partner_0001": {
+    "partner_id": "partner_0001",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Callahan-Smith",
+    "tax_identifier": "91-1621564",
+    "status": "INACTIVE",
+    "primary_contact_email": "grayandrea@williams-miller.com"
+  },
+  "partner_0002": {
+    "partner_id": "partner_0002",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Webb-Wallace",
+    "tax_identifier": "64-2434847",
+    "status": "ACTIVE",
+    "primary_contact_email": "bzimmerman@yates.com"
+  },
+  "partner_0003": {
+    "partner_id": "partner_0003",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Wright-Johnson",
+    "tax_identifier": "74-5379447",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "wallerjoshua@cooper-scott.biz"
+  },
+  "partner_0004": {
+    "partner_id": "partner_0004",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Taylor-Davies",
+    "tax_identifier": "18-9702598",
+    "status": "INACTIVE",
+    "primary_contact_email": "rebekahcervantes@davis.com"
+  },
+  "partner_0005": {
+    "partner_id": "partner_0005",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Anderson LLC",
+    "tax_identifier": "40-2359149",
+    "status": "INACTIVE",
+    "primary_contact_email": "fieldsvernon@bennett-rogers.com"
+  },
+  "partner_0006": {
+    "partner_id": "partner_0006",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Hutchinson, Fuentes and Frye",
+    "tax_identifier": "40-1675451",
+    "status": "ACTIVE",
+    "primary_contact_email": "breanna10@bell.com"
+  },
+  "partner_0007": {
+    "partner_id": "partner_0007",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Ward Group",
+    "tax_identifier": "56-3007430",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "grossmegan@lee.org"
+  },
+  "partner_0008": {
+    "partner_id": "partner_0008",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Donaldson Inc",
+    "tax_identifier": "75-5316765",
+    "status": "ACTIVE",
+    "primary_contact_email": "floressharon@thomas.com"
+  },
+  "partner_0009": {
+    "partner_id": "partner_0009",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Phelps-Faulkner",
+    "tax_identifier": "84-2416023",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "harrellwilliam@sullivan.org"
+  },
+  "partner_0010": {
+    "partner_id": "partner_0010",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Price-Townsend",
+    "tax_identifier": "81-6615557",
+    "status": "INACTIVE",
+    "primary_contact_email": "thomas42@austin-zhang.org"
+  },
+  "partner_0011": {
+    "partner_id": "partner_0011",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Ramos Ltd",
+    "tax_identifier": "75-7504970",
+    "status": "ACTIVE",
+    "primary_contact_email": "ewilliams@moses.biz"
+  },
+  "partner_0012": {
+    "partner_id": "partner_0012",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Mendez-Lewis",
+    "tax_identifier": "53-3086085",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "tsanders@levine.com"
+  },
+  "partner_0013": {
+    "partner_id": "partner_0013",
+    "partner_type": "SUPPLIER",
+    "legal_name": "Miller Ltd",
+    "tax_identifier": "62-1250515",
+    "status": "ACTIVE",
+    "primary_contact_email": "karensoto@campbell.com"
+  },
+  "partner_0014": {
+    "partner_id": "partner_0014",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Castillo, Baker and Mcconnell",
+    "tax_identifier": "59-3119406",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "ashleydunn@chang-robbins.com"
+  },
+  "partner_0015": {
+    "partner_id": "partner_0015",
+    "partner_type": "SUPPLIER",
+    "legal_name": "Livingston-Keller",
+    "tax_identifier": "82-7045901",
+    "status": "ACTIVE",
+    "primary_contact_email": "scottjennifer@holmes.net"
+  },
+  "partner_0016": {
+    "partner_id": "partner_0016",
+    "partner_type": "LOGISTICS_PROVIDER",
+    "legal_name": "Stevens, Murphy and Lewis",
+    "tax_identifier": "18-8016571",
+    "status": "ACTIVE",
+    "primary_contact_email": "coffeylisa@fuller.com"
+  },
+  "partner_0017": {
+    "partner_id": "partner_0017",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Camacho, Miller and Hernandez",
+    "tax_identifier": "55-9143325",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "johnwebb@cantrell.com"
+  },
+  "partner_0018": {
+    "partner_id": "partner_0018",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Rose-Wilson",
+    "tax_identifier": "98-5045863",
+    "status": "ACTIVE",
+    "primary_contact_email": "davilakimberly@hall.org"
+  },
+  "partner_0019": {
+    "partner_id": "partner_0019",
+    "partner_type": "SUPPLIER",
+    "legal_name": "Perez, Peterson and Moore",
+    "tax_identifier": "28-4155123",
+    "status": "ACTIVE",
+    "primary_contact_email": "lonnie64@walker.info"
+  },
+  "partner_0020": {
+    "partner_id": "partner_0020",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Johnson-Rivas",
+    "tax_identifier": "97-3375592",
+    "status": "ACTIVE",
+    "primary_contact_email": "gjackson@hudson.com"
+  },
+  "partner_0021": {
+    "partner_id": "partner_0021",
+    "partner_type": "SUPPLIER",
+    "legal_name": "Thomas-Smith",
+    "tax_identifier": "47-8335690",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "robert14@pace-griffin.com"
+  },
+  "partner_0022": {
+    "partner_id": "partner_0022",
+    "partner_type": "LOGISTICS_PROVIDER",
+    "legal_name": "Newton Group",
+    "tax_identifier": "75-8339344",
+    "status": "ACTIVE",
+    "primary_contact_email": "ericwilson@young-henderson.org"
+  },
+  "partner_0023": {
+    "partner_id": "partner_0023",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Hoffman-Brown",
+    "tax_identifier": "69-3587234",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "paulrodriguez@barr-wells.com"
+  },
+  "partner_0024": {
+    "partner_id": "partner_0024",
+    "partner_type": "WAREHOUSE_PARTNER",
+    "legal_name": "Lopez-Kelley",
+    "tax_identifier": "69-6260330",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "williamsantos@mendoza.info"
+  },
+  "partner_0025": {
+    "partner_id": "partner_0025",
+    "partner_type": "LOGISTICS_PROVIDER",
+    "legal_name": "Mills-Jackson",
+    "tax_identifier": "75-9568253",
+    "status": "INACTIVE",
+    "primary_contact_email": "torresricardo@lopez-peterson.info"
+  },
+  "partner_0026": {
+    "partner_id": "partner_0026",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Green-Fischer",
+    "tax_identifier": "98-1487298",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "steven41@williams.com"
+  },
+  "partner_0027": {
+    "partner_id": "partner_0027",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Bailey-Little",
+    "tax_identifier": "29-8847767",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "delgadoalejandra@jackson.com"
+  },
+  "partner_0028": {
+    "partner_id": "partner_0028",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Martin, Oneal and Benitez",
+    "tax_identifier": "85-8828705",
+    "status": "ACTIVE",
+    "primary_contact_email": "tcastillo@gordon.com"
+  },
+  "partner_0029": {
+    "partner_id": "partner_0029",
+    "partner_type": "CUSTOMER",
+    "legal_name": "Carlson, Hull and Ramirez",
+    "tax_identifier": "59-1208453",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "cartermichelle@franklin-rodriguez.com"
+  },
+  "partner_0030": {
+    "partner_id": "partner_0030",
+    "partner_type": "SUPPLIER",
+    "legal_name": "Patterson-Gray",
+    "tax_identifier": "50-8978567",
+    "status": "PENDING_REVIEW",
+    "primary_contact_email": "parkerjason@hernandez-washington.com"
+  }
+}

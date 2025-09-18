@@ -1,0 +1,626 @@
+{
+  "inv_0001": {
+    "inventory_id": "inv_0001",
+    "sku": "COM-0001",
+    "location_id": "loc_0008",
+    "on_hand_qty": 713,
+    "available_qty": 665,
+    "on_order_qty": 282
+  },
+  "inv_0002": {
+    "inventory_id": "inv_0002",
+    "sku": "COM-0001",
+    "location_id": "loc_0003",
+    "on_hand_qty": 364,
+    "available_qty": 345,
+    "on_order_qty": 72
+  },
+  "inv_0003": {
+    "inventory_id": "inv_0003",
+    "sku": "RAW-0002",
+    "location_id": "loc_0008",
+    "on_hand_qty": 144,
+    "available_qty": 61,
+    "on_order_qty": 75
+  },
+  "inv_0004": {
+    "inventory_id": "inv_0004",
+    "sku": "FIN-0003",
+    "location_id": "loc_0004",
+    "on_hand_qty": 970,
+    "available_qty": 876,
+    "on_order_qty": 63
+  },
+  "inv_0005": {
+    "inventory_id": "inv_0005",
+    "sku": "FIN-0003",
+    "location_id": "loc_0007",
+    "on_hand_qty": 177,
+    "available_qty": 109,
+    "on_order_qty": 49
+  },
+  "inv_0006": {
+    "inventory_id": "inv_0006",
+    "sku": "FIN-0003",
+    "location_id": "loc_0005",
+    "on_hand_qty": 5,
+    "available_qty": 4,
+    "on_order_qty": 242
+  },
+  "inv_0007": {
+    "inventory_id": "inv_0007",
+    "sku": "RAW-0004",
+    "location_id": "loc_0003",
+    "on_hand_qty": 299,
+    "available_qty": 278,
+    "on_order_qty": 97
+  },
+  "inv_0008": {
+    "inventory_id": "inv_0008",
+    "sku": "RAW-0004",
+    "location_id": "loc_0007",
+    "on_hand_qty": 692,
+    "available_qty": 665,
+    "on_order_qty": 302
+  },
+  "inv_0009": {
+    "inventory_id": "inv_0009",
+    "sku": "FIN-0005",
+    "location_id": "loc_0002",
+    "on_hand_qty": 173,
+    "available_qty": 124,
+    "on_order_qty": 161
+  },
+  "inv_0010": {
+    "inventory_id": "inv_0010",
+    "sku": "COM-0006",
+    "location_id": "loc_0004",
+    "on_hand_qty": 663,
+    "available_qty": 645,
+    "on_order_qty": 170
+  },
+  "inv_0011": {
+    "inventory_id": "inv_0011",
+    "sku": "COM-0006",
+    "location_id": "loc_0006",
+    "on_hand_qty": 829,
+    "available_qty": 792,
+    "on_order_qty": 298
+  },
+  "inv_0012": {
+    "inventory_id": "inv_0012",
+    "sku": "SER-0007",
+    "location_id": "loc_0003",
+    "on_hand_qty": 998,
+    "available_qty": 992,
+    "on_order_qty": 459
+  },
+  "inv_0013": {
+    "inventory_id": "inv_0013",
+    "sku": "COM-0008",
+    "location_id": "loc_0003",
+    "on_hand_qty": 707,
+    "available_qty": 618,
+    "on_order_qty": 245
+  },
+  "inv_0014": {
+    "inventory_id": "inv_0014",
+    "sku": "COM-0009",
+    "location_id": "loc_0006",
+    "on_hand_qty": 963,
+    "available_qty": 911,
+    "on_order_qty": 34
+  },
+  "inv_0015": {
+    "inventory_id": "inv_0015",
+    "sku": "SER-0010",
+    "location_id": "loc_0005",
+    "on_hand_qty": 756,
+    "available_qty": 691,
+    "on_order_qty": 231
+  },
+  "inv_0016": {
+    "inventory_id": "inv_0016",
+    "sku": "SER-0010",
+    "location_id": "loc_0001",
+    "on_hand_qty": 214,
+    "available_qty": 192,
+    "on_order_qty": 251
+  },
+  "inv_0017": {
+    "inventory_id": "inv_0017",
+    "sku": "RAW-0011",
+    "location_id": "loc_0007",
+    "on_hand_qty": 968,
+    "available_qty": 904,
+    "on_order_qty": 165
+  },
+  "inv_0018": {
+    "inventory_id": "inv_0018",
+    "sku": "RAW-0011",
+    "location_id": "loc_0006",
+    "on_hand_qty": 112,
+    "available_qty": 66,
+    "on_order_qty": 20
+  },
+  "inv_0019": {
+    "inventory_id": "inv_0019",
+    "sku": "RAW-0011",
+    "location_id": "loc_0008",
+    "on_hand_qty": 462,
+    "available_qty": 363,
+    "on_order_qty": 351
+  },
+  "inv_0020": {
+    "inventory_id": "inv_0020",
+    "sku": "COM-0012",
+    "location_id": "loc_0006",
+    "on_hand_qty": 89,
+    "available_qty": 37,
+    "on_order_qty": 343
+  },
+  "inv_0021": {
+    "inventory_id": "inv_0021",
+    "sku": "FIN-0013",
+    "location_id": "loc_0007",
+    "on_hand_qty": 304,
+    "available_qty": 244,
+    "on_order_qty": 196
+  },
+  "inv_0022": {
+    "inventory_id": "inv_0022",
+    "sku": "FIN-0013",
+    "location_id": "loc_0008",
+    "on_hand_qty": 746,
+    "available_qty": 746,
+    "on_order_qty": 181
+  },
+  "inv_0023": {
+    "inventory_id": "inv_0023",
+    "sku": "RAW-0014",
+    "location_id": "loc_0006",
+    "on_hand_qty": 716,
+    "available_qty": 711,
+    "on_order_qty": 182
+  },
+  "inv_0024": {
+    "inventory_id": "inv_0024",
+    "sku": "SER-0015",
+    "location_id": "loc_0006",
+    "on_hand_qty": 641,
+    "available_qty": 634,
+    "on_order_qty": 435
+  },
+  "inv_0025": {
+    "inventory_id": "inv_0025",
+    "sku": "SER-0015",
+    "location_id": "loc_0004",
+    "on_hand_qty": 190,
+    "available_qty": 112,
+    "on_order_qty": 59
+  },
+  "inv_0026": {
+    "inventory_id": "inv_0026",
+    "sku": "SER-0016",
+    "location_id": "loc_0005",
+    "on_hand_qty": 271,
+    "available_qty": 203,
+    "on_order_qty": 392
+  },
+  "inv_0027": {
+    "inventory_id": "inv_0027",
+    "sku": "FIN-0017",
+    "location_id": "loc_0005",
+    "on_hand_qty": 583,
+    "available_qty": 525,
+    "on_order_qty": 48
+  },
+  "inv_0028": {
+    "inventory_id": "inv_0028",
+    "sku": "FIN-0017",
+    "location_id": "loc_0006",
+    "on_hand_qty": 264,
+    "available_qty": 181,
+    "on_order_qty": 216
+  },
+  "inv_0029": {
+    "inventory_id": "inv_0029",
+    "sku": "FIN-0017",
+    "location_id": "loc_0007",
+    "on_hand_qty": 864,
+    "available_qty": 856,
+    "on_order_qty": 367
+  },
+  "inv_0030": {
+    "inventory_id": "inv_0030",
+    "sku": "COM-0018",
+    "location_id": "loc_0004",
+    "on_hand_qty": 69,
+    "available_qty": 35,
+    "on_order_qty": 409
+  },
+  "inv_0031": {
+    "inventory_id": "inv_0031",
+    "sku": "FIN-0019",
+    "location_id": "loc_0006",
+    "on_hand_qty": 176,
+    "available_qty": 119,
+    "on_order_qty": 265
+  },
+  "inv_0032": {
+    "inventory_id": "inv_0032",
+    "sku": "FIN-0019",
+    "location_id": "loc_0008",
+    "on_hand_qty": 715,
+    "available_qty": 694,
+    "on_order_qty": 151
+  },
+  "inv_0033": {
+    "inventory_id": "inv_0033",
+    "sku": "SER-0020",
+    "location_id": "loc_0005",
+    "on_hand_qty": 262,
+    "available_qty": 179,
+    "on_order_qty": 188
+  },
+  "inv_0034": {
+    "inventory_id": "inv_0034",
+    "sku": "SER-0020",
+    "location_id": "loc_0008",
+    "on_hand_qty": 916,
+    "available_qty": 848,
+    "on_order_qty": 195
+  },
+  "inv_0035": {
+    "inventory_id": "inv_0035",
+    "sku": "SER-0020",
+    "location_id": "loc_0007",
+    "on_hand_qty": 362,
+    "available_qty": 355,
+    "on_order_qty": 61
+  },
+  "inv_0036": {
+    "inventory_id": "inv_0036",
+    "sku": "RAW-0021",
+    "location_id": "loc_0006",
+    "on_hand_qty": 986,
+    "available_qty": 951,
+    "on_order_qty": 489
+  },
+  "inv_0037": {
+    "inventory_id": "inv_0037",
+    "sku": "FIN-0022",
+    "location_id": "loc_0006",
+    "on_hand_qty": 483,
+    "available_qty": 442,
+    "on_order_qty": 98
+  },
+  "inv_0038": {
+    "inventory_id": "inv_0038",
+    "sku": "FIN-0022",
+    "location_id": "loc_0004",
+    "on_hand_qty": 761,
+    "available_qty": 722,
+    "on_order_qty": 63
+  },
+  "inv_0039": {
+    "inventory_id": "inv_0039",
+    "sku": "COM-0023",
+    "location_id": "loc_0005",
+    "on_hand_qty": 727,
+    "available_qty": 703,
+    "on_order_qty": 291
+  },
+  "inv_0040": {
+    "inventory_id": "inv_0040",
+    "sku": "COM-0023",
+    "location_id": "loc_0003",
+    "on_hand_qty": 115,
+    "available_qty": 31,
+    "on_order_qty": 488
+  },
+  "inv_0041": {
+    "inventory_id": "inv_0041",
+    "sku": "FIN-0024",
+    "location_id": "loc_0007",
+    "on_hand_qty": 369,
+    "available_qty": 310,
+    "on_order_qty": 326
+  },
+  "inv_0042": {
+    "inventory_id": "inv_0042",
+    "sku": "FIN-0024",
+    "location_id": "loc_0005",
+    "on_hand_qty": 697,
+    "available_qty": 636,
+    "on_order_qty": 149
+  },
+  "inv_0043": {
+    "inventory_id": "inv_0043",
+    "sku": "RAW-0025",
+    "location_id": "loc_0003",
+    "on_hand_qty": 296,
+    "available_qty": 293,
+    "on_order_qty": 98
+  },
+  "inv_0044": {
+    "inventory_id": "inv_0044",
+    "sku": "RAW-0026",
+    "location_id": "loc_0001",
+    "on_hand_qty": 163,
+    "available_qty": 113,
+    "on_order_qty": 351
+  },
+  "inv_0045": {
+    "inventory_id": "inv_0045",
+    "sku": "RAW-0026",
+    "location_id": "loc_0008",
+    "on_hand_qty": 468,
+    "available_qty": 379,
+    "on_order_qty": 486
+  },
+  "inv_0046": {
+    "inventory_id": "inv_0046",
+    "sku": "COM-0027",
+    "location_id": "loc_0002",
+    "on_hand_qty": 98,
+    "available_qty": 89,
+    "on_order_qty": 169
+  },
+  "inv_0047": {
+    "inventory_id": "inv_0047",
+    "sku": "COM-0027",
+    "location_id": "loc_0008",
+    "on_hand_qty": 197,
+    "available_qty": 131,
+    "on_order_qty": 87
+  },
+  "inv_0048": {
+    "inventory_id": "inv_0048",
+    "sku": "COM-0027",
+    "location_id": "loc_0003",
+    "on_hand_qty": 939,
+    "available_qty": 901,
+    "on_order_qty": 58
+  },
+  "inv_0049": {
+    "inventory_id": "inv_0049",
+    "sku": "COM-0028",
+    "location_id": "loc_0008",
+    "on_hand_qty": 863,
+    "available_qty": 791,
+    "on_order_qty": 309
+  },
+  "inv_0050": {
+    "inventory_id": "inv_0050",
+    "sku": "COM-0028",
+    "location_id": "loc_0005",
+    "on_hand_qty": 595,
+    "available_qty": 522,
+    "on_order_qty": 401
+  },
+  "inv_0051": {
+    "inventory_id": "inv_0051",
+    "sku": "COM-0028",
+    "location_id": "loc_0004",
+    "on_hand_qty": 435,
+    "available_qty": 358,
+    "on_order_qty": 485
+  },
+  "inv_0052": {
+    "inventory_id": "inv_0052",
+    "sku": "COM-0029",
+    "location_id": "loc_0006",
+    "on_hand_qty": 791,
+    "available_qty": 713,
+    "on_order_qty": 426
+  },
+  "inv_0053": {
+    "inventory_id": "inv_0053",
+    "sku": "COM-0029",
+    "location_id": "loc_0008",
+    "on_hand_qty": 936,
+    "available_qty": 882,
+    "on_order_qty": 150
+  },
+  "inv_0054": {
+    "inventory_id": "inv_0054",
+    "sku": "COM-0029",
+    "location_id": "loc_0004",
+    "on_hand_qty": 962,
+    "available_qty": 944,
+    "on_order_qty": 391
+  },
+  "inv_0055": {
+    "inventory_id": "inv_0055",
+    "sku": "COM-0030",
+    "location_id": "loc_0004",
+    "on_hand_qty": 694,
+    "available_qty": 680,
+    "on_order_qty": 206
+  },
+  "inv_0056": {
+    "inventory_id": "inv_0056",
+    "sku": "COM-0030",
+    "location_id": "loc_0005",
+    "on_hand_qty": 336,
+    "available_qty": 258,
+    "on_order_qty": 16
+  },
+  "inv_0057": {
+    "inventory_id": "inv_0057",
+    "sku": "COM-0030",
+    "location_id": "loc_0003",
+    "on_hand_qty": 205,
+    "available_qty": 116,
+    "on_order_qty": 224
+  },
+  "inv_0058": {
+    "inventory_id": "inv_0058",
+    "sku": "SER-0031",
+    "location_id": "loc_0001",
+    "on_hand_qty": 767,
+    "available_qty": 698,
+    "on_order_qty": 479
+  },
+  "inv_0059": {
+    "inventory_id": "inv_0059",
+    "sku": "COM-0032",
+    "location_id": "loc_0002",
+    "on_hand_qty": 644,
+    "available_qty": 600,
+    "on_order_qty": 423
+  },
+  "inv_0060": {
+    "inventory_id": "inv_0060",
+    "sku": "COM-0032",
+    "location_id": "loc_0001",
+    "on_hand_qty": 526,
+    "available_qty": 478,
+    "on_order_qty": 53
+  },
+  "inv_0061": {
+    "inventory_id": "inv_0061",
+    "sku": "COM-0032",
+    "location_id": "loc_0004",
+    "on_hand_qty": 107,
+    "available_qty": 62,
+    "on_order_qty": 331
+  },
+  "inv_0062": {
+    "inventory_id": "inv_0062",
+    "sku": "FIN-0033",
+    "location_id": "loc_0006",
+    "on_hand_qty": 131,
+    "available_qty": 49,
+    "on_order_qty": 362
+  },
+  "inv_0063": {
+    "inventory_id": "inv_0063",
+    "sku": "FIN-0034",
+    "location_id": "loc_0006",
+    "on_hand_qty": 315,
+    "available_qty": 244,
+    "on_order_qty": 21
+  },
+  "inv_0064": {
+    "inventory_id": "inv_0064",
+    "sku": "FIN-0034",
+    "location_id": "loc_0001",
+    "on_hand_qty": 107,
+    "available_qty": 32,
+    "on_order_qty": 77
+  },
+  "inv_0065": {
+    "inventory_id": "inv_0065",
+    "sku": "RAW-0035",
+    "location_id": "loc_0008",
+    "on_hand_qty": 380,
+    "available_qty": 302,
+    "on_order_qty": 370
+  },
+  "inv_0066": {
+    "inventory_id": "inv_0066",
+    "sku": "RAW-0035",
+    "location_id": "loc_0004",
+    "on_hand_qty": 804,
+    "available_qty": 751,
+    "on_order_qty": 311
+  },
+  "inv_0067": {
+    "inventory_id": "inv_0067",
+    "sku": "RAW-0035",
+    "location_id": "loc_0007",
+    "on_hand_qty": 513,
+    "available_qty": 486,
+    "on_order_qty": 54
+  },
+  "inv_0068": {
+    "inventory_id": "inv_0068",
+    "sku": "RAW-0036",
+    "location_id": "loc_0001",
+    "on_hand_qty": 987,
+    "available_qty": 974,
+    "on_order_qty": 373
+  },
+  "inv_0069": {
+    "inventory_id": "inv_0069",
+    "sku": "RAW-0036",
+    "location_id": "loc_0003",
+    "on_hand_qty": 7,
+    "available_qty": 4,
+    "on_order_qty": 296
+  },
+  "inv_0070": {
+    "inventory_id": "inv_0070",
+    "sku": "RAW-0037",
+    "location_id": "loc_0006",
+    "on_hand_qty": 696,
+    "available_qty": 597,
+    "on_order_qty": 190
+  },
+  "inv_0071": {
+    "inventory_id": "inv_0071",
+    "sku": "RAW-0037",
+    "location_id": "loc_0005",
+    "on_hand_qty": 414,
+    "available_qty": 327,
+    "on_order_qty": 238
+  },
+  "inv_0072": {
+    "inventory_id": "inv_0072",
+    "sku": "RAW-0037",
+    "location_id": "loc_0004",
+    "on_hand_qty": 452,
+    "available_qty": 353,
+    "on_order_qty": 326
+  },
+  "inv_0073": {
+    "inventory_id": "inv_0073",
+    "sku": "COM-0038",
+    "location_id": "loc_0001",
+    "on_hand_qty": 284,
+    "available_qty": 235,
+    "on_order_qty": 381
+  },
+  "inv_0074": {
+    "inventory_id": "inv_0074",
+    "sku": "COM-0038",
+    "location_id": "loc_0006",
+    "on_hand_qty": 683,
+    "available_qty": 635,
+    "on_order_qty": 355
+  },
+  "inv_0075": {
+    "inventory_id": "inv_0075",
+    "sku": "COM-0038",
+    "location_id": "loc_0007",
+    "on_hand_qty": 760,
+    "available_qty": 704,
+    "on_order_qty": 165
+  },
+  "inv_0076": {
+    "inventory_id": "inv_0076",
+    "sku": "COM-0039",
+    "location_id": "loc_0004",
+    "on_hand_qty": 602,
+    "available_qty": 527,
+    "on_order_qty": 282
+  },
+  "inv_0077": {
+    "inventory_id": "inv_0077",
+    "sku": "COM-0039",
+    "location_id": "loc_0003",
+    "on_hand_qty": 701,
+    "available_qty": 623,
+    "on_order_qty": 453
+  },
+  "inv_0078": {
+    "inventory_id": "inv_0078",
+    "sku": "SER-0040",
+    "location_id": "loc_0002",
+    "on_hand_qty": 298,
+    "available_qty": 258,
+    "on_order_qty": 233
+  }
+}

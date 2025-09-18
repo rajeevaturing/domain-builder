@@ -1,0 +1,282 @@
+{
+  "prod_0001": {
+    "product_id": "prod_0001",
+    "sku": "COM-0001",
+    "name": "Politics Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 733.3
+  },
+  "prod_0002": {
+    "product_id": "prod_0002",
+    "sku": "RAW-0002",
+    "name": "Stand Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 822.14
+  },
+  "prod_0003": {
+    "product_id": "prod_0003",
+    "sku": "FIN-0003",
+    "name": "Energy Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 559.31
+  },
+  "prod_0004": {
+    "product_id": "prod_0004",
+    "sku": "RAW-0004",
+    "name": "Brother Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 498.89
+  },
+  "prod_0005": {
+    "product_id": "prod_0005",
+    "sku": "FIN-0005",
+    "name": "Design Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 409.1
+  },
+  "prod_0006": {
+    "product_id": "prod_0006",
+    "sku": "COM-0006",
+    "name": "Meeting Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 300.55
+  },
+  "prod_0007": {
+    "product_id": "prod_0007",
+    "sku": "SER-0007",
+    "name": "Staff Service",
+    "product_category": "SERVICE",
+    "standard_cost": 488.89
+  },
+  "prod_0008": {
+    "product_id": "prod_0008",
+    "sku": "COM-0008",
+    "name": "Tell Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 851.84
+  },
+  "prod_0009": {
+    "product_id": "prod_0009",
+    "sku": "COM-0009",
+    "name": "Thousand Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 576.81
+  },
+  "prod_0010": {
+    "product_id": "prod_0010",
+    "sku": "SER-0010",
+    "name": "Than Service",
+    "product_category": "SERVICE",
+    "standard_cost": 518.56
+  },
+  "prod_0011": {
+    "product_id": "prod_0011",
+    "sku": "RAW-0011",
+    "name": "Situation Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 579.99
+  },
+  "prod_0012": {
+    "product_id": "prod_0012",
+    "sku": "COM-0012",
+    "name": "Kitchen Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 775.1
+  },
+  "prod_0013": {
+    "product_id": "prod_0013",
+    "sku": "FIN-0013",
+    "name": "Garden Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 90.86
+  },
+  "prod_0014": {
+    "product_id": "prod_0014",
+    "sku": "RAW-0014",
+    "name": "Health Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 396.29
+  },
+  "prod_0015": {
+    "product_id": "prod_0015",
+    "sku": "SER-0015",
+    "name": "Wall Service",
+    "product_category": "SERVICE",
+    "standard_cost": 834.33
+  },
+  "prod_0016": {
+    "product_id": "prod_0016",
+    "sku": "SER-0016",
+    "name": "Ahead Service",
+    "product_category": "SERVICE",
+    "standard_cost": 907.12
+  },
+  "prod_0017": {
+    "product_id": "prod_0017",
+    "sku": "FIN-0017",
+    "name": "Per Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 250.51
+  },
+  "prod_0018": {
+    "product_id": "prod_0018",
+    "sku": "COM-0018",
+    "name": "Ago Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 104.83
+  },
+  "prod_0019": {
+    "product_id": "prod_0019",
+    "sku": "FIN-0019",
+    "name": "Not Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 22.75
+  },
+  "prod_0020": {
+    "product_id": "prod_0020",
+    "sku": "SER-0020",
+    "name": "Act Service",
+    "product_category": "SERVICE",
+    "standard_cost": 80.03
+  },
+  "prod_0021": {
+    "product_id": "prod_0021",
+    "sku": "RAW-0021",
+    "name": "Mr Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 28.35
+  },
+  "prod_0022": {
+    "product_id": "prod_0022",
+    "sku": "FIN-0022",
+    "name": "Everything Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 926.74
+  },
+  "prod_0023": {
+    "product_id": "prod_0023",
+    "sku": "COM-0023",
+    "name": "Could Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 912.11
+  },
+  "prod_0024": {
+    "product_id": "prod_0024",
+    "sku": "FIN-0024",
+    "name": "Though Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 873.33
+  },
+  "prod_0025": {
+    "product_id": "prod_0025",
+    "sku": "RAW-0025",
+    "name": "Tell Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 82.42
+  },
+  "prod_0026": {
+    "product_id": "prod_0026",
+    "sku": "RAW-0026",
+    "name": "Role Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 778.84
+  },
+  "prod_0027": {
+    "product_id": "prod_0027",
+    "sku": "COM-0027",
+    "name": "Off Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 759.9
+  },
+  "prod_0028": {
+    "product_id": "prod_0028",
+    "sku": "COM-0028",
+    "name": "End Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 14.34
+  },
+  "prod_0029": {
+    "product_id": "prod_0029",
+    "sku": "COM-0029",
+    "name": "See Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 202.36
+  },
+  "prod_0030": {
+    "product_id": "prod_0030",
+    "sku": "COM-0030",
+    "name": "Air Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 118.2
+  },
+  "prod_0031": {
+    "product_id": "prod_0031",
+    "sku": "SER-0031",
+    "name": "Bank Service",
+    "product_category": "SERVICE",
+    "standard_cost": 499.55
+  },
+  "prod_0032": {
+    "product_id": "prod_0032",
+    "sku": "COM-0032",
+    "name": "Physical Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 407.49
+  },
+  "prod_0033": {
+    "product_id": "prod_0033",
+    "sku": "FIN-0033",
+    "name": "A Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 662.41
+  },
+  "prod_0034": {
+    "product_id": "prod_0034",
+    "sku": "FIN-0034",
+    "name": "Money Device",
+    "product_category": "FINISHED_GOOD",
+    "standard_cost": 566.46
+  },
+  "prod_0035": {
+    "product_id": "prod_0035",
+    "sku": "RAW-0035",
+    "name": "Window Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 824.43
+  },
+  "prod_0036": {
+    "product_id": "prod_0036",
+    "sku": "RAW-0036",
+    "name": "Paper Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 744.85
+  },
+  "prod_0037": {
+    "product_id": "prod_0037",
+    "sku": "RAW-0037",
+    "name": "Image Raw Material",
+    "product_category": "RAW_MATERIAL",
+    "standard_cost": 684.03
+  },
+  "prod_0038": {
+    "product_id": "prod_0038",
+    "sku": "COM-0038",
+    "name": "Good Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 298.48
+  },
+  "prod_0039": {
+    "product_id": "prod_0039",
+    "sku": "COM-0039",
+    "name": "Fish Component",
+    "product_category": "COMPONENT",
+    "standard_cost": 18.72
+  },
+  "prod_0040": {
+    "product_id": "prod_0040",
+    "sku": "SER-0040",
+    "name": "Population Service",
+    "product_category": "SERVICE",
+    "standard_cost": 891.52
+  }
+}

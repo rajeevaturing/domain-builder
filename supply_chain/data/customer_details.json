@@ -1,0 +1,52 @@
+{
+  "partner_0003": {
+    "partner_id": "partner_0003",
+    "credit_status": "APPROVED",
+    "kyc_status": "FAILED"
+  },
+  "partner_0010": {
+    "partner_id": "partner_0010",
+    "credit_status": "ON_HOLD",
+    "kyc_status": "PENDING"
+  },
+  "partner_0011": {
+    "partner_id": "partner_0011",
+    "credit_status": "APPROVED",
+    "kyc_status": "VERIFIED"
+  },
+  "partner_0014": {
+    "partner_id": "partner_0014",
+    "credit_status": "APPROVED",
+    "kyc_status": "VERIFIED"
+  },
+  "partner_0017": {
+    "partner_id": "partner_0017",
+    "credit_status": "APPROVED",
+    "kyc_status": "PENDING"
+  },
+  "partner_0023": {
+    "partner_id": "partner_0023",
+    "credit_status": "ON_HOLD",
+    "kyc_status": "PENDING"
+  },
+  "partner_0026": {
+    "partner_id": "partner_0026",
+    "credit_status": "REJECTED",
+    "kyc_status": "FAILED"
+  },
+  "partner_0027": {
+    "partner_id": "partner_0027",
+    "credit_status": "APPROVED",
+    "kyc_status": "FAILED"
+  },
+  "partner_0028": {
+    "partner_id": "partner_0028",
+    "credit_status": "REJECTED",
+    "kyc_status": "FAILED"
+  },
+  "partner_0029": {
+    "partner_id": "partner_0029",
+    "credit_status": "REJECTED",
+    "kyc_status": "FAILED"
+  }
+}

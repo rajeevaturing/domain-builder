@@ -1,0 +1,206 @@
+{
+  "shi_0001": {
+    "shipment_item_id": "shi_0001",
+    "shipment_id": "ship_0001",
+    "so_item_id": "soi_0014",
+    "quantity_shipped": 143
+  },
+  "shi_0002": {
+    "shipment_item_id": "shi_0002",
+    "shipment_id": "ship_0001",
+    "so_item_id": "soi_0029",
+    "quantity_shipped": 41
+  },
+  "shi_0003": {
+    "shipment_item_id": "shi_0003",
+    "shipment_id": "ship_0002",
+    "so_item_id": "soi_0009",
+    "quantity_shipped": 49
+  },
+  "shi_0004": {
+    "shipment_item_id": "shi_0004",
+    "shipment_id": "ship_0002",
+    "so_item_id": "soi_0005",
+    "quantity_shipped": 12
+  },
+  "shi_0005": {
+    "shipment_item_id": "shi_0005",
+    "shipment_id": "ship_0003",
+    "so_item_id": "soi_0011",
+    "quantity_shipped": 4
+  },
+  "shi_0006": {
+    "shipment_item_id": "shi_0006",
+    "shipment_id": "ship_0003",
+    "so_item_id": "soi_0025",
+    "quantity_shipped": 57
+  },
+  "shi_0007": {
+    "shipment_item_id": "shi_0007",
+    "shipment_id": "ship_0003",
+    "so_item_id": "soi_0001",
+    "quantity_shipped": 63
+  },
+  "shi_0008": {
+    "shipment_item_id": "shi_0008",
+    "shipment_id": "ship_0004",
+    "so_item_id": "soi_0036",
+    "quantity_shipped": 120
+  },
+  "shi_0009": {
+    "shipment_item_id": "shi_0009",
+    "shipment_id": "ship_0004",
+    "so_item_id": "soi_0020",
+    "quantity_shipped": 25
+  },
+  "shi_0010": {
+    "shipment_item_id": "shi_0010",
+    "shipment_id": "ship_0005",
+    "so_item_id": "soi_0043",
+    "quantity_shipped": 48
+  },
+  "shi_0011": {
+    "shipment_item_id": "shi_0011",
+    "shipment_id": "ship_0005",
+    "so_item_id": "soi_0037",
+    "quantity_shipped": 62
+  },
+  "shi_0012": {
+    "shipment_item_id": "shi_0012",
+    "shipment_id": "ship_0005",
+    "so_item_id": "soi_0032",
+    "quantity_shipped": 121
+  },
+  "shi_0013": {
+    "shipment_item_id": "shi_0013",
+    "shipment_id": "ship_0006",
+    "so_item_id": "soi_0030",
+    "quantity_shipped": 104
+  },
+  "shi_0014": {
+    "shipment_item_id": "shi_0014",
+    "shipment_id": "ship_0006",
+    "so_item_id": "soi_0022",
+    "quantity_shipped": 21
+  },
+  "shi_0015": {
+    "shipment_item_id": "shi_0015",
+    "shipment_id": "ship_0007",
+    "so_item_id": "soi_0003",
+    "quantity_shipped": 77
+  },
+  "shi_0016": {
+    "shipment_item_id": "shi_0016",
+    "shipment_id": "ship_0008",
+    "so_item_id": "soi_0017",
+    "quantity_shipped": 119
+  },
+  "shi_0017": {
+    "shipment_item_id": "shi_0017",
+    "shipment_id": "ship_0008",
+    "so_item_id": "soi_0040",
+    "quantity_shipped": 122
+  },
+  "shi_0018": {
+    "shipment_item_id": "shi_0018",
+    "shipment_id": "ship_0008",
+    "so_item_id": "soi_0036",
+    "quantity_shipped": 103
+  },
+  "shi_0019": {
+    "shipment_item_id": "shi_0019",
+    "shipment_id": "ship_0009",
+    "so_item_id": "soi_0027",
+    "quantity_shipped": 10
+  },
+  "shi_0020": {
+    "shipment_item_id": "shi_0020",
+    "shipment_id": "ship_0009",
+    "so_item_id": "soi_0033",
+    "quantity_shipped": 5
+  },
+  "shi_0021": {
+    "shipment_item_id": "shi_0021",
+    "shipment_id": "ship_0010",
+    "so_item_id": "soi_0027",
+    "quantity_shipped": 53
+  },
+  "shi_0022": {
+    "shipment_item_id": "shi_0022",
+    "shipment_id": "ship_0011",
+    "so_item_id": "soi_0033",
+    "quantity_shipped": 4
+  },
+  "shi_0023": {
+    "shipment_item_id": "shi_0023",
+    "shipment_id": "ship_0011",
+    "so_item_id": "soi_0025",
+    "quantity_shipped": 110
+  },
+  "shi_0024": {
+    "shipment_item_id": "shi_0024",
+    "shipment_id": "ship_0011",
+    "so_item_id": "soi_0020",
+    "quantity_shipped": 76
+  },
+  "shi_0025": {
+    "shipment_item_id": "shi_0025",
+    "shipment_id": "ship_0012",
+    "so_item_id": "soi_0002",
+    "quantity_shipped": 122
+  },
+  "shi_0026": {
+    "shipment_item_id": "shi_0026",
+    "shipment_id": "ship_0012",
+    "so_item_id": "soi_0030",
+    "quantity_shipped": 45
+  },
+  "shi_0027": {
+    "shipment_item_id": "shi_0027",
+    "shipment_id": "ship_0013",
+    "so_item_id": "soi_0017",
+    "quantity_shipped": 75
+  },
+  "shi_0028": {
+    "shipment_item_id": "shi_0028",
+    "shipment_id": "ship_0013",
+    "so_item_id": "soi_0039",
+    "quantity_shipped": 26
+  },
+  "shi_0029": {
+    "shipment_item_id": "shi_0029",
+    "shipment_id": "ship_0013",
+    "so_item_id": "soi_0002",
+    "quantity_shipped": 122
+  },
+  "shi_0030": {
+    "shipment_item_id": "shi_0030",
+    "shipment_id": "ship_0014",
+    "so_item_id": "soi_0021",
+    "quantity_shipped": 7
+  },
+  "shi_0031": {
+    "shipment_item_id": "shi_0031",
+    "shipment_id": "ship_0014",
+    "so_item_id": "soi_0025",
+    "quantity_shipped": 83
+  },
+  "shi_0032": {
+    "shipment_item_id": "shi_0032",
+    "shipment_id": "ship_0014",
+    "so_item_id": "soi_0010",
+    "quantity_shipped": 29
+  },
+  "shi_0033": {
+    "shipment_item_id": "shi_0033",
+    "shipment_id": "ship_0015",
+    "so_item_id": "soi_0038",
+    "quantity_shipped": 1
+  },
+  "shi_0034": {
+    "shipment_item_id": "shi_0034",
+    "shipment_id": "ship_0015",
+    "so_item_id": "soi_0028",
+    "quantity_shipped": 80
+  }
+}

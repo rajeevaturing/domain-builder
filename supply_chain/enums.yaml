@@ -1,0 +1,113 @@
+enums:
+  partners:
+    partner_type:
+      - "SUPPLIER"
+      - "CUSTOMER"
+      - "LOGISTICS_PROVIDER"
+      - "WAREHOUSE_PARTNER"
+    status:
+      - "ACTIVE"
+      - "INACTIVE"
+      - "PENDING_REVIEW"
+  
+  supplier_details:
+    compliance_status:
+      - "COMPLIANT"
+      - "NON_COMPLIANT"
+  
+  customer_details:
+    credit_status:
+      - "APPROVED"
+      - "ON_HOLD"
+      - "REJECTED"
+    kyc_status:
+      - "VERIFIED"
+      - "PENDING"
+      - "FAILED"
+  
+  logistics_provider_details:
+    supported_modes:
+      - "AIR"
+      - "SEA"
+      - "LAND"
+      - "MULTIMODAL"
+  
+  products:
+    product_category:
+      - "RAW_MATERIAL"
+      - "FINISHED_GOOD"
+      - "COMPONENT"
+      - "SERVICE"
+  
+  purchase_orders:
+    status:
+      - "DRAFT"
+      - "PENDING_APPROVAL"
+      - "APPROVED"
+      - "SENT"
+      - "ACKNOWLEDGED"
+      - "IN_TRANSIT"
+      - "PARTIALLY_RECEIVED"
+      - "RECEIVED"
+      - "CLOSED"
+      - "CANCELLED"
+  
+  sales_orders:
+    status:
+      - "DRAFT"
+      - "PENDING_APPROVAL"
+      - "APPROVED"
+      - "IN_TRANSIT"
+      - "DELIVERED"
+      - "CANCELLED"
+  
+  shipments:
+    transport_mode:
+      - "AIR"
+      - "SEA"
+      - "LAND"
+      - "MULTIMODAL"
+    status:
+      - "SCHEDULED"
+      - "IN_TRANSIT"
+      - "DELAYED"
+      - "CUSTOMS_HOLD"
+      - "DELIVERED"
+  
+  rmas:
+    return_reason:
+      - "DAMAGED_GOODS"
+      - "INCORRECT_PRODUCT"
+      - "QUALITY_ISSUE"
+      - "CUSTOMER_DISSATISFACTION"
+    status:
+      - "REQUESTED"
+      - "APPROVED"
+      - "PROCESSED"
+      - "CLOSED"
+  
+  rma_items:
+    condition:
+      - "GOOD"
+      - "DAMAGED"
+  
+  partner_non_compliance:
+    category:
+      - "LATE_DELIVERY"
+      - "QUALITY_ISSUE"
+      - "DOCUMENTATION_ERROR"
+      - "COMMUNICATION_FAILURE"
+    status:
+      - "OPEN"
+      - "UNDER_REVIEW"
+      - "RESOLVED"
+  
+  discrepancy_tickets:
+    discrepancy_nature:
+      - "SHORTAGE"
+      - "OVERAGE"
+      - "DAMAGED"
+    status:
+      - "OPEN"
+      - "INVESTIGATING"
+      - "RESOLVED"

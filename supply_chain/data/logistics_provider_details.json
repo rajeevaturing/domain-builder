@@ -1,0 +1,17 @@
+{
+  "partner_0016": {
+    "partner_id": "partner_0016",
+    "supported_modes": "AIR",
+    "performance_rating": 4.06
+  },
+  "partner_0022": {
+    "partner_id": "partner_0022",
+    "supported_modes": "LAND",
+    "performance_rating": 4.1
+  },
+  "partner_0025": {
+    "partner_id": "partner_0025",
+    "supported_modes": "MULTIMODAL",
+    "performance_rating": 4.12
+  }
+}
